@@ -1,0 +1,454 @@
+{
+  "tests": "prospectus_eval.json",
+  "collection": "prospectus_plain",
+  "modes": [
+    "keyword",
+    "semantic"
+  ],
+  "chunks": 175,
+  "summary": {
+    "keyword": {
+      "n": 29,
+      "hit@1": 12,
+      "hit@3": 20,
+      "hit@5": 25,
+      "mrr": 0.5758620689655172
+    },
+    "semantic": {
+      "n": 29,
+      "hit@1": 14,
+      "hit@3": 24,
+      "hit@5": 26,
+      "mrr": 0.6477011494252874
+    }
+  },
+  "by_category": {
+    "keyword": {
+      "direct": {
+        "n": 10,
+        "hit@1": 7,
+        "hit@3": 10,
+        "hit@5": 10,
+        "mrr": 0.85
+      },
+      "paraphrase": {
+        "n": 10,
+        "hit@1": 2,
+        "hit@3": 5,
+        "hit@5": 7,
+        "mrr": 0.38333333333333336
+      },
+      "table": {
+        "n": 9,
+        "hit@1": 3,
+        "hit@3": 5,
+        "hit@5": 8,
+        "mrr": 0.48518518518518516
+      }
+    },
+    "semantic": {
+      "direct": {
+        "n": 10,
+        "hit@1": 6,
+        "hit@3": 9,
+        "hit@5": 10,
+        "mrr": 0.7533333333333333
+      },
+      "paraphrase": {
+        "n": 10,
+        "hit@1": 5,
+        "hit@3": 9,
+        "hit@5": 9,
+        "mrr": 0.6666666666666667
+      },
+      "table": {
+        "n": 9,
+        "hit@1": 3,
+        "hit@3": 6,
+        "hit@5": 7,
+        "mrr": 0.5092592592592592
+      }
+    }
+  },
+  "threshold": 0.572,
+  "avg_ms": {
+    "keyword": 0.2898646943161593,
+    "semantic": 139.68247351894047
+  },
+  "rows": [
+    {
+      "id": "D01",
+      "category": "direct",
+      "question": "What is the requirement to earn a specialization in the ECE program?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 11 Specialization",
+      "semantic_rank": 1,
+      "semantic_best": 0.8453,
+      "semantic_top1": "p. 11 Specialization"
+    },
+    {
+      "id": "D02",
+      "category": "direct",
+      "question": "Which four specialization tracks does the ECE program offer?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 11 Specialization",
+      "semantic_rank": 1,
+      "semantic_best": 0.8313,
+      "semantic_top1": "p. 11 Specialization"
+    },
+    {
+      "id": "D03",
+      "category": "direct",
+      "question": "Which M.Tech programs does the EE department offer?",
+      "keyword_rank": 2,
+      "keyword_best": 1.0,
+      "keyword_top1": "pp. 2-3 Department of Electrical Engineering > S",
+      "semantic_rank": 1,
+      "semantic_best": 0.712,
+      "semantic_top1": "p. 3 Department of Electrical Engineering > S"
+    },
+    {
+      "id": "D04",
+      "category": "direct",
+      "question": "What is the recommended textbook for Semiconductor Devices (ECE102)?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 13 Syllabus of offered courses",
+      "semantic_rank": 1,
+      "semantic_best": 0.8031,
+      "semantic_top1": "p. 13 Syllabus of offered courses"
+    },
+    {
+      "id": "D05",
+      "category": "direct",
+      "question": "Which microcontrollers are covered in Embedded Systems Hardware (ECE202)?",
+      "keyword_rank": 2,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 16 Syllabus of offered courses",
+      "semantic_rank": 2,
+      "semantic_best": 0.8123,
+      "semantic_top1": "p. 16 Syllabus of offered courses"
+    },
+    {
+      "id": "D06",
+      "category": "direct",
+      "question": "What are the textbooks for Control Systems (ECE301)?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 20 Syllabus of offered courses",
+      "semantic_rank": 3,
+      "semantic_best": 0.8004,
+      "semantic_top1": "pp. 40-41 RECOMMENDED BOOK(S)"
+    },
+    {
+      "id": "D07",
+      "category": "direct",
+      "question": "Which hardware description language is taught in Digital Electronics (ECE103)?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 14 Syllabus of offered courses",
+      "semantic_rank": 1,
+      "semantic_best": 0.7659,
+      "semantic_top1": "p. 14 Syllabus of offered courses"
+    },
+    {
+      "id": "D08",
+      "category": "direct",
+      "question": "How many lecture hours are given to Sequential Circuit Design in ECE103?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 14 Syllabus of offered courses",
+      "semantic_rank": 1,
+      "semantic_best": 0.7682,
+      "semantic_top1": "p. 14 Syllabus of offered courses"
+    },
+    {
+      "id": "D09",
+      "category": "direct",
+      "question": "What is the recommended book for Artificial Intelligence and Machine Learning (ECE304)?",
+      "keyword_rank": 2,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 21 Syllabus of offered courses",
+      "semantic_rank": 5,
+      "semantic_best": 0.7924,
+      "semantic_top1": "p. 21 Syllabus of offered courses"
+    },
+    {
+      "id": "D10",
+      "category": "direct",
+      "question": "What is the vision of the Electrical Engineering department?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 2 Department of Electrical Engineering > S",
+      "semantic_rank": 2,
+      "semantic_best": 0.7606,
+      "semantic_top1": "p. 2 Department of Electrical Engineering > S"
+    },
+    {
+      "id": "T01",
+      "category": "table",
+      "question": "What is the total number of credits in the B.Tech ECE curriculum?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 3 Credit Break-up of UG Curriculum in Elec",
+      "semantic_rank": 3,
+      "semantic_best": 0.7585,
+      "semantic_top1": "p. 11 Specialization"
+    },
+    {
+      "id": "T02",
+      "category": "table",
+      "question": "How many credits of Major Electives are required?",
+      "keyword_rank": null,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 9 Semester-wise course break-up",
+      "semantic_rank": 1,
+      "semantic_best": 0.7018,
+      "semantic_top1": "p. 3 Credit Break-up of UG Curriculum in Elec"
+    },
+    {
+      "id": "T03",
+      "category": "table",
+      "question": "In which semester is the Minor Project (ECE498) and how many credits is it?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "pp. 9-10 Semester-wise course break-up",
+      "semantic_rank": 2,
+      "semantic_best": 0.7233,
+      "semantic_top1": "p. 10 Semester-wise course break-up"
+    },
+    {
+      "id": "T04",
+      "category": "table",
+      "question": "What is the L:T:P and credit count of Digital Electronics (ECE103)?",
+      "keyword_rank": 4,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 14 Syllabus of offered courses",
+      "semantic_rank": null,
+      "semantic_best": 0.7013,
+      "semantic_top1": "pp. 13-14 Syllabus of offered courses"
+    },
+    {
+      "id": "T05",
+      "category": "table",
+      "question": "Which specialization does VLSI Design (ECE351) count towards?",
+      "keyword_rank": 5,
+      "keyword_best": 1.0,
+      "keyword_top1": "pp. 22-23 Syllabus of offered courses",
+      "semantic_rank": 4,
+      "semantic_best": 0.7382,
+      "semantic_top1": "pp. 22-23 Syllabus of offered courses"
+    },
+    {
+      "id": "T06",
+      "category": "table",
+      "question": "How many credits are taken in the fifth semester?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 8 Semester-wise course break-up",
+      "semantic_rank": 1,
+      "semantic_best": 0.7214,
+      "semantic_top1": "p. 8 Semester-wise course break-up"
+    },
+    {
+      "id": "T07",
+      "category": "table",
+      "question": "What is the course code of Quantum Computing?",
+      "keyword_rank": 4,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 42 RECOMMENDED BOOK(S)",
+      "semantic_rank": null,
+      "semantic_best": 0.7681,
+      "semantic_top1": "p. 42 RECOMMENDED BOOK(S)"
+    },
+    {
+      "id": "T08",
+      "category": "table",
+      "question": "In which semester is Artificial Intelligence and Machine Learning offered?",
+      "keyword_rank": 3,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 21 Syllabus of offered courses",
+      "semantic_rank": 1,
+      "semantic_best": 0.6929,
+      "semantic_top1": "pp. 4-5 Detailed Break up Semester wise and Cate"
+    },
+    {
+      "id": "T09",
+      "category": "table",
+      "question": "How many credits are allotted to Basic Sciences courses?",
+      "keyword_rank": 3,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 4 Detailed Break up Semester wise and Cate",
+      "semantic_rank": 2,
+      "semantic_best": 0.7253,
+      "semantic_top1": "p. 4 Detailed Break up Semester wise and Cate"
+    },
+    {
+      "id": "P01",
+      "category": "paraphrase",
+      "question": "How many credits do I need to finish my degree?",
+      "keyword_rank": null,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 11 Specialization",
+      "semantic_rank": 1,
+      "semantic_best": 0.6687,
+      "semantic_top1": "p. 3 Credit Break-up of UG Curriculum in Elec"
+    },
+    {
+      "id": "P02",
+      "category": "paraphrase",
+      "question": "Do I have to pick a specialisation, or is it optional?",
+      "keyword_rank": null,
+      "keyword_best": 0.0,
+      "keyword_top1": "-",
+      "semantic_rank": 1,
+      "semantic_best": 0.5862,
+      "semantic_top1": "p. 11 Specialization"
+    },
+    {
+      "id": "P03",
+      "category": "paraphrase",
+      "question": "Can a 'Miscellaneous' elective count towards my specialisation?",
+      "keyword_rank": 4,
+      "keyword_best": 1.0,
+      "keyword_top1": "pp. 5-6 Detailed Break up Semester wise and Cate",
+      "semantic_rank": 1,
+      "semantic_best": 0.6022,
+      "semantic_top1": "p. 11 Specialization"
+    },
+    {
+      "id": "P04",
+      "category": "paraphrase",
+      "question": "Which course teaches the Smith chart and impedance matching?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 27 Syllabus of offered courses",
+      "semantic_rank": 1,
+      "semantic_best": 0.6627,
+      "semantic_top1": "p. 27 Syllabus of offered courses"
+    },
+    {
+      "id": "P05",
+      "category": "paraphrase",
+      "question": "Which elective is about solar panels and getting maximum power out of them?",
+      "keyword_rank": null,
+      "keyword_best": 1.0,
+      "keyword_top1": "pp. 22-23 Syllabus of offered courses",
+      "semantic_rank": null,
+      "semantic_best": 0.7098,
+      "semantic_top1": "p. 23 Syllabus of offered courses"
+    },
+    {
+      "id": "P06",
+      "category": "paraphrase",
+      "question": "Where will I learn about neural networks and backprop?",
+      "keyword_rank": 3,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 34 Syllabus of offered courses",
+      "semantic_rank": 3,
+      "semantic_best": 0.6475,
+      "semantic_top1": "pp. 34-35 Syllabus of offered courses"
+    },
+    {
+      "id": "P07",
+      "category": "paraphrase",
+      "question": "Which course teaches how a robot figures out where it is using Kalman filters?",
+      "keyword_rank": 2,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 40 RECOMMENDED BOOK(S)",
+      "semantic_rank": 2,
+      "semantic_best": 0.7221,
+      "semantic_top1": "p. 28 Syllabus of offered courses"
+    },
+    {
+      "id": "P08",
+      "category": "paraphrase",
+      "question": "What book should I read for the deep learning elective?",
+      "keyword_rank": 1,
+      "keyword_best": 1.0,
+      "keyword_top1": "pp. 34-35 Syllabus of offered courses",
+      "semantic_rank": 2,
+      "semantic_best": 0.6987,
+      "semantic_top1": "p. 39 RECOMMENDED BOOK(S)"
+    },
+    {
+      "id": "P09",
+      "category": "paraphrase",
+      "question": "When do we do the big final-year project and what is it worth?",
+      "keyword_rank": 4,
+      "keyword_best": 1.0,
+      "keyword_top1": "pp. 31-32 Syllabus of offered courses",
+      "semantic_rank": 1,
+      "semantic_best": 0.5794,
+      "semantic_top1": "p. 10 Semester-wise course break-up"
+    },
+    {
+      "id": "P10",
+      "category": "paraphrase",
+      "question": "Which course covers relays and circuit breakers for protecting the power grid?",
+      "keyword_rank": 2,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 38 ECE460: Power System Protection and Swit",
+      "semantic_rank": 3,
+      "semantic_best": 0.7235,
+      "semantic_top1": "p. 38 RECOMMENDED BOOK(S)"
+    },
+    {
+      "id": "U01",
+      "category": "unanswerable",
+      "question": "What is the tuition fee for the B.Tech ECE program?",
+      "keyword_rank": null,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 3 Department of Electrical Engineering > S",
+      "semantic_rank": null,
+      "semantic_best": 0.6268,
+      "semantic_top1": "p. 11 Specialization"
+    },
+    {
+      "id": "U02",
+      "category": "unanswerable",
+      "question": "Who is the Head of the Electrical Engineering department?",
+      "keyword_rank": null,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 2 Department of Electrical Engineering > S",
+      "semantic_rank": null,
+      "semantic_best": 0.7067,
+      "semantic_top1": "p. 2 Department of Electrical Engineering > S"
+    },
+    {
+      "id": "U03",
+      "category": "unanswerable",
+      "question": "What is the minimum attendance required to sit for exams?",
+      "keyword_rank": null,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 11 Specialization",
+      "semantic_rank": null,
+      "semantic_best": 0.5193,
+      "semantic_top1": "p. 4 Detailed Break up Semester wise and Cate"
+    },
+    {
+      "id": "U04",
+      "category": "unanswerable",
+      "question": "What was the average placement package for ECE students?",
+      "keyword_rank": null,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 11 Specialization",
+      "semantic_rank": null,
+      "semantic_best": 0.6621,
+      "semantic_top1": "p. 11 Specialization"
+    },
+    {
+      "id": "U05",
+      "category": "unanswerable",
+      "question": "What minimum CGPA is needed to graduate?",
+      "keyword_rank": null,
+      "keyword_best": 1.0,
+      "keyword_top1": "p. 11 Specialization",
+      "semantic_rank": null,
+      "semantic_best": 0.5646,
+      "semantic_top1": "p. 4 Detailed Break up Semester wise and Cate"
+    }
+  ]
+}

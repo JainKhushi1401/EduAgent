@@ -1,0 +1,9 @@
+FROM qwen2.5:7b
+
+# 8192 tokens fits in 6GB VRAM alongside the model weights.
+# The default is much larger and causes silent CPU offload (very slow).
+PARAMETER num_ctx 8192
+
+# Low temperature = consistent, well-formed JSON for tool calls.
+# Do not raise this while testing tool calling.
+PARAMETER temperature 0.1

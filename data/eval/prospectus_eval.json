@@ -1,0 +1,397 @@
+{
+  "document": "prospectus.pdf",
+  "description": "Retrieval test set for the SNU B.Tech ECE prospectus (2024-2028). A retrieved chunk is relevant if it is on one of 'pages' and contains at least one 'evidence' phrase. Pages were located automatically from the parsed text. Drafted with AI help and checked against the prospectus; add your own questions written without looking at the chunks.",
+  "questions": [
+    {
+      "id": "D01",
+      "category": "direct",
+      "question": "What is the requirement to earn a specialization in the ECE program?",
+      "answer": "At least 16 credits from one specialization track; 3 of the 16 may come from 'Miscellaneous' electives.",
+      "evidence": [
+        "minimum of 16 credits from a particular specialization"
+      ],
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "D02",
+      "category": "direct",
+      "question": "Which four specialization tracks does the ECE program offer?",
+      "answer": "Modern Energy Systems; Analog/RF and Communication Engineering; Embedded Systems and Computer Engineering; Sensors and Nano-electronics.",
+      "evidence": [
+        "following four specialization tracks"
+      ],
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "D03",
+      "category": "direct",
+      "question": "Which M.Tech programs does the EE department offer?",
+      "answer": "M.Tech in RF and Microwave Engineering, and M.Tech in VLSI & Embedded Systems.",
+      "evidence": [
+        "m. tech in rf and microwave engineering"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "D04",
+      "category": "direct",
+      "question": "What is the recommended textbook for Semiconductor Devices (ECE102)?",
+      "answer": "Solid State Electronic Devices by Ben G. Streetman and Sanjay Banerjee.",
+      "evidence": [
+        "ben g. streetman"
+      ],
+      "pages": [
+        13
+      ]
+    },
+    {
+      "id": "D05",
+      "category": "direct",
+      "question": "Which microcontrollers are covered in Embedded Systems Hardware (ECE202)?",
+      "answer": "8-bit: the 8051 and Arduino; then 32-bit microcontrollers.",
+      "evidence": [
+        "8-bit microcontrollers: 8051 microcontroller"
+      ],
+      "pages": [
+        15
+      ]
+    },
+    {
+      "id": "D06",
+      "category": "direct",
+      "question": "What are the textbooks for Control Systems (ECE301)?",
+      "answer": "M. Gopal, Control Systems: Principles and Design; N. Nise, Control Systems Engineering.",
+      "evidence": [
+        "m. gopal, control systems: principles and design"
+      ],
+      "pages": [
+        20
+      ]
+    },
+    {
+      "id": "D07",
+      "category": "direct",
+      "question": "Which hardware description language is taught in Digital Electronics (ECE103)?",
+      "answer": "Verilog.",
+      "evidence": [
+        "language reference manuals for verilog"
+      ],
+      "pages": [
+        14
+      ]
+    },
+    {
+      "id": "D08",
+      "category": "direct",
+      "question": "How many lecture hours are given to Sequential Circuit Design in ECE103?",
+      "answer": "11 hours.",
+      "evidence": [
+        "introduction to memories.; number of lecture hours: 11"
+      ],
+      "pages": [
+        14
+      ]
+    },
+    {
+      "id": "D09",
+      "category": "direct",
+      "question": "What is the recommended book for Artificial Intelligence and Machine Learning (ECE304)?",
+      "answer": "M. Gopal, Applied Machine Learning, 2nd edition, McGraw-Hill, 2022.",
+      "evidence": [
+        "applied machine learning"
+      ],
+      "pages": [
+        21
+      ]
+    },
+    {
+      "id": "D10",
+      "category": "direct",
+      "question": "What is the vision of the Electrical Engineering department?",
+      "answer": "To be a catalyst in imparting quality education and conducting valued research for the benefit of society.",
+      "evidence": [
+        "catalyst in imparting quality education"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "T01",
+      "category": "table",
+      "question": "What is the total number of credits in the B.Tech ECE curriculum?",
+      "answer": "163.",
+      "evidence": [
+        "total number of credits: 163"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "T02",
+      "category": "table",
+      "question": "How many credits of Major Electives are required?",
+      "answer": "29.",
+      "evidence": [
+        "category: major elective; credits: 29"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "T03",
+      "category": "table",
+      "question": "In which semester is the Minor Project (ECE498) and how many credits is it?",
+      "answer": "Seventh semester, 3 credits (L:T:P 0-0-3).",
+      "evidence": [
+        "course code: ece498; course title: minor project"
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "T04",
+      "category": "table",
+      "question": "What is the L:T:P and credit count of Digital Electronics (ECE103)?",
+      "answer": "3:1:1, 5 credits, offered in semester 2.",
+      "evidence": [
+        "ece103; course title: digital electronics; l:t:p: 3:1:1"
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "T05",
+      "category": "table",
+      "question": "Which specialization does VLSI Design (ECE351) count towards?",
+      "answer": "Sensors and Nano-electronics.",
+      "evidence": [
+        "ece351; major elective courses: vlsi design"
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "T06",
+      "category": "table",
+      "question": "How many credits are taken in the fifth semester?",
+      "answer": "23.",
+      "evidence": [
+        "[fifth semester] course title: semester credits; credits: 23"
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "T07",
+      "category": "table",
+      "question": "What is the course code of Quantum Computing?",
+      "answer": "ECE375.",
+      "evidence": [
+        "ece375; major elective courses: quantum computing"
+      ],
+      "pages": [
+        5
+      ]
+    },
+    {
+      "id": "T08",
+      "category": "table",
+      "question": "In which semester is Artificial Intelligence and Machine Learning offered?",
+      "answer": "Sixth semester (major core, 3 credits).",
+      "evidence": [
+        "ece304; course title: artificial intelligence and machine learning"
+      ],
+      "pages": [
+        4,
+        9
+      ]
+    },
+    {
+      "id": "T09",
+      "category": "table",
+      "question": "How many credits are allotted to Basic Sciences courses?",
+      "answer": "20.",
+      "evidence": [
+        "category: basic sciences (bs); credits: 20"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "P01",
+      "category": "paraphrase",
+      "question": "How many credits do I need to finish my degree?",
+      "answer": "163.",
+      "evidence": [
+        "total number of credits: 163"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "P02",
+      "category": "paraphrase",
+      "question": "Do I have to pick a specialisation, or is it optional?",
+      "answer": "Optional - a student may graduate without any particular specialization.",
+      "evidence": [
+        "may choose to graduate without any particular specialization"
+      ],
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "P03",
+      "category": "paraphrase",
+      "question": "Can a 'Miscellaneous' elective count towards my specialisation?",
+      "answer": "Yes, up to 3 of the 16 credits.",
+      "evidence": [
+        "3 credits may optionally be earned from electives under"
+      ],
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "P04",
+      "category": "paraphrase",
+      "question": "Which course teaches the Smith chart and impedance matching?",
+      "answer": "Electromagnetic Engineering (ECE205); also RF and Microwave Circuit Design (ECE356).",
+      "evidence": [
+        "smith chart, simple and double stub matching",
+        "smith chart, impedance and admittance"
+      ],
+      "pages": [
+        17,
+        27
+      ]
+    },
+    {
+      "id": "P05",
+      "category": "paraphrase",
+      "question": "Which elective is about solar panels and getting maximum power out of them?",
+      "answer": "Photovoltaic Power Generation (ECE352) - covers MPPT techniques.",
+      "evidence": [
+        "mppt technique"
+      ],
+      "pages": [
+        23
+      ]
+    },
+    {
+      "id": "P06",
+      "category": "paraphrase",
+      "question": "Where will I learn about neural networks and backprop?",
+      "answer": "Artificial Intelligence and Machine Learning (ECE304).",
+      "evidence": [
+        "multilayer perceptron networks, backpropagation"
+      ],
+      "pages": [
+        21
+      ]
+    },
+    {
+      "id": "P07",
+      "category": "paraphrase",
+      "question": "Which course teaches how a robot figures out where it is using Kalman filters?",
+      "answer": "Introduction to Robotics (ECE357).",
+      "evidence": [
+        "localization via kalman"
+      ],
+      "pages": [
+        28
+      ]
+    },
+    {
+      "id": "P08",
+      "category": "paraphrase",
+      "question": "What book should I read for the deep learning elective?",
+      "answer": "Goodfellow, Bengio and Courville, Deep Learning (MIT Press, 2016), among others.",
+      "evidence": [
+        "i. goodfellow, y. bengio"
+      ],
+      "pages": [
+        35
+      ]
+    },
+    {
+      "id": "P09",
+      "category": "paraphrase",
+      "question": "When do we do the big final-year project and what is it worth?",
+      "answer": "Major Project ECE499 in the eighth semester, 6 credits.",
+      "evidence": [
+        "ece499; course title: major project"
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "P10",
+      "category": "paraphrase",
+      "question": "Which course covers relays and circuit breakers for protecting the power grid?",
+      "answer": "Power System Protection and Switchgear (ECE460).",
+      "evidence": [
+        "over-current protection of transmission lines"
+      ],
+      "pages": [
+        38
+      ]
+    },
+    {
+      "id": "U01",
+      "category": "unanswerable",
+      "question": "What is the tuition fee for the B.Tech ECE program?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "id": "U02",
+      "category": "unanswerable",
+      "question": "Who is the Head of the Electrical Engineering department?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "id": "U03",
+      "category": "unanswerable",
+      "question": "What is the minimum attendance required to sit for exams?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "id": "U04",
+      "category": "unanswerable",
+      "question": "What was the average placement package for ECE students?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "id": "U05",
+      "category": "unanswerable",
+      "question": "What minimum CGPA is needed to graduate?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    }
+  ]
+}

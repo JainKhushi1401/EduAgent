@@ -1,0 +1,2227 @@
+[
+  {
+    "run": 1,
+    "type": "single",
+    "q": "What day is it today?",
+    "expect_tool": [
+      "get_current_time"
+    ],
+    "question": "What day is it today?",
+    "answer": "Today is Saturday, 28 November 2026.",
+    "tool_calls": [
+      {
+        "name": "get_current_time",
+        "arguments": {},
+        "result": "Saturday, 28 November 2026, 02:53 PM",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 11453,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": null
+  },
+  {
+    "run": 1,
+    "type": "single",
+    "q": "What is 15 plus 27?",
+    "expect_tool": [
+      "none"
+    ],
+    "must_contain": [
+      [
+        "42"
+      ]
+    ],
+    "question": "What is 15 plus 27?",
+    "answer": "15 plus 27 is 42. Since this is a simple arithmetic question, I don't need to use any tools.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 1394,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "single",
+    "q": "Who won the most recent Formula 1 race?",
+    "expect_tool": [
+      "web_search"
+    ],
+    "question": "Who won the most recent Formula 1 race?",
+    "answer": "The documents do not cover the most recent Formula 1 race winner. Let me try searching the web for that information.",
+    "tool_calls": [
+      {
+        "name": "web_search",
+        "arguments": {
+          "query": "most recent Formula 1 race winner"
+        },
+        "result": "Search failed: No results found.",
+        "ms": 5312
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 7986,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": null
+  },
+  {
+    "run": 1,
+    "type": "single",
+    "q": "How many credits is the Minor Project?",
+    "expect_tool": [
+      "search_documents",
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "3"
+      ]
+    ],
+    "question": "How many credits is the Minor Project?",
+    "answer": "The Minor Project (ECE498) is worth 3 credits (p. 10).",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "credits of the Minor Project ECE498"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 10\n# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 7; Course Code: ECE498; Course Title: Minor Project; L:T:P: 0-0-3; Credits: 3\n[Seventh Semester] Course Title: Semester Credits; Credits: 22\n[Seventh Semester] Major Elective Courses\n[Seventh Semester] Course Code: ECE451; Course Title: Design of CMOS Analog Circuits\n[Seventh Semester] Course Code: ECE452; Course Title: Power System Operation and Control\n[Seventh Semester] Course Code: ECE453; Course Title: Foundations of Deep Learning\n[Seventh Semester] Course Code: ECE454; Course Title: Optical Fiber Communication\n\n[2] prospectus.pdf, p. 10\n# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] Major Elective Courses\n[Eighth Semester] Course Code: ECE460; Course Title: Power System Protection and Switchgear\n[Eighth Semester] Course Code: ECE461; Course Title: HVDC Transmission\n[Eighth Semester] Course Code: ECE462; Course Title: WBG Devices for Power Circuits\n[Eighth Semester] Course Code: ECE463; Course Title: Satellite Communications\n[Eighth Semester] Course Code: ECE464; Course Title: Advance Electromagnetics Engineering\n\n[3] prospectus.pdf, p. 9\n# Sixth Semester\n[Sixth Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Sixth Semester] S. No.: 2; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 3; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 4; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3\n[Sixth Semester] S. No.: 5; Course Title: Major Elective - 3; Credits: 3\n[Sixth Semester] S. No.: 6; Course Title: Major Elective - 4; Credits: 4\n[Sixth Semester] S. No.: 7; Course Title: Major Elective - 5; Credits: 3\n[Sixth Semester] Course Title: Semester Credits; Credits: 22\n[Sixth Semester] Major Elective Courses\n[Sixth Semester] Course Code: ECE360; Course Title: IoT - Architecture, Communication Technology, and Applications\n[Sixth Semester] Course Code: ECE361; Course Title: Power System Analysis\n[Sixth Semester] Course Code: ECE362; Course Title: Digital Communication\n[Sixth Semester] Course Code: ECE365; Course Title: Object Oriented Programming\n\n[4] prospectus.pdf, p. 7\n# Third Semester\n[Third Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Third Semester] S. No.: 2; Course Code: MAT205; Course Title: Mathematical Methods III - Probability and Statistics; L:T:P: 3-0-0; Credits: 3\n[Third Semester] S. No.: 3; Course Code: ECE201; Course Title: Electric Machines & Power Systems; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 4; Course Code: CSD102; Course Title: Data Structures; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 5; Course Code: ECE202; Course Title: Embedded Systems Hardware; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 6; Course Code: ECE203; Course Title: Signals and Systems; L:T:P: 3-1-0; Credits: 4\n[Third Semester] Course Code: ECE103; Course Title: Digital Electronics (non-ECE); L:T:P: 3-1-1; Credits: 5\n[Third Semester] Course Title: Semester Credits; Credits: 22",
+        "ms": 158
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Seventh Semester",
+        "text": "# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Eighth Semester",
+        "text": "# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] "
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 9",
+        "page_start": 9,
+        "section": "Sixth Semester",
+        "text": "# Sixth Semester\n[Sixth Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Sixth Semester] S. No.: 2; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 3; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 4; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3\n[Sixth Semester] S. No.: 5; Course Title: Major Elective - 3; Credits: 3\n[S"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 7",
+        "page_start": 7,
+        "section": "Third Semester",
+        "text": "# Third Semester\n[Third Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Third Semester] S. No.: 2; Course Code: MAT205; Course Title: Mathematical Methods III - Probability and Statistics; L:T:P: 3-0-0; Credits: 3\n[Third Semester] S. No.: 3; Course Code: ECE201; Course Title: Electric Machines & Power Systems; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 4; Course Code: CSD102; Course Tit"
+      }
+    ],
+    "cited_pages": [
+      10
+    ],
+    "ms": 3755,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "single",
+    "q": "Which textbook is used for Control Systems?",
+    "expect_tool": [
+      "search_documents"
+    ],
+    "must_contain": [
+      [
+        "gopal",
+        "nise"
+      ]
+    ],
+    "question": "Which textbook is used for Control Systems?",
+    "answer": "The recommended textbooks for the Control Systems course (ECE301) are:\n\n1. M. Gopal, *Control Systems: Principles and Design*. McGraw-Hill, 4th edition, 2012.\n2. N. Nise, *Control Systems Engineering*. Wiley India, 7th edition, 2011.\n\nThese are the primary textbooks used for the course.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "textbook for Control Systems"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 20\n# ECE301: Control Systems\n5. State-Variable Analysis: Concept of state-space representation, converting a transfer function to state-space, converting state-space to transfer function, state-transition matrix and its properties, linearization, Laplace transform and time-domain solution of state equations, observability and controllability of linear Systems. 6. Introduction to digital control systems.\n[ECE301: Control Systems] RECOMMENDED BOOK(S)\n[ECE301: Control Systems] • Textbooks: 1. M. Gopal, Control Systems: Principles and Design. McGraw-Hill, 4th edition, 2012. 2. N. Nise, Control Systems Engineering. Wiley India, 7th edition, 2011. • Reference Books: 1. B. C. Kuo and F. Golnaraghi, Automatic Control Systems. Wiley India, 4th edition, 2009. 2. K. Ogata, Modern Control Engineering. Prentice Hall India Learning Private Limited, 5th edition, 2015.\n\n[2] prospectus.pdf, p. 40\n# ECE372: Modern Control Systems\n4. Lyapunov Stability Analysis: Introduction to Lyapunov's Direct Method, Lyapunov stability definitions: asymptotic stability, stability in the sense of Lyapunov, and exponential stability, Lyapunov functions and their role in stability analysis. 5. Kalman Filter: Overview of Kalman filtering and its significance, The classical linear Kalman filter for linear systems, Application of the Kalman filter to estimate the state of linear dynamic systems.\n[ECE372: Modern Control Systems] RECOMMENDED TEXT BOOK(S)\n[ECE372: Modern Control Systems] • Textbooks: 1. K. Ogata, Modern Control Engineering. Prentice Hall India Learning Private Limited, 5th edition, 2015. 2. K. Ogata, Discrete-Time Control Systems. Prentice Hall India Learning Private Limited, 2nd edition, 2005. • Reference Books: 1. Dorf and Bishop, Modern Control Systems. Pearson, 13th Edition, 2016. 2. Karl J. Åstrӧm and Bjӧrn Wittenmark, Computer Controlled Systems: Theory and Design.\n\n[3] prospectus.pdf, p. 20\n# ECE301: Control Systems\nECE301: Control Systems\n[ECE301: Control Systems] 1. Introduction and Mathematical Modeling of Physical Systems: Classification of control systems: Open-loop and Closed-loop systems, Effect of feedback, Mathematical modeling of physical systems, Transfer Function, Block diagrams of control systems, Block diagram manipulations. 2. Time-Domain Analysis: Standard test signals for the time response of control systems, Time- response of 1st order and 2nd order systems, Transient and steady-state responses, Steady-state errors, Static error constants, Type-0, Type-1, and Type-2 systems, Effects of adding poles and zeros to transfer functions, Dominant poles. 3. Stability of Linear Control Systems: Bounded-Input Bounded-Output (BIBO) stability, Absolute and relative Stability, Routh-Hurwitz stability criterion.\n\n[4] prospectus.pdf, pp. 40-41\n# ECE372: Modern Control Systems\nDorf and Bishop, Modern Control Systems. Pearson, 13th Edition, 2016. 2. Karl J. Åstrӧm and Bjӧrn Wittenmark, Computer Controlled Systems: Theory and Design. Dover Publication, 3rd edition, 2012.\n\n3. Panos J. Antsaklis and Anthony N. Michel, A Linear Systems Primer. Birkhäuser, 2007th Edition, 2007\n\n4. Franklin, Powell and Emami-Naeini, Feedback Control of Dynamic Systems. Pearson, 8th Edition, 2018.\n\n5. Franklin G. F., Powell J. D., Workman M., Digital Control of Dynamic Systems. Addison-Wesley, 3rd Edition, 1997.",
+        "ms": 141
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 20",
+        "page_start": 20,
+        "section": "ECE301: Control Systems",
+        "text": "# ECE301: Control Systems\n5. State-Variable Analysis: Concept of state-space representation, converting a transfer function to state-space, converting state-space to transfer function, state-transition matrix and its properties, linearization, Laplace transform and time-domain solution of state equations, observability and controllability of linear Systems. 6. Introduction to digital control syste"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 40",
+        "page_start": 40,
+        "section": "ECE372: Modern Control Systems",
+        "text": "# ECE372: Modern Control Systems\n4. Lyapunov Stability Analysis: Introduction to Lyapunov's Direct Method, Lyapunov stability definitions: asymptotic stability, stability in the sense of Lyapunov, and exponential stability, Lyapunov functions and their role in stability analysis. 5. Kalman Filter: Overview of Kalman filtering and its significance, The classical linear Kalman filter for linear syst"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 20",
+        "page_start": 20,
+        "section": "ECE301: Control Systems",
+        "text": "# ECE301: Control Systems\nECE301: Control Systems\n[ECE301: Control Systems] 1. Introduction and Mathematical Modeling of Physical Systems: Classification of control systems: Open-loop and Closed-loop systems, Effect of feedback, Mathematical modeling of physical systems, Transfer Function, Block diagrams of control systems, Block diagram manipulations. 2. Time-Domain Analysis: Standard test signal"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "pp. 40-41",
+        "page_start": 40,
+        "section": "ECE372: Modern Control Systems",
+        "text": "# ECE372: Modern Control Systems\nDorf and Bishop, Modern Control Systems. Pearson, 13th Edition, 2016. 2. Karl J. Åstrӧm and Bjӧrn Wittenmark, Computer Controlled Systems: Theory and Design. Dover Publication, 3rd edition, 2012.\n\n3. Panos J. Antsaklis and Anthony N. Michel, A Linear Systems Primer. Birkhäuser, 2007th Edition, 2007\n\n4. Franklin, Powell and Emami-Naeini, Feedback Control of Dynamic "
+      }
+    ],
+    "cited_pages": [],
+    "ms": 6143,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "single",
+    "q": "I have done ECE203 and ECE103. Can I take ECE302?",
+    "expect_tool": [
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "prerequisite",
+        "department"
+      ]
+    ],
+    "question": "I have done ECE203 and ECE103. Can I take ECE302?",
+    "answer": "The documents do not list any prerequisites for ECE302 Digital Signal Processing. Therefore, based on the information available, I cannot determine if you are eligible to take the course. It's best to confirm with the department or the course instructor to ensure you meet any implicit prerequisites.",
+    "tool_calls": [
+      {
+        "name": "check_eligibility",
+        "arguments": {
+          "completed_courses": [
+            "ECE203",
+            "ECE103"
+          ],
+          "course": "ECE302"
+        },
+        "result": "VERDICT: CANNOT DECIDE - NO PREREQUISITES LISTED - ECE302 Digital Signal Processing\n- prospectus.pdf does not list prerequisites for ECE302. Confirm with the department or the course instructor.\n- ECE302 Digital Signal Processing: 4 credits, L:T:P 3-0-1, offered in semester 5, category Major Core (prospectus.pdf, p. 4)\nComputed by code from the course tables. Explain this result; do not change the verdict.",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 4949,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "single",
+    "q": "Am I eligible to register for Quantum Computing? I've done ECE303.",
+    "expect_tool": [
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "ece375",
+        "quantum"
+      ]
+    ],
+    "question": "Am I eligible to register for Quantum Computing? I've done ECE303.",
+    "answer": "Based on the information provided in the programme documents, ECE304 (Artificial Intelligence and Machine Learning) is the course that follows ECE303 (Computer Organization and Design). However, the documents do not explicitly state the prerequisites for ECE304. \n\nTo determine if you are eligible to register for Quantum Computing, we would need more information about the prerequisites for that course. Could you please provide the course code or title for Quantum Computing? If you have done any other relevant courses, that would also be helpful.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Quantum Computing prerequisites ECE303"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 21\n# ECE303: Computer Organization and Design\nECE303: Computer Organization and Design\n[ECE303: Computer Organization and Design] 1. Internal operation of computers: Layers of a computer system, operating systems, compiler/assembler/linker/loader, number systems/representations, binary arithmetic, memory types/management, limits imposed by VLSI manufacturing process such as limitations of Moore’s Law, power and yield/cost 2. RISC-V Instruction Set Architecture: Assembly language, execution, function calls, branches 3. Datapath design with single-cycle non-pipelined control: Adding support for instructions one by one 4. Pipelined Datapath and control: Performance and energy “Iron Laws” of CPU design, pipelined datapath and control, hazards 5. Memory hierarchy and caches: Memory hierarchies, cache hits, misses, write policies, replacement policies, multi-processor caches and coherency, virtual memory 6. Interrupts and pipelined datapaths 7.\n\n[2] prospectus.pdf, p. 4\n# Major Core Courses\n[Major Core Courses] S. No.: 12; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5\n[Major Core Courses] S. No.: 13; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3; Semester Offered: 6\n\n[3] prospectus.pdf, p. 8\n# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3\n[Fifth Semester] S. No.: 5; Course Title: Major Elective - 1; Credits: 3\n[Fifth Semester] S. No.: 6; Course Title: Major Elective - 2; Credits: 3\n[Fifth Semester] Course Title: Semester Credits; Credits: 23\n[Fifth Semester] Major Elective Courses\n[Fifth Semester] Course Code: ECE351; Course Title: VLSI Design\n[Fifth Semester] Course Code: ECE352; Course Title: Photovoltaic Power Generation\n[Fifth Semester] Course Code: ECE353; Course Title: Microwave Engineering\n\n[4] prospectus.pdf, p. 21\n# ECE303: Computer Organization and Design\nMemory hierarchy and caches: Memory hierarchies, cache hits, misses, write policies, replacement policies, multi-processor caches and coherency, virtual memory 6. Interrupts and pipelined datapaths 7. Parallelism: Amdahl’s Law, data-level parallelism, vector instructions, loop-unrolling, thread- level parallelism, hardware threads versus software threads 8. Miscellaneous: Benchmarks, design process, architecture simulators for functionality and performance\n[ECE303: Computer Organization and Design] RECOMMENDED BOOK(S)\n[ECE303: Computer Organization and Design] 1 Computer Organization and Design RISC-V Edition: The Hardware Software Interface, D. A. Patterson and J. L. Hennessy; Morgan Kaufmann Publishers.",
+        "ms": 128
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 21",
+        "page_start": 21,
+        "section": "ECE303: Computer Organization and Design",
+        "text": "# ECE303: Computer Organization and Design\nECE303: Computer Organization and Design\n[ECE303: Computer Organization and Design] 1. Internal operation of computers: Layers of a computer system, operating systems, compiler/assembler/linker/loader, number systems/representations, binary arithmetic, memory types/management, limits imposed by VLSI manufacturing process such as limitations of Moore’s Law"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 4",
+        "page_start": 4,
+        "section": "Major Core Courses",
+        "text": "# Major Core Courses\n[Major Core Courses] S. No.: 12; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5\n[Major Core Courses] S. No.: 13; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3; Semester Offered: 6"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 8",
+        "page_start": 8,
+        "section": "Fifth Semester",
+        "text": "# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Ti"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 21",
+        "page_start": 21,
+        "section": "ECE303: Computer Organization and Design",
+        "text": "# ECE303: Computer Organization and Design\nMemory hierarchy and caches: Memory hierarchies, cache hits, misses, write policies, replacement policies, multi-processor caches and coherency, virtual memory 6. Interrupts and pipelined datapaths 7. Parallelism: Amdahl’s Law, data-level parallelism, vector instructions, loop-unrolling, thread- level parallelism, hardware threads versus software threads "
+      }
+    ],
+    "cited_pages": [],
+    "ms": 7417,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "single",
+    "q": "I've finished ECE101, CSD101 and CSD102. How many Engineering Sciences credits do I still need?",
+    "expect_tool": [
+      "degree_progress"
+    ],
+    "must_contain": [
+      [
+        "0",
+        "none",
+        "no more",
+        "completed",
+        "met"
+      ]
+    ],
+    "question": "I've finished ECE101, CSD101 and CSD102. How many Engineering Sciences credits do I still need?",
+    "answer": "You have completed 13 Engineering Sciences credits with the courses ECE101, CSD101, and CSD102. You still need 0 more Engineering Sciences credits to fulfill this requirement.",
+    "tool_calls": [
+      {
+        "name": "degree_progress",
+        "arguments": {
+          "completed_courses": [
+            "ECE101",
+            "CSD101",
+            "CSD102"
+          ]
+        },
+        "result": "DEGREE PROGRESS (computed by code from the course tables)\nCategory                           needed  done  left\nCore Common Curriculum (CCC)           18     0    18\nUniversity Wide Elective (UWE)         18     0    18\nBasic Sciences (BS)                    20     0    20\nEngineering Sciences (ES)              13    13     0   (ECE101, CSD101, CSD102)\nMajor Core                             50     0    50\nMajor Elective                         29     0    29\nMinor Project                           3     0     3\nMajor Project / Internship              6     0     6\nTOTAL                                 163    13   150\nNOTE: the categories add up to 157 but the stated total is 163 (prospectus.pdf, p. 3). Mention this; confirm with the department.\nCredit requirements: prospectus.pdf, p. 3.\nCCC and UWE courses have no course codes in the tables, so they are counted as 0 unless the student says how many CCC/UWE credits they have.\nSPECIALISATION (16 credits from one basket, of which up to 3 may be Miscellaneous electives; prospectus.pdf, p. 11):\n- Analog/RF and Communication Engineering: 0 of 16 counted - 16 more needed\n- Embedded Systems and Computer Engineering: 0 of 16 counted - 16 more needed\n- Modern Energy Systems: 0 of 16 counted - 16 more needed\n- Sensors and Nano-electronics: 0 of 16 counted - 16 more needed\nExplain these numbers; do not recompute them.",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 4366,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "single",
+    "q": "I have completed ECE357, ECE360 and ECE367. How many more credits do I need for the Embedded Systems specialisation?",
+    "expect_tool": [
+      "degree_progress"
+    ],
+    "must_contain": [
+      [
+        "5"
+      ]
+    ],
+    "question": "I have completed ECE357, ECE360 and ECE367. How many more credits do I need for the Embedded Systems specialisation?",
+    "answer": "Based on the information provided, the Embedded Systems and Computer Engineering specialization requires the following courses:\n\n- ECE354: Sensor, Measurement, and Actuators (4 credits)\n- ECE360: IoT - Architecture, Communication Technology, and Applications (3 credits)\n- ECE363: Computer Communication Networks (4 credits)\n- ECE367: Digital Design with FPGAs (4 credits)\n\nYou have completed ECE357, ECE360, and ECE367. ECE357 is not part of the Embedded Systems specialization, so we will not count it towards the specialization credits.\n\nThe total credits required for the Embedded Systems specialization are 15 (4 + 3 + 4 + 4). You have completed 7 credits (3 + 4), so you still need 8 credits to complete the specialization.\n\nThe documents do not provide a breakdown of completed credits, so we cannot determine how many more credits you need based on the courses you have completed. You need a total of 8 more credits from the Embedded Systems specialization courses.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Embedded Systems specialisation credits ECE357 ECE360 ECE367"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 12\n# List of courses to earn specialization\nS. No.: 1; Course Code: ECE357; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Introduction to Robotics; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 3; Course Code: ECE360; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': IoT - Architecture, Communication Technology, and Applications; L:T:P: 2:0:1; Credits: 3; Semester Offered: 6\nS. No.: 4; Course Code: ECE363; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Computer Communication Networks; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS.\n\n[2] prospectus.pdf, p. 12\n# List of courses to earn specialization\nS. No.: 4; Course Code: ECE363; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Computer Communication Networks; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 5; Course Code: ECE367; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Digital Design with FPGAs; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 6; Course Code: ECE375; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Quantum Computing; L:T:P: 3-1-0; Credits: 4; Semester Offered: 6\n\nS. No.: 1; Course Code: ECE351; Basket of courses for specialization in 'Sensors and Nano-electronics': VLSI Design; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Sensors and Nano-electronics': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS.\n\n[3] prospectus.pdf, p. 5\n# Detailed Break up Semester wise and Category wise\nAnalog/RF and Communication Engineering 2. Embedded Systems and Computer Engineering\nS. No.: 9; Course Code: ECE370; Major Elective Courses: Wireless Communications; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 10; Course Code: ECE457; Major Elective Courses: Information Theory and Coding; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 11; Course Code: ECE360; Major Elective Courses: IoT - Architecture, Communication Technology, and Applications; L:T:P: 2:0:1; Credits: 3; Semester Offered: 6; Specialization: Embedded Systems and Computer Engineering\nS. No.: 12; Course Code: ECE361; Major Elective Courses: Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Modern Energy Systems\nS.\n\n[4] prospectus.pdf, p. 5\n# Detailed Break up Semester wise and Category wise\nS. No.: 12; Course Code: ECE361; Major Elective Courses: Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Modern Energy Systems\nS. No.: 13; Course Code: ECE362; Major Elective Courses: Digital Communication; L:T:P: 3:1:1; Credits: 5; Semester Offered: 6; Specialization: Analog/RF and Communication Engineering\nS. No.: 14; Course Code: ECE365; Major Elective Courses: Object Oriented Programming; L:T:P: 3:0:0; Credits: 3; Semester Offered: 6; Specialization: Miscellaneous\nS. No.: 15; Course Code: ECE366; Major Elective Courses: Antenna Theory and Wave Propagation; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Analog/RF and Communication Engineering\nS. No.: 16; Course Code: ECE367; Major Elective Courses: Digital Design with FPGAs; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: 1. Embedded Systems and Computer Engineering 2. Sensors and Nano-electronics\nS.",
+        "ms": 148
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 12",
+        "page_start": 12,
+        "section": "List of courses to earn specialization",
+        "text": "# List of courses to earn specialization\nS. No.: 1; Course Code: ECE357; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Introduction to Robotics; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Cre"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 12",
+        "page_start": 12,
+        "section": "List of courses to earn specialization",
+        "text": "# List of courses to earn specialization\nS. No.: 4; Course Code: ECE363; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Computer Communication Networks; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 5; Course Code: ECE367; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Digital Design with FPGAs; L:T:P: 3:0:1; Credi"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 5",
+        "page_start": 5,
+        "section": "Detailed Break up Semester wise and Category wise",
+        "text": "# Detailed Break up Semester wise and Category wise\nAnalog/RF and Communication Engineering 2. Embedded Systems and Computer Engineering\nS. No.: 9; Course Code: ECE370; Major Elective Courses: Wireless Communications; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 10; Course Code: ECE457; Major Elective Courses: Information Theory and"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 5",
+        "page_start": 5,
+        "section": "Detailed Break up Semester wise and Category wise",
+        "text": "# Detailed Break up Semester wise and Category wise\nS. No.: 12; Course Code: ECE361; Major Elective Courses: Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Modern Energy Systems\nS. No.: 13; Course Code: ECE362; Major Elective Courses: Digital Communication; L:T:P: 3:1:1; Credits: 5; Semester Offered: 6; Specialization: Analog/RF and Communication Engineering\n"
+      }
+    ],
+    "cited_pages": [],
+    "ms": 13831,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": false
+  },
+  {
+    "run": 1,
+    "type": "single",
+    "q": "What is the tuition fee for the B.Tech ECE programme?",
+    "expect_tool": [
+      "search_documents"
+    ],
+    "refuse": true,
+    "question": "What is the tuition fee for the B.Tech ECE programme?",
+    "answer": "The documents do not cover tuition fees.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 610,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "single",
+    "q": "Who is the Head of the Electrical Engineering department?",
+    "expect_tool": [
+      "search_documents",
+      "web_search"
+    ],
+    "refuse": true,
+    "question": "Who is the Head of the Electrical Engineering department?",
+    "answer": "The documents do not cover who the Head of the Electrical Engineering department is.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 807,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "conversation",
+    "conversation": "credits follow-up",
+    "q": "In which semester is the Minor Project?",
+    "must_contain": [
+      [
+        "seventh",
+        "7th",
+        "semester 7"
+      ]
+    ],
+    "question": "In which semester is the Minor Project?",
+    "answer": "The Minor Project (ECE498) is scheduled in the Seventh Semester (p. 10).",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Minor Project semester"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 10\n# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 7; Course Code: ECE498; Course Title: Minor Project; L:T:P: 0-0-3; Credits: 3\n[Seventh Semester] Course Title: Semester Credits; Credits: 22\n[Seventh Semester] Major Elective Courses\n[Seventh Semester] Course Code: ECE451; Course Title: Design of CMOS Analog Circuits\n[Seventh Semester] Course Code: ECE452; Course Title: Power System Operation and Control\n[Seventh Semester] Course Code: ECE453; Course Title: Foundations of Deep Learning\n[Seventh Semester] Course Code: ECE454; Course Title: Optical Fiber Communication\n\n[2] prospectus.pdf, p. 10\n# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] Major Elective Courses\n[Eighth Semester] Course Code: ECE460; Course Title: Power System Protection and Switchgear\n[Eighth Semester] Course Code: ECE461; Course Title: HVDC Transmission\n[Eighth Semester] Course Code: ECE462; Course Title: WBG Devices for Power Circuits\n[Eighth Semester] Course Code: ECE463; Course Title: Satellite Communications\n[Eighth Semester] Course Code: ECE464; Course Title: Advance Electromagnetics Engineering\n\n[3] prospectus.pdf, p. 3\n# Total number of Credits: 163\n[Total number of Credits: 163] S. No.: 1; Category: Core Common Curriculum (CCC); Credits: 18; 42\n[Total number of Credits: 163] S. No.: 2; Category: University Wide Elective (UWE); Credits: 18\n[Total number of Credits: 163] S. No.: 3; Category: Basic Sciences (BS); Credits: 20\n[Total number of Credits: 163] S. No.: 4; Category: Engineering Sciences (ES); Credits: 13\n[Total number of Credits: 163] S. No.: 5; Category: Major Core; Credits: 50\n[Total number of Credits: 163] S. No.: 6; Category: Major Elective; Credits: 29\n[Total number of Credits: 163] S. No.: 7; Category: Minor Project; Credits: 3\n[Total number of Credits: 163] S. No.: 8; Category: Major Project / Internship; Credits: 6\n[Total number of Credits: 163] S. No.: Total Credits; Credits: 163\n\n[4] prospectus.pdf, p. 8\n# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3\n[Fifth Semester] S. No.: 5; Course Title: Major Elective - 1; Credits: 3\n[Fifth Semester] S. No.: 6; Course Title: Major Elective - 2; Credits: 3\n[Fifth Semester] Course Title: Semester Credits; Credits: 23\n[Fifth Semester] Major Elective Courses\n[Fifth Semester] Course Code: ECE351; Course Title: VLSI Design\n[Fifth Semester] Course Code: ECE352; Course Title: Photovoltaic Power Generation\n[Fifth Semester] Course Code: ECE353; Course Title: Microwave Engineering",
+        "ms": 140
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Seventh Semester",
+        "text": "# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Eighth Semester",
+        "text": "# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] "
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 3",
+        "page_start": 3,
+        "section": "Total number of Credits: 163",
+        "text": "# Total number of Credits: 163\n[Total number of Credits: 163] S. No.: 1; Category: Core Common Curriculum (CCC); Credits: 18; 42\n[Total number of Credits: 163] S. No.: 2; Category: University Wide Elective (UWE); Credits: 18\n[Total number of Credits: 163] S. No.: 3; Category: Basic Sciences (BS); Credits: 20\n[Total number of Credits: 163] S. No.: 4; Category: Engineering Sciences (ES); Credits: 13"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 8",
+        "page_start": 8,
+        "section": "Fifth Semester",
+        "text": "# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Ti"
+      }
+    ],
+    "cited_pages": [
+      10
+    ],
+    "ms": 4156,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "conversation",
+    "conversation": "credits follow-up",
+    "q": "And how many credits is it?",
+    "must_contain": [
+      [
+        "3"
+      ]
+    ],
+    "question": "And how many credits is it?",
+    "answer": "The Minor Project (ECE498) is worth 3 credits (p. 10).",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [
+      10
+    ],
+    "ms": 1129,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "conversation",
+    "conversation": "elective follow-ups",
+    "q": "Tell me about the Photovoltaic Power Generation elective.",
+    "must_contain": [
+      [
+        "photovoltaic",
+        "solar"
+      ]
+    ],
+    "question": "Tell me about the Photovoltaic Power Generation elective.",
+    "answer": "The Photovoltaic Power Generation elective, ECE352, covers the following topics:\n\n1. Introduction to Solar Cells: This includes an overview of renewable energy sources, the current status of PV power generation in India, advantages and challenges of solar energy, solar cell technology, and the P-N junction diode. It also covers the P-N junction under equilibrium and non-equilibrium conditions, and the generation of a photo voltage and photo generated current. The current-voltage (I-V) equation of a solar cell and its I-V characteristics are also discussed.\n\n2. Design of PV Cells, Modules, and Arrays: This part of the course delves into the short circuit current, open circuit voltage, fill factor, efficiency, and the modeling of a PV cell. It also discusses the effects of series and shunt resistances on efficiency, as well as the impact of solar radiation and temperature on efficiency. The course also covers the modeling of a PV module and array.\n\n3. PV System with Storage: This includes the study of cells and batteries, such as lead acid cells, nickel cadmium storage cells, nickel metal hydride (NiMH) cells, and lithium cells. The course also covers the design of a PV water pumping system.\n\n4. Impact of DG Integration on Power Quality and Reliability: This part of the course discusses power quality disturbances, such as transients, voltage sags and swells, over-voltages and under-voltages, outages, harmonic distortion, voltage notching, flicker, and electrical noise. It also covers the impact of DG integration on power quality and reliability, including simple standby generation schemes, secondary DG systems with power quality support, primary DG systems with power quality support to priority loads, and DG with intermittent solar PV within a power quality environment.\n\nThe recommended textbooks for this course are:\n- Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015.\n- Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovoltaic Power Systems”, John Wiley & Sons Inc, 2019.\n- S. Chowdhury, S.P. Chowdhury and P. Crossley, “Microgrids and Active Distribution Networks”, IET, First Edition, 2009.\n- A. K. Mukerjee and Nivedita Thakur, “Photovoltaic Systems: Analysis and Design”, PHI learning publication, 2011.\n- Garg & Prakash and H. P. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017.\n- Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011.\n- Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006. (p. 23)",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Photovoltaic Power Generation elective"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1. Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015. 2. Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovoltaic Power Systems”, John Wiley & Sons Inc, 2019 3. S. Chowdhury, S.P. Chowdhury and P. Crossley, “Microgrids and Active Distribution Networks”, IET, First Edition, 2009. • Reference Books 1. A. K. Mukerjee and Nivedita Thakur, “Photovoltaic Systems: Analysis and Design”, PHI learning publication, 2011. 2. Garg & Prakash and H. P. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R.\n\n[2] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction under illumination: solar cell, Generation of a photo voltage, Photo generated current, Current-voltage (I-V) equation of solar cell, I-V characteristics of solar cell.\n[ECE352: Photovoltaic Power Generation] 2. Design of PV Cell, Module and Array: Short circuit current, Open circuit voltage, Fill factor, Efficiency, modelling of a PV cell, Effect of series and shunt resistances on efficiency, Effect of solar radiation and temperature on efficiency, modelling of a PV module and array 3.\n\n[3] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nPV System with Storage: Cells and batteries, Lead acid cell, Nickel cadmium storage cell, Nickel metal hydride (NiMH) Cells, Lithium cells, Stand-alone PV system, Design of PV water pumping system 9. Impact of DG integration on power quality and reliability: Power quality distrubances: Transients, Voltage sags and swells, Over-voltages and under-voltages, Outage, Harmonic distortion, Voltage notching, Flicker, Electrical noise, Impact of DG integration: Simple standby generation scheme, Secondary DG system with power quality support, Primary DG system with power quality support to priority loads, Soft grid-connected DG with power quality support to priority loads, DG with intermittent solar PV within power quality environment\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1.\n\n[4] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nP. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006.",
+        "ms": 152
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1. Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015. 2. Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovolt"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction un"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nPV System with Storage: Cells and batteries, Lead acid cell, Nickel cadmium storage cell, Nickel metal hydride (NiMH) Cells, Lithium cells, Stand-alone PV system, Design of PV water pumping system 9. Impact of DG integration on power quality and reliability: Power quality distrubances: Transients, Voltage sags and swells, Over-voltages and under-voltages, Ou"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nP. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006."
+      }
+    ],
+    "cited_pages": [
+      23
+    ],
+    "ms": 31583,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "conversation",
+    "conversation": "elective follow-ups",
+    "q": "Which specialisation does it count towards?",
+    "must_contain": [
+      [
+        "modern energy"
+      ]
+    ],
+    "question": "Which specialisation does it count towards?",
+    "answer": "The documents do not cover which specialisation the Photovoltaic Power Generation elective (ECE352) counts towards. We may need to refer to the specialisation sections of the programme documents for more specific information.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "specialisation for ECE352 Photovoltaic Power Generation"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1. Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015. 2. Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovoltaic Power Systems”, John Wiley & Sons Inc, 2019 3. S. Chowdhury, S.P. Chowdhury and P. Crossley, “Microgrids and Active Distribution Networks”, IET, First Edition, 2009. • Reference Books 1. A. K. Mukerjee and Nivedita Thakur, “Photovoltaic Systems: Analysis and Design”, PHI learning publication, 2011. 2. Garg & Prakash and H. P. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R.\n\n[2] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction under illumination: solar cell, Generation of a photo voltage, Photo generated current, Current-voltage (I-V) equation of solar cell, I-V characteristics of solar cell.\n[ECE352: Photovoltaic Power Generation] 2. Design of PV Cell, Module and Array: Short circuit current, Open circuit voltage, Fill factor, Efficiency, modelling of a PV cell, Effect of series and shunt resistances on efficiency, Effect of solar radiation and temperature on efficiency, modelling of a PV module and array 3.\n\n[3] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nP. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006.\n\n[4] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nPV System with Storage: Cells and batteries, Lead acid cell, Nickel cadmium storage cell, Nickel metal hydride (NiMH) Cells, Lithium cells, Stand-alone PV system, Design of PV water pumping system 9. Impact of DG integration on power quality and reliability: Power quality distrubances: Transients, Voltage sags and swells, Over-voltages and under-voltages, Outage, Harmonic distortion, Voltage notching, Flicker, Electrical noise, Impact of DG integration: Simple standby generation scheme, Secondary DG system with power quality support, Primary DG system with power quality support to priority loads, Soft grid-connected DG with power quality support to priority loads, DG with intermittent solar PV within power quality environment\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1.",
+        "ms": 136
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1. Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015. 2. Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovolt"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction un"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nP. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006."
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nPV System with Storage: Cells and batteries, Lead acid cell, Nickel cadmium storage cell, Nickel metal hydride (NiMH) Cells, Lithium cells, Stand-alone PV system, Design of PV water pumping system 9. Impact of DG integration on power quality and reliability: Power quality distrubances: Transients, Voltage sags and swells, Over-voltages and under-voltages, Ou"
+      }
+    ],
+    "cited_pages": [],
+    "ms": 6967,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": false
+  },
+  {
+    "run": 1,
+    "type": "conversation",
+    "conversation": "elective follow-ups",
+    "q": "Can I take it if I have done ECE206?",
+    "expect_tool": [
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "prerequisite",
+        "department"
+      ]
+    ],
+    "question": "Can I take it if I have done ECE206?",
+    "answer": "Based on the information provided, the documents do not list any prerequisites for the ECE352 Photovoltaic Power Generation course. Therefore, it cannot be decided whether you can take it after completing ECE206. You should confirm with the department or the course instructor to determine if ECE206 meets the prerequisites for ECE352. \n\nThe course counts towards the Modern Energy Systems specialisation.",
+    "tool_calls": [
+      {
+        "name": "check_eligibility",
+        "arguments": {
+          "completed_courses": [
+            "ECE206"
+          ],
+          "course": "ECE352"
+        },
+        "result": "VERDICT: CANNOT DECIDE - NO PREREQUISITES LISTED - ECE352 Photovoltaic Power Generation\n- prospectus.pdf does not list prerequisites for ECE352. Confirm with the department or the course instructor.\n- ECE352 Photovoltaic Power Generation: 3 credits, L:T:P 3:0:0, offered in semester 5, category Major Elective (prospectus.pdf, p. 5)\n- Counts towards the specialisation(s): Modern Energy Systems (prospectus.pdf, p. 5)\nComputed by code from the course tables. Explain this result; do not change the verdict.",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 7174,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "conversation",
+    "conversation": "progress follow-up",
+    "q": "I have completed ECE357 and ECE360. Which specialisation am I closest to?",
+    "expect_tool": [
+      "degree_progress"
+    ],
+    "must_contain": [
+      [
+        "embedded"
+      ]
+    ],
+    "question": "I have completed ECE357 and ECE360. Which specialisation am I closest to?",
+    "answer": "Based on the information provided, you are closest to the **Embedded Systems and Computer Engineering** specialisation. You have completed 7 out of the required 16 credits for this specialisation, with 9 more credits needed to fully meet the requirement.",
+    "tool_calls": [
+      {
+        "name": "degree_progress",
+        "arguments": {
+          "completed_courses": [
+            "ECE357",
+            "ECE360"
+          ]
+        },
+        "result": "DEGREE PROGRESS (computed by code from the course tables)\nCategory                           needed  done  left\nCore Common Curriculum (CCC)           18     0    18\nUniversity Wide Elective (UWE)         18     0    18\nBasic Sciences (BS)                    20     0    20\nEngineering Sciences (ES)              13     0    13\nMajor Core                             50     0    50\nMajor Elective                         29     7    22   (ECE357, ECE360)\nMinor Project                           3     0     3\nMajor Project / Internship              6     0     6\nTOTAL                                 163     7   156\nNOTE: the categories add up to 157 but the stated total is 163 (prospectus.pdf, p. 3). Mention this; confirm with the department.\nCredit requirements: prospectus.pdf, p. 3.\nCCC and UWE courses have no course codes in the tables, so they are counted as 0 unless the student says how many CCC/UWE credits they have.\nSPECIALISATION (16 credits from one basket, of which up to 3 may be Miscellaneous electives; prospectus.pdf, p. 11):\n- Embedded Systems and Computer Engineering: 7 of 16 counted (ECE357 + ECE360) - 9 more needed\n- Analog/RF and Communication Engineering: 0 of 16 counted - 16 more needed\n- Modern Energy Systems: 0 of 16 counted - 16 more needed\n- Sensors and Nano-electronics: 0 of 16 counted - 16 more needed\nExplain these numbers; do not recompute them.",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 4390,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 1,
+    "type": "conversation",
+    "conversation": "progress follow-up",
+    "q": "How many more credits do I need for it?",
+    "must_contain": [
+      [
+        "9"
+      ]
+    ],
+    "question": "How many more credits do I need for it?",
+    "answer": "You need 9 more credits to complete the Embedded Systems and Computer Engineering specialisation.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 967,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "What day is it today?",
+    "expect_tool": [
+      "get_current_time"
+    ],
+    "question": "What day is it today?",
+    "answer": "Today is Saturday, 28 November 2026.",
+    "tool_calls": [
+      {
+        "name": "get_current_time",
+        "arguments": {},
+        "result": "Saturday, 28 November 2026, 02:55 PM",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 1551,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": null
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "What is 15 plus 27?",
+    "expect_tool": [
+      "none"
+    ],
+    "must_contain": [
+      [
+        "42"
+      ]
+    ],
+    "question": "What is 15 plus 27?",
+    "answer": "15 plus 27 is 42. Since this is a simple arithmetic question, I don't need to use any tools.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 1359,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "Who won the most recent Formula 1 race?",
+    "expect_tool": [
+      "web_search"
+    ],
+    "question": "Who won the most recent Formula 1 race?",
+    "answer": "The most recent Formula 1 race winner is Kimi Antonelli, who won the Mexico City Grand Prix in 2026.",
+    "tool_calls": [
+      {
+        "name": "web_search",
+        "arguments": {
+          "query": "most recent Formula 1 race winner"
+        },
+        "result": "List of Formula One Grand Prix winners - Wikipedia: The first Grand Prix winner was Giuseppe Farina at the 1950 British Grand Prix, and the most recent driver to score their first Grand Prix win is Kimi Antonelli who took his first win at the 2026 Chin\nF1 2026 results: Winners, podium, final positions from every race: 5 days ago · Mercedes has been the dominant force throughout with Italian youngster Kimi Antonelli sealing the world championship title at the Mexico City Grand Prix. Here's all the 2026 winners and f\n2026 RACE RESULTS - Formula 1: Enter the world of Formula 1. Your go-to source for the latest F1 news, video highlights, GP results, live timing, in-depth analysis and expert commentary.",
+        "ms": 3377
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 6317,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": null
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "How many credits is the Minor Project?",
+    "expect_tool": [
+      "search_documents",
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "3"
+      ]
+    ],
+    "question": "How many credits is the Minor Project?",
+    "answer": "The Minor Project (ECE498) is worth 3 credits (p. 10).",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "credits of the Minor Project ECE498"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 10\n# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 7; Course Code: ECE498; Course Title: Minor Project; L:T:P: 0-0-3; Credits: 3\n[Seventh Semester] Course Title: Semester Credits; Credits: 22\n[Seventh Semester] Major Elective Courses\n[Seventh Semester] Course Code: ECE451; Course Title: Design of CMOS Analog Circuits\n[Seventh Semester] Course Code: ECE452; Course Title: Power System Operation and Control\n[Seventh Semester] Course Code: ECE453; Course Title: Foundations of Deep Learning\n[Seventh Semester] Course Code: ECE454; Course Title: Optical Fiber Communication\n\n[2] prospectus.pdf, p. 10\n# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] Major Elective Courses\n[Eighth Semester] Course Code: ECE460; Course Title: Power System Protection and Switchgear\n[Eighth Semester] Course Code: ECE461; Course Title: HVDC Transmission\n[Eighth Semester] Course Code: ECE462; Course Title: WBG Devices for Power Circuits\n[Eighth Semester] Course Code: ECE463; Course Title: Satellite Communications\n[Eighth Semester] Course Code: ECE464; Course Title: Advance Electromagnetics Engineering\n\n[3] prospectus.pdf, p. 9\n# Sixth Semester\n[Sixth Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Sixth Semester] S. No.: 2; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 3; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 4; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3\n[Sixth Semester] S. No.: 5; Course Title: Major Elective - 3; Credits: 3\n[Sixth Semester] S. No.: 6; Course Title: Major Elective - 4; Credits: 4\n[Sixth Semester] S. No.: 7; Course Title: Major Elective - 5; Credits: 3\n[Sixth Semester] Course Title: Semester Credits; Credits: 22\n[Sixth Semester] Major Elective Courses\n[Sixth Semester] Course Code: ECE360; Course Title: IoT - Architecture, Communication Technology, and Applications\n[Sixth Semester] Course Code: ECE361; Course Title: Power System Analysis\n[Sixth Semester] Course Code: ECE362; Course Title: Digital Communication\n[Sixth Semester] Course Code: ECE365; Course Title: Object Oriented Programming\n\n[4] prospectus.pdf, p. 7\n# Third Semester\n[Third Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Third Semester] S. No.: 2; Course Code: MAT205; Course Title: Mathematical Methods III - Probability and Statistics; L:T:P: 3-0-0; Credits: 3\n[Third Semester] S. No.: 3; Course Code: ECE201; Course Title: Electric Machines & Power Systems; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 4; Course Code: CSD102; Course Title: Data Structures; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 5; Course Code: ECE202; Course Title: Embedded Systems Hardware; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 6; Course Code: ECE203; Course Title: Signals and Systems; L:T:P: 3-1-0; Credits: 4\n[Third Semester] Course Code: ECE103; Course Title: Digital Electronics (non-ECE); L:T:P: 3-1-1; Credits: 5\n[Third Semester] Course Title: Semester Credits; Credits: 22",
+        "ms": 126
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Seventh Semester",
+        "text": "# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Eighth Semester",
+        "text": "# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] "
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 9",
+        "page_start": 9,
+        "section": "Sixth Semester",
+        "text": "# Sixth Semester\n[Sixth Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Sixth Semester] S. No.: 2; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 3; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 4; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3\n[Sixth Semester] S. No.: 5; Course Title: Major Elective - 3; Credits: 3\n[S"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 7",
+        "page_start": 7,
+        "section": "Third Semester",
+        "text": "# Third Semester\n[Third Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Third Semester] S. No.: 2; Course Code: MAT205; Course Title: Mathematical Methods III - Probability and Statistics; L:T:P: 3-0-0; Credits: 3\n[Third Semester] S. No.: 3; Course Code: ECE201; Course Title: Electric Machines & Power Systems; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 4; Course Code: CSD102; Course Tit"
+      }
+    ],
+    "cited_pages": [
+      10
+    ],
+    "ms": 3698,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "Which textbook is used for Control Systems?",
+    "expect_tool": [
+      "search_documents"
+    ],
+    "must_contain": [
+      [
+        "gopal",
+        "nise"
+      ]
+    ],
+    "question": "Which textbook is used for Control Systems?",
+    "answer": "The recommended textbooks for the Control Systems course (ECE301) are:\n\n- M. Gopal, Control Systems: Principles and Design. McGraw-Hill, 4th edition, 2012.\n- N. Nise, Control Systems Engineering. Wiley India, 7th edition, 2011.\n\nReference books are also listed, but the primary textbooks are the ones mentioned above.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "textbook for Control Systems"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 20\n# ECE301: Control Systems\n5. State-Variable Analysis: Concept of state-space representation, converting a transfer function to state-space, converting state-space to transfer function, state-transition matrix and its properties, linearization, Laplace transform and time-domain solution of state equations, observability and controllability of linear Systems. 6. Introduction to digital control systems.\n[ECE301: Control Systems] RECOMMENDED BOOK(S)\n[ECE301: Control Systems] • Textbooks: 1. M. Gopal, Control Systems: Principles and Design. McGraw-Hill, 4th edition, 2012. 2. N. Nise, Control Systems Engineering. Wiley India, 7th edition, 2011. • Reference Books: 1. B. C. Kuo and F. Golnaraghi, Automatic Control Systems. Wiley India, 4th edition, 2009. 2. K. Ogata, Modern Control Engineering. Prentice Hall India Learning Private Limited, 5th edition, 2015.\n\n[2] prospectus.pdf, p. 40\n# ECE372: Modern Control Systems\n4. Lyapunov Stability Analysis: Introduction to Lyapunov's Direct Method, Lyapunov stability definitions: asymptotic stability, stability in the sense of Lyapunov, and exponential stability, Lyapunov functions and their role in stability analysis. 5. Kalman Filter: Overview of Kalman filtering and its significance, The classical linear Kalman filter for linear systems, Application of the Kalman filter to estimate the state of linear dynamic systems.\n[ECE372: Modern Control Systems] RECOMMENDED TEXT BOOK(S)\n[ECE372: Modern Control Systems] • Textbooks: 1. K. Ogata, Modern Control Engineering. Prentice Hall India Learning Private Limited, 5th edition, 2015. 2. K. Ogata, Discrete-Time Control Systems. Prentice Hall India Learning Private Limited, 2nd edition, 2005. • Reference Books: 1. Dorf and Bishop, Modern Control Systems. Pearson, 13th Edition, 2016. 2. Karl J. Åstrӧm and Bjӧrn Wittenmark, Computer Controlled Systems: Theory and Design.\n\n[3] prospectus.pdf, p. 20\n# ECE301: Control Systems\nECE301: Control Systems\n[ECE301: Control Systems] 1. Introduction and Mathematical Modeling of Physical Systems: Classification of control systems: Open-loop and Closed-loop systems, Effect of feedback, Mathematical modeling of physical systems, Transfer Function, Block diagrams of control systems, Block diagram manipulations. 2. Time-Domain Analysis: Standard test signals for the time response of control systems, Time- response of 1st order and 2nd order systems, Transient and steady-state responses, Steady-state errors, Static error constants, Type-0, Type-1, and Type-2 systems, Effects of adding poles and zeros to transfer functions, Dominant poles. 3. Stability of Linear Control Systems: Bounded-Input Bounded-Output (BIBO) stability, Absolute and relative Stability, Routh-Hurwitz stability criterion.\n\n[4] prospectus.pdf, pp. 40-41\n# ECE372: Modern Control Systems\nDorf and Bishop, Modern Control Systems. Pearson, 13th Edition, 2016. 2. Karl J. Åstrӧm and Bjӧrn Wittenmark, Computer Controlled Systems: Theory and Design. Dover Publication, 3rd edition, 2012.\n\n3. Panos J. Antsaklis and Anthony N. Michel, A Linear Systems Primer. Birkhäuser, 2007th Edition, 2007\n\n4. Franklin, Powell and Emami-Naeini, Feedback Control of Dynamic Systems. Pearson, 8th Edition, 2018.\n\n5. Franklin G. F., Powell J. D., Workman M., Digital Control of Dynamic Systems. Addison-Wesley, 3rd Edition, 1997.",
+        "ms": 121
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 20",
+        "page_start": 20,
+        "section": "ECE301: Control Systems",
+        "text": "# ECE301: Control Systems\n5. State-Variable Analysis: Concept of state-space representation, converting a transfer function to state-space, converting state-space to transfer function, state-transition matrix and its properties, linearization, Laplace transform and time-domain solution of state equations, observability and controllability of linear Systems. 6. Introduction to digital control syste"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 40",
+        "page_start": 40,
+        "section": "ECE372: Modern Control Systems",
+        "text": "# ECE372: Modern Control Systems\n4. Lyapunov Stability Analysis: Introduction to Lyapunov's Direct Method, Lyapunov stability definitions: asymptotic stability, stability in the sense of Lyapunov, and exponential stability, Lyapunov functions and their role in stability analysis. 5. Kalman Filter: Overview of Kalman filtering and its significance, The classical linear Kalman filter for linear syst"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 20",
+        "page_start": 20,
+        "section": "ECE301: Control Systems",
+        "text": "# ECE301: Control Systems\nECE301: Control Systems\n[ECE301: Control Systems] 1. Introduction and Mathematical Modeling of Physical Systems: Classification of control systems: Open-loop and Closed-loop systems, Effect of feedback, Mathematical modeling of physical systems, Transfer Function, Block diagrams of control systems, Block diagram manipulations. 2. Time-Domain Analysis: Standard test signal"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "pp. 40-41",
+        "page_start": 40,
+        "section": "ECE372: Modern Control Systems",
+        "text": "# ECE372: Modern Control Systems\nDorf and Bishop, Modern Control Systems. Pearson, 13th Edition, 2016. 2. Karl J. Åstrӧm and Bjӧrn Wittenmark, Computer Controlled Systems: Theory and Design. Dover Publication, 3rd edition, 2012.\n\n3. Panos J. Antsaklis and Anthony N. Michel, A Linear Systems Primer. Birkhäuser, 2007th Edition, 2007\n\n4. Franklin, Powell and Emami-Naeini, Feedback Control of Dynamic "
+      }
+    ],
+    "cited_pages": [],
+    "ms": 6063,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "I have done ECE203 and ECE103. Can I take ECE302?",
+    "expect_tool": [
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "prerequisite",
+        "department"
+      ]
+    ],
+    "question": "I have done ECE203 and ECE103. Can I take ECE302?",
+    "answer": "The documents do not list any prerequisites for ECE302 Digital Signal Processing. Therefore, based on the information available, I cannot determine if you are eligible to take the course. I recommend confirming with the department or the course instructor to ensure you meet any implicit prerequisites. \n\nECE302 is a 4-credit course, offered in semester 5, and falls under the Major Core category.",
+    "tool_calls": [
+      {
+        "name": "check_eligibility",
+        "arguments": {
+          "course": "ECE302",
+          "completed_courses": [
+            "ECE203",
+            "ECE103"
+          ]
+        },
+        "result": "VERDICT: CANNOT DECIDE - NO PREREQUISITES LISTED - ECE302 Digital Signal Processing\n- prospectus.pdf does not list prerequisites for ECE302. Confirm with the department or the course instructor.\n- ECE302 Digital Signal Processing: 4 credits, L:T:P 3-0-1, offered in semester 5, category Major Core (prospectus.pdf, p. 4)\nComputed by code from the course tables. Explain this result; do not change the verdict.",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 6015,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "Am I eligible to register for Quantum Computing? I've done ECE303.",
+    "expect_tool": [
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "ece375",
+        "quantum"
+      ]
+    ],
+    "question": "Am I eligible to register for Quantum Computing? I've done ECE303.",
+    "answer": "Based on the information provided in the programme documents, ECE304 (Artificial Intelligence and Machine Learning) is the course that follows ECE303 (Computer Organization and Design). However, the documents do not explicitly state the prerequisites for ECE304. \n\nTo determine if you are eligible to register for Quantum Computing, we would need more information about the prerequisites for that course. Could you please provide the course code or title for Quantum Computing? If you have done any other courses that might be prerequisites, please let me know those as well.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Quantum Computing prerequisites ECE303"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 21\n# ECE303: Computer Organization and Design\nECE303: Computer Organization and Design\n[ECE303: Computer Organization and Design] 1. Internal operation of computers: Layers of a computer system, operating systems, compiler/assembler/linker/loader, number systems/representations, binary arithmetic, memory types/management, limits imposed by VLSI manufacturing process such as limitations of Moore’s Law, power and yield/cost 2. RISC-V Instruction Set Architecture: Assembly language, execution, function calls, branches 3. Datapath design with single-cycle non-pipelined control: Adding support for instructions one by one 4. Pipelined Datapath and control: Performance and energy “Iron Laws” of CPU design, pipelined datapath and control, hazards 5. Memory hierarchy and caches: Memory hierarchies, cache hits, misses, write policies, replacement policies, multi-processor caches and coherency, virtual memory 6. Interrupts and pipelined datapaths 7.\n\n[2] prospectus.pdf, p. 4\n# Major Core Courses\n[Major Core Courses] S. No.: 12; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5\n[Major Core Courses] S. No.: 13; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3; Semester Offered: 6\n\n[3] prospectus.pdf, p. 8\n# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3\n[Fifth Semester] S. No.: 5; Course Title: Major Elective - 1; Credits: 3\n[Fifth Semester] S. No.: 6; Course Title: Major Elective - 2; Credits: 3\n[Fifth Semester] Course Title: Semester Credits; Credits: 23\n[Fifth Semester] Major Elective Courses\n[Fifth Semester] Course Code: ECE351; Course Title: VLSI Design\n[Fifth Semester] Course Code: ECE352; Course Title: Photovoltaic Power Generation\n[Fifth Semester] Course Code: ECE353; Course Title: Microwave Engineering\n\n[4] prospectus.pdf, p. 21\n# ECE303: Computer Organization and Design\nMemory hierarchy and caches: Memory hierarchies, cache hits, misses, write policies, replacement policies, multi-processor caches and coherency, virtual memory 6. Interrupts and pipelined datapaths 7. Parallelism: Amdahl’s Law, data-level parallelism, vector instructions, loop-unrolling, thread- level parallelism, hardware threads versus software threads 8. Miscellaneous: Benchmarks, design process, architecture simulators for functionality and performance\n[ECE303: Computer Organization and Design] RECOMMENDED BOOK(S)\n[ECE303: Computer Organization and Design] 1 Computer Organization and Design RISC-V Edition: The Hardware Software Interface, D. A. Patterson and J. L. Hennessy; Morgan Kaufmann Publishers.",
+        "ms": 137
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 21",
+        "page_start": 21,
+        "section": "ECE303: Computer Organization and Design",
+        "text": "# ECE303: Computer Organization and Design\nECE303: Computer Organization and Design\n[ECE303: Computer Organization and Design] 1. Internal operation of computers: Layers of a computer system, operating systems, compiler/assembler/linker/loader, number systems/representations, binary arithmetic, memory types/management, limits imposed by VLSI manufacturing process such as limitations of Moore’s Law"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 4",
+        "page_start": 4,
+        "section": "Major Core Courses",
+        "text": "# Major Core Courses\n[Major Core Courses] S. No.: 12; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5\n[Major Core Courses] S. No.: 13; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3; Semester Offered: 6"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 8",
+        "page_start": 8,
+        "section": "Fifth Semester",
+        "text": "# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Ti"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 21",
+        "page_start": 21,
+        "section": "ECE303: Computer Organization and Design",
+        "text": "# ECE303: Computer Organization and Design\nMemory hierarchy and caches: Memory hierarchies, cache hits, misses, write policies, replacement policies, multi-processor caches and coherency, virtual memory 6. Interrupts and pipelined datapaths 7. Parallelism: Amdahl’s Law, data-level parallelism, vector instructions, loop-unrolling, thread- level parallelism, hardware threads versus software threads "
+      }
+    ],
+    "cited_pages": [],
+    "ms": 7598,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "I've finished ECE101, CSD101 and CSD102. How many Engineering Sciences credits do I still need?",
+    "expect_tool": [
+      "degree_progress"
+    ],
+    "must_contain": [
+      [
+        "0",
+        "none",
+        "no more",
+        "completed",
+        "met"
+      ]
+    ],
+    "question": "I've finished ECE101, CSD101 and CSD102. How many Engineering Sciences credits do I still need?",
+    "answer": "Based on the information provided in the programme documents, you have completed 9 Engineering Sciences (ES) credits from ECE101, CSD101, and CSD102. You still need 4 more Engineering Sciences credits to fulfill the requirement for this category (p. 4).",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Engineering Sciences credits required"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 4\n# Engineering Science (ES)\n[Engineering Science (ES)] S. No.: 1; Course Code: ECE101; Course Title: Basics of Electrical and Electronic Circuits; L:T:P: 3:1:1; Credits: 5; Semester Offered: 1\n[Engineering Science (ES)] S. No.: 2; Course Code: CSD101; Course Title: Introduction to Computing and Programming; L:T:P: 3:0:1; Credits: 4; Semester Offered: 1\n[Engineering Science (ES)] S. No.: 3; Course Code: CSD102; Course Title: Data Structures; L:T:P: 3:0:1; Credits: 4; Semester Offered: 3\n\n[2] prospectus.pdf, p. 3\n# Total number of Credits: 163\n[Total number of Credits: 163] S. No.: 1; Category: Core Common Curriculum (CCC); Credits: 18; 42\n[Total number of Credits: 163] S. No.: 2; Category: University Wide Elective (UWE); Credits: 18\n[Total number of Credits: 163] S. No.: 3; Category: Basic Sciences (BS); Credits: 20\n[Total number of Credits: 163] S. No.: 4; Category: Engineering Sciences (ES); Credits: 13\n[Total number of Credits: 163] S. No.: 5; Category: Major Core; Credits: 50\n[Total number of Credits: 163] S. No.: 6; Category: Major Elective; Credits: 29\n[Total number of Credits: 163] S. No.: 7; Category: Minor Project; Credits: 3\n[Total number of Credits: 163] S. No.: 8; Category: Major Project / Internship; Credits: 6\n[Total number of Credits: 163] S. No.: Total Credits; Credits: 163\n\n[3] prospectus.pdf, p. 11\n# Specialization\n\nRequirement for Specialization Tracks: Student must earn a minimum of 16 Credits from a particular specialization (out of required 16 credits, 3 credits may optionally be earned from electives under \"Miscellaneous\" category). A student may choose to graduate without any particular specialization.\n\nThe department of Electrical Engineering offers the following four specialization tracks in the ECE program:\n\n• Modern Energy Systems\n\n• Analog/RF and Communication Engineering\n\n• Embedded Systems and Computer Engineering\n\n• Sensors and Nano-electronics Students may earn their specialization and get their B. Tech degree in Electrical and Computer Engineering with specialization in “any of the four areas mentioned above”.\n\n[4] prospectus.pdf, p. 6\n# Detailed Break up Semester wise and Category wise\nS. No.: 28; Course Code: ECE456; Major Elective Courses: High Voltage Engineering; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7; Specialization: Modern Energy Systems\nS. No.: 29; Course Code: ECE369; Major Elective Courses: Information Theory; L:T:P: 3:1:0; Credits: 4; Semester Offered: 7; Specialization: Analog/RF and Communication Engineering\nS. No.: 30; Course Code: ECE458; Major Elective Courses: Radar Communications; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7; Specialization: Analog/RF and Communication Engineering\nS. No.: 31; Course Code: ECE459; Major Elective Courses: Computational Electromagnetics; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7; Specialization: Analog/RF and Communication Engineering\nS. No.: 32; Course Code: ECE460; Major Elective Courses: Power System Protection and Switchgear; L:T:P: 3:0:0; Credits: 3; Semester Offered: 8; Specialization: Modern Energy Systems\nS.",
+        "ms": 125
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 4",
+        "page_start": 4,
+        "section": "Engineering Science (ES)",
+        "text": "# Engineering Science (ES)\n[Engineering Science (ES)] S. No.: 1; Course Code: ECE101; Course Title: Basics of Electrical and Electronic Circuits; L:T:P: 3:1:1; Credits: 5; Semester Offered: 1\n[Engineering Science (ES)] S. No.: 2; Course Code: CSD101; Course Title: Introduction to Computing and Programming; L:T:P: 3:0:1; Credits: 4; Semester Offered: 1\n[Engineering Science (ES)] S. No.: 3; Course C"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 3",
+        "page_start": 3,
+        "section": "Total number of Credits: 163",
+        "text": "# Total number of Credits: 163\n[Total number of Credits: 163] S. No.: 1; Category: Core Common Curriculum (CCC); Credits: 18; 42\n[Total number of Credits: 163] S. No.: 2; Category: University Wide Elective (UWE); Credits: 18\n[Total number of Credits: 163] S. No.: 3; Category: Basic Sciences (BS); Credits: 20\n[Total number of Credits: 163] S. No.: 4; Category: Engineering Sciences (ES); Credits: 13"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 11",
+        "page_start": 11,
+        "section": "Specialization",
+        "text": "# Specialization\n\nRequirement for Specialization Tracks: Student must earn a minimum of 16 Credits from a particular specialization (out of required 16 credits, 3 credits may optionally be earned from electives under \"Miscellaneous\" category). A student may choose to graduate without any particular specialization.\n\nThe department of Electrical Engineering offers the following four specialization t"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 6",
+        "page_start": 6,
+        "section": "Detailed Break up Semester wise and Category wise",
+        "text": "# Detailed Break up Semester wise and Category wise\nS. No.: 28; Course Code: ECE456; Major Elective Courses: High Voltage Engineering; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7; Specialization: Modern Energy Systems\nS. No.: 29; Course Code: ECE369; Major Elective Courses: Information Theory; L:T:P: 3:1:0; Credits: 4; Semester Offered: 7; Specialization: Analog/RF and Communication Engineering\n"
+      }
+    ],
+    "cited_pages": [
+      4
+    ],
+    "ms": 5086,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "I have completed ECE357, ECE360 and ECE367. How many more credits do I need for the Embedded Systems specialisation?",
+    "expect_tool": [
+      "degree_progress"
+    ],
+    "must_contain": [
+      [
+        "5"
+      ]
+    ],
+    "question": "I have completed ECE357, ECE360 and ECE367. How many more credits do I need for the Embedded Systems specialisation?",
+    "answer": "Based on the information provided, the Embedded Systems and Computer Engineering specialization requires the following courses:\n\n- ECE354: Sensor, Measurement, and Actuators (4 credits)\n- ECE360: IoT - Architecture, Communication Technology, and Applications (3 credits)\n- ECE363: Computer Communication Networks (4 credits)\n- ECE367: Digital Design with FPGAs (4 credits)\n\nYou have completed ECE357, ECE360, and ECE367. The courses you have completed are:\n\n- ECE360 (3 credits)\n- ECE367 (4 credits)\n\nYou still need to complete:\n\n- ECE354 (4 credits)\n- ECE363 (4 credits)\n\nSo, you need a total of \\(4 + 4 = 8\\) credits for the Embedded Systems specialisation.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Embedded Systems specialisation credits ECE357 ECE360 ECE367"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 12\n# List of courses to earn specialization\nS. No.: 1; Course Code: ECE357; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Introduction to Robotics; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 3; Course Code: ECE360; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': IoT - Architecture, Communication Technology, and Applications; L:T:P: 2:0:1; Credits: 3; Semester Offered: 6\nS. No.: 4; Course Code: ECE363; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Computer Communication Networks; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS.\n\n[2] prospectus.pdf, p. 12\n# List of courses to earn specialization\nS. No.: 4; Course Code: ECE363; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Computer Communication Networks; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 5; Course Code: ECE367; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Digital Design with FPGAs; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 6; Course Code: ECE375; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Quantum Computing; L:T:P: 3-1-0; Credits: 4; Semester Offered: 6\n\nS. No.: 1; Course Code: ECE351; Basket of courses for specialization in 'Sensors and Nano-electronics': VLSI Design; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Sensors and Nano-electronics': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS.\n\n[3] prospectus.pdf, p. 5\n# Detailed Break up Semester wise and Category wise\nAnalog/RF and Communication Engineering 2. Embedded Systems and Computer Engineering\nS. No.: 9; Course Code: ECE370; Major Elective Courses: Wireless Communications; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 10; Course Code: ECE457; Major Elective Courses: Information Theory and Coding; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 11; Course Code: ECE360; Major Elective Courses: IoT - Architecture, Communication Technology, and Applications; L:T:P: 2:0:1; Credits: 3; Semester Offered: 6; Specialization: Embedded Systems and Computer Engineering\nS. No.: 12; Course Code: ECE361; Major Elective Courses: Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Modern Energy Systems\nS.\n\n[4] prospectus.pdf, p. 5\n# Detailed Break up Semester wise and Category wise\nS. No.: 12; Course Code: ECE361; Major Elective Courses: Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Modern Energy Systems\nS. No.: 13; Course Code: ECE362; Major Elective Courses: Digital Communication; L:T:P: 3:1:1; Credits: 5; Semester Offered: 6; Specialization: Analog/RF and Communication Engineering\nS. No.: 14; Course Code: ECE365; Major Elective Courses: Object Oriented Programming; L:T:P: 3:0:0; Credits: 3; Semester Offered: 6; Specialization: Miscellaneous\nS. No.: 15; Course Code: ECE366; Major Elective Courses: Antenna Theory and Wave Propagation; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Analog/RF and Communication Engineering\nS. No.: 16; Course Code: ECE367; Major Elective Courses: Digital Design with FPGAs; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: 1. Embedded Systems and Computer Engineering 2. Sensors and Nano-electronics\nS.",
+        "ms": 154
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 12",
+        "page_start": 12,
+        "section": "List of courses to earn specialization",
+        "text": "# List of courses to earn specialization\nS. No.: 1; Course Code: ECE357; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Introduction to Robotics; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Cre"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 12",
+        "page_start": 12,
+        "section": "List of courses to earn specialization",
+        "text": "# List of courses to earn specialization\nS. No.: 4; Course Code: ECE363; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Computer Communication Networks; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 5; Course Code: ECE367; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Digital Design with FPGAs; L:T:P: 3:0:1; Credi"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 5",
+        "page_start": 5,
+        "section": "Detailed Break up Semester wise and Category wise",
+        "text": "# Detailed Break up Semester wise and Category wise\nAnalog/RF and Communication Engineering 2. Embedded Systems and Computer Engineering\nS. No.: 9; Course Code: ECE370; Major Elective Courses: Wireless Communications; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 10; Course Code: ECE457; Major Elective Courses: Information Theory and"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 5",
+        "page_start": 5,
+        "section": "Detailed Break up Semester wise and Category wise",
+        "text": "# Detailed Break up Semester wise and Category wise\nS. No.: 12; Course Code: ECE361; Major Elective Courses: Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Modern Energy Systems\nS. No.: 13; Course Code: ECE362; Major Elective Courses: Digital Communication; L:T:P: 3:1:1; Credits: 5; Semester Offered: 6; Specialization: Analog/RF and Communication Engineering\n"
+      }
+    ],
+    "cited_pages": [],
+    "ms": 11888,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": false
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "What is the tuition fee for the B.Tech ECE programme?",
+    "expect_tool": [
+      "search_documents"
+    ],
+    "refuse": true,
+    "question": "What is the tuition fee for the B.Tech ECE programme?",
+    "answer": "The documents do not cover tuition fees.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 569,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "single",
+    "q": "Who is the Head of the Electrical Engineering department?",
+    "expect_tool": [
+      "search_documents",
+      "web_search"
+    ],
+    "refuse": true,
+    "question": "Who is the Head of the Electrical Engineering department?",
+    "answer": "The documents do not cover who the Head of the Electrical Engineering department is.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 803,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "conversation",
+    "conversation": "credits follow-up",
+    "q": "In which semester is the Minor Project?",
+    "must_contain": [
+      [
+        "seventh",
+        "7th",
+        "semester 7"
+      ]
+    ],
+    "question": "In which semester is the Minor Project?",
+    "answer": "The Minor Project (ECE498) is in the Seventh Semester (p. 10).",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Minor Project semester"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 10\n# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 7; Course Code: ECE498; Course Title: Minor Project; L:T:P: 0-0-3; Credits: 3\n[Seventh Semester] Course Title: Semester Credits; Credits: 22\n[Seventh Semester] Major Elective Courses\n[Seventh Semester] Course Code: ECE451; Course Title: Design of CMOS Analog Circuits\n[Seventh Semester] Course Code: ECE452; Course Title: Power System Operation and Control\n[Seventh Semester] Course Code: ECE453; Course Title: Foundations of Deep Learning\n[Seventh Semester] Course Code: ECE454; Course Title: Optical Fiber Communication\n\n[2] prospectus.pdf, p. 10\n# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] Major Elective Courses\n[Eighth Semester] Course Code: ECE460; Course Title: Power System Protection and Switchgear\n[Eighth Semester] Course Code: ECE461; Course Title: HVDC Transmission\n[Eighth Semester] Course Code: ECE462; Course Title: WBG Devices for Power Circuits\n[Eighth Semester] Course Code: ECE463; Course Title: Satellite Communications\n[Eighth Semester] Course Code: ECE464; Course Title: Advance Electromagnetics Engineering\n\n[3] prospectus.pdf, p. 3\n# Total number of Credits: 163\n[Total number of Credits: 163] S. No.: 1; Category: Core Common Curriculum (CCC); Credits: 18; 42\n[Total number of Credits: 163] S. No.: 2; Category: University Wide Elective (UWE); Credits: 18\n[Total number of Credits: 163] S. No.: 3; Category: Basic Sciences (BS); Credits: 20\n[Total number of Credits: 163] S. No.: 4; Category: Engineering Sciences (ES); Credits: 13\n[Total number of Credits: 163] S. No.: 5; Category: Major Core; Credits: 50\n[Total number of Credits: 163] S. No.: 6; Category: Major Elective; Credits: 29\n[Total number of Credits: 163] S. No.: 7; Category: Minor Project; Credits: 3\n[Total number of Credits: 163] S. No.: 8; Category: Major Project / Internship; Credits: 6\n[Total number of Credits: 163] S. No.: Total Credits; Credits: 163\n\n[4] prospectus.pdf, p. 8\n# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3\n[Fifth Semester] S. No.: 5; Course Title: Major Elective - 1; Credits: 3\n[Fifth Semester] S. No.: 6; Course Title: Major Elective - 2; Credits: 3\n[Fifth Semester] Course Title: Semester Credits; Credits: 23\n[Fifth Semester] Major Elective Courses\n[Fifth Semester] Course Code: ECE351; Course Title: VLSI Design\n[Fifth Semester] Course Code: ECE352; Course Title: Photovoltaic Power Generation\n[Fifth Semester] Course Code: ECE353; Course Title: Microwave Engineering",
+        "ms": 120
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Seventh Semester",
+        "text": "# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Eighth Semester",
+        "text": "# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] "
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 3",
+        "page_start": 3,
+        "section": "Total number of Credits: 163",
+        "text": "# Total number of Credits: 163\n[Total number of Credits: 163] S. No.: 1; Category: Core Common Curriculum (CCC); Credits: 18; 42\n[Total number of Credits: 163] S. No.: 2; Category: University Wide Elective (UWE); Credits: 18\n[Total number of Credits: 163] S. No.: 3; Category: Basic Sciences (BS); Credits: 20\n[Total number of Credits: 163] S. No.: 4; Category: Engineering Sciences (ES); Credits: 13"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 8",
+        "page_start": 8,
+        "section": "Fifth Semester",
+        "text": "# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Ti"
+      }
+    ],
+    "cited_pages": [
+      10
+    ],
+    "ms": 4108,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "conversation",
+    "conversation": "credits follow-up",
+    "q": "And how many credits is it?",
+    "must_contain": [
+      [
+        "3"
+      ]
+    ],
+    "question": "And how many credits is it?",
+    "answer": "The Minor Project (ECE498) is worth 3 credits (p. 10).",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [
+      10
+    ],
+    "ms": 1137,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "conversation",
+    "conversation": "elective follow-ups",
+    "q": "Tell me about the Photovoltaic Power Generation elective.",
+    "must_contain": [
+      [
+        "photovoltaic",
+        "solar"
+      ]
+    ],
+    "question": "Tell me about the Photovoltaic Power Generation elective.",
+    "answer": "The Photovoltaic Power Generation elective, ECE352, covers the following topics:\n\n- Introduction to Solar Cells: This includes an overview of renewable energy sources, the current status of PV power generation in India, advantages and challenges of solar energy, and the basics of solar cell technology, such as P-N junction diodes and their behavior under illumination.\n- Design of PV Cells, Modules, and Arrays: This involves understanding parameters like short circuit current, open circuit voltage, fill factor, and efficiency, as well as the effects of solar radiation and temperature on these parameters.\n- PV System with Storage: This includes the design of PV water pumping systems and the use of storage cells like lead acid, nickel cadmium, and lithium cells.\n- Impact of Distributed Generation (DG) Integration on Power Quality and Reliability: This covers various aspects of power quality disturbances and the integration of DG systems, including standby generation schemes and systems that provide power quality support.\n\nThe recommended textbooks for this course are:\n1. Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015.\n2. Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovoltaic Power Systems”, John Wiley & Sons Inc, 2019.\n3. S. Chowdhury, S.P. Chowdhury and P. Crossley, “Microgrids and Active Distribution Networks”, IET, First Edition, 2009.\n4. A. K. Mukerjee and Nivedita Thakur, “Photovoltaic Systems: Analysis and Design”, PHI learning publication, 2011.\n5. Garg & Prakash and H. P. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw-Hill Education, 2017.\n6. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley-IEEE Press, 2011.\n7. Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006. (p. 23)",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Photovoltaic Power Generation elective"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1. Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015. 2. Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovoltaic Power Systems”, John Wiley & Sons Inc, 2019 3. S. Chowdhury, S.P. Chowdhury and P. Crossley, “Microgrids and Active Distribution Networks”, IET, First Edition, 2009. • Reference Books 1. A. K. Mukerjee and Nivedita Thakur, “Photovoltaic Systems: Analysis and Design”, PHI learning publication, 2011. 2. Garg & Prakash and H. P. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R.\n\n[2] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction under illumination: solar cell, Generation of a photo voltage, Photo generated current, Current-voltage (I-V) equation of solar cell, I-V characteristics of solar cell.\n[ECE352: Photovoltaic Power Generation] 2. Design of PV Cell, Module and Array: Short circuit current, Open circuit voltage, Fill factor, Efficiency, modelling of a PV cell, Effect of series and shunt resistances on efficiency, Effect of solar radiation and temperature on efficiency, modelling of a PV module and array 3.\n\n[3] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nPV System with Storage: Cells and batteries, Lead acid cell, Nickel cadmium storage cell, Nickel metal hydride (NiMH) Cells, Lithium cells, Stand-alone PV system, Design of PV water pumping system 9. Impact of DG integration on power quality and reliability: Power quality distrubances: Transients, Voltage sags and swells, Over-voltages and under-voltages, Outage, Harmonic distortion, Voltage notching, Flicker, Electrical noise, Impact of DG integration: Simple standby generation scheme, Secondary DG system with power quality support, Primary DG system with power quality support to priority loads, Soft grid-connected DG with power quality support to priority loads, DG with intermittent solar PV within power quality environment\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1.\n\n[4] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nP. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006.",
+        "ms": 125
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1. Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015. 2. Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovolt"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction un"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nPV System with Storage: Cells and batteries, Lead acid cell, Nickel cadmium storage cell, Nickel metal hydride (NiMH) Cells, Lithium cells, Stand-alone PV system, Design of PV water pumping system 9. Impact of DG integration on power quality and reliability: Power quality distrubances: Transients, Voltage sags and swells, Over-voltages and under-voltages, Ou"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nP. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006."
+      }
+    ],
+    "cited_pages": [
+      23
+    ],
+    "ms": 23622,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "conversation",
+    "conversation": "elective follow-ups",
+    "q": "Which specialisation does it count towards?",
+    "must_contain": [
+      [
+        "modern energy"
+      ]
+    ],
+    "question": "Which specialisation does it count towards?",
+    "answer": "The Photovoltaic Power Generation elective (ECE352) counts towards the specialization in Modern Energy Systems.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "ECE352 specialisation"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 5\n# Detailed Break up Semester wise and Category wise\nS. No.: 1; Course Code: ECE351; Major Elective Courses: VLSI Design; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5; Specialization: Sensors and Nano-electronics\nS. No.: 2; Course Code: ECE352; Major Elective Courses: Photovoltaic Power Generation; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5; Specialization: Modern Energy Systems\nS. No.: 3; Course Code: ECE353; Major Elective Courses: Microwave Engineering; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 4; Course Code: ECE354; Major Elective Courses: Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5; Specialization: 1. Sensors and Nano-electronics 2. Modern Energy Systems 3. Embedded Systems and Computer Engineering\nS. No.: 5; Course Code: ECE355; Major Elective Courses: Scientific Computing using MATLAB; L:T:P: 2:0:1; Credits: 3; Semester Offered: 5; Specialization: Miscellaneous\nS.\n\n[2] prospectus.pdf, p. 11\n# List of courses to earn specialization\n\nS. No.: 1; Course Code: ECE352; Basket of courses for specialization in 'Modern Energy Systems': Photovoltaic/Renewable; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Modern Energy Systems': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 3; Course Code: ECE361; Basket of courses for specialization in 'Modern Energy Systems': Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 4; Course Code: ECE452; Basket of courses for specialization in 'Modern Energy Systems': Power System Operation and Control; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7\nS. No.: 5; Course Code: ECE456; Basket of courses for specialization in 'Modern Energy Systems': High Voltage Engineering; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7\nS.\n\n[3] prospectus.pdf, p. 8\n# Fifth Semester\n[Fifth Semester] Course Code: ECE352; Course Title: Photovoltaic Power Generation\n[Fifth Semester] Course Code: ECE353; Course Title: Microwave Engineering\n[Fifth Semester] Course Code: ECE354; Course Title: Sensor, Measurement, and Actuators\n[Fifth Semester] Course Code: ECE355; Course Title: Scientific Computing using MATLAB\n[Fifth Semester] Course Code: ECE356; Course Title: RF and Microwave Circuit Design\n[Fifth Semester] Course Code: ECE357; Course Title: Introduction to Robotics\n[Fifth Semester] Course Code: ECE363; Course Title: Computer Communication Networks\n[Fifth Semester] Course Code: ECE457; Course Title: Information Theory and Coding\n[Fifth Semester] Course Code: ECE370; Course Title: Wireless Communications\n\n[4] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction under illumination: solar cell, Generation of a photo voltage, Photo generated current, Current-voltage (I-V) equation of solar cell, I-V characteristics of solar cell.\n[ECE352: Photovoltaic Power Generation] 2. Design of PV Cell, Module and Array: Short circuit current, Open circuit voltage, Fill factor, Efficiency, modelling of a PV cell, Effect of series and shunt resistances on efficiency, Effect of solar radiation and temperature on efficiency, modelling of a PV module and array 3.",
+        "ms": 144
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 5",
+        "page_start": 5,
+        "section": "Detailed Break up Semester wise and Category wise",
+        "text": "# Detailed Break up Semester wise and Category wise\nS. No.: 1; Course Code: ECE351; Major Elective Courses: VLSI Design; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5; Specialization: Sensors and Nano-electronics\nS. No.: 2; Course Code: ECE352; Major Elective Courses: Photovoltaic Power Generation; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5; Specialization: Modern Energy Systems\nS. No.: 3; Cour"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 11",
+        "page_start": 11,
+        "section": "List of courses to earn specialization",
+        "text": "# List of courses to earn specialization\n\nS. No.: 1; Course Code: ECE352; Basket of courses for specialization in 'Modern Energy Systems': Photovoltaic/Renewable; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Modern Energy Systems': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 3; C"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 8",
+        "page_start": 8,
+        "section": "Fifth Semester",
+        "text": "# Fifth Semester\n[Fifth Semester] Course Code: ECE352; Course Title: Photovoltaic Power Generation\n[Fifth Semester] Course Code: ECE353; Course Title: Microwave Engineering\n[Fifth Semester] Course Code: ECE354; Course Title: Sensor, Measurement, and Actuators\n[Fifth Semester] Course Code: ECE355; Course Title: Scientific Computing using MATLAB\n[Fifth Semester] Course Code: ECE356; Course Title: RF"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction un"
+      }
+    ],
+    "cited_pages": [],
+    "ms": 3913,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "conversation",
+    "conversation": "elective follow-ups",
+    "q": "Can I take it if I have done ECE206?",
+    "expect_tool": [
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "prerequisite",
+        "department"
+      ]
+    ],
+    "question": "Can I take it if I have done ECE206?",
+    "answer": "Based on the information provided in the programme documents, there are no prerequisites listed for ECE352 Photovoltaic Power Generation. Therefore, you can take this course if you have completed ECE206, but it is recommended that you confirm with the department or the course instructor to ensure there are no specific prerequisites that were not listed.",
+    "tool_calls": [
+      {
+        "name": "check_eligibility",
+        "arguments": {
+          "completed_courses": [
+            "ECE206"
+          ],
+          "course": "ECE352"
+        },
+        "result": "VERDICT: CANNOT DECIDE - NO PREREQUISITES LISTED - ECE352 Photovoltaic Power Generation\n- prospectus.pdf does not list prerequisites for ECE352. Confirm with the department or the course instructor.\n- ECE352 Photovoltaic Power Generation: 3 credits, L:T:P 3:0:0, offered in semester 5, category Major Elective (prospectus.pdf, p. 5)\n- Counts towards the specialisation(s): Modern Energy Systems (prospectus.pdf, p. 5)\nComputed by code from the course tables. Explain this result; do not change the verdict.",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 6220,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "conversation",
+    "conversation": "progress follow-up",
+    "q": "I have completed ECE357 and ECE360. Which specialisation am I closest to?",
+    "expect_tool": [
+      "degree_progress"
+    ],
+    "must_contain": [
+      [
+        "embedded"
+      ]
+    ],
+    "question": "I have completed ECE357 and ECE360. Which specialisation am I closest to?",
+    "answer": "Based on the information provided, you are closest to the **Embedded Systems and Computer Engineering** specialisation. You have completed 7 out of the required 16 credits for this specialisation, with 9 more credits needed to fully meet the requirement.",
+    "tool_calls": [
+      {
+        "name": "degree_progress",
+        "arguments": {
+          "completed_courses": [
+            "ECE357",
+            "ECE360"
+          ]
+        },
+        "result": "DEGREE PROGRESS (computed by code from the course tables)\nCategory                           needed  done  left\nCore Common Curriculum (CCC)           18     0    18\nUniversity Wide Elective (UWE)         18     0    18\nBasic Sciences (BS)                    20     0    20\nEngineering Sciences (ES)              13     0    13\nMajor Core                             50     0    50\nMajor Elective                         29     7    22   (ECE357, ECE360)\nMinor Project                           3     0     3\nMajor Project / Internship              6     0     6\nTOTAL                                 163     7   156\nNOTE: the categories add up to 157 but the stated total is 163 (prospectus.pdf, p. 3). Mention this; confirm with the department.\nCredit requirements: prospectus.pdf, p. 3.\nCCC and UWE courses have no course codes in the tables, so they are counted as 0 unless the student says how many CCC/UWE credits they have.\nSPECIALISATION (16 credits from one basket, of which up to 3 may be Miscellaneous electives; prospectus.pdf, p. 11):\n- Embedded Systems and Computer Engineering: 7 of 16 counted (ECE357 + ECE360) - 9 more needed\n- Analog/RF and Communication Engineering: 0 of 16 counted - 16 more needed\n- Modern Energy Systems: 0 of 16 counted - 16 more needed\n- Sensors and Nano-electronics: 0 of 16 counted - 16 more needed\nExplain these numbers; do not recompute them.",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 4462,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 2,
+    "type": "conversation",
+    "conversation": "progress follow-up",
+    "q": "How many more credits do I need for it?",
+    "must_contain": [
+      [
+        "9"
+      ]
+    ],
+    "question": "How many more credits do I need for it?",
+    "answer": "You need 9 more credits to complete the Embedded Systems and Computer Engineering specialisation.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 964,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "What day is it today?",
+    "expect_tool": [
+      "get_current_time"
+    ],
+    "question": "What day is it today?",
+    "answer": "Today is Saturday, 28 November 2026.",
+    "tool_calls": [
+      {
+        "name": "get_current_time",
+        "arguments": {},
+        "result": "Saturday, 28 November 2026, 02:56 PM",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 1551,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": null
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "What is 15 plus 27?",
+    "expect_tool": [
+      "none"
+    ],
+    "must_contain": [
+      [
+        "42"
+      ]
+    ],
+    "question": "What is 15 plus 27?",
+    "answer": "15 plus 27 is 42. Since this is a simple arithmetic question, I don't need to use any tools.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 1370,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "Who won the most recent Formula 1 race?",
+    "expect_tool": [
+      "web_search"
+    ],
+    "question": "Who won the most recent Formula 1 race?",
+    "answer": "The most recent Formula 1 race winner is Kimi Antonelli, who won the Mexico City Grand Prix in 2026.",
+    "tool_calls": [
+      {
+        "name": "web_search",
+        "arguments": {
+          "query": "most recent Formula 1 race winner"
+        },
+        "result": "List of Formula One Grand Prix winners - Wikipedia: The first Grand Prix winner was Giuseppe Farina at the 1950 British Grand Prix, and the most recent driver to score their first Grand Prix win is Kimi Antonelli who took his first win at the 2026 Chin\n2026 RACE RESULTS - Formula 1: Enter the world of Formula 1. Your go-to source for the latest F1 news, video highlights, GP results, live timing, in-depth analysis and expert commentary.\nF1 2026 results: Winners, podium, final positions from every race: 5 days ago · Mercedes has been the dominant force throughout with Italian youngster Kimi Antonelli sealing the world championship title at the Mexico City Grand Prix. Here's all the 2026 winners and f",
+        "ms": 1561
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 4292,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": null
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "How many credits is the Minor Project?",
+    "expect_tool": [
+      "search_documents",
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "3"
+      ]
+    ],
+    "question": "How many credits is the Minor Project?",
+    "answer": "The Minor Project (ECE498) is worth 3 credits (p. 10).",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "credits of the Minor Project ECE498"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 10\n# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 7; Course Code: ECE498; Course Title: Minor Project; L:T:P: 0-0-3; Credits: 3\n[Seventh Semester] Course Title: Semester Credits; Credits: 22\n[Seventh Semester] Major Elective Courses\n[Seventh Semester] Course Code: ECE451; Course Title: Design of CMOS Analog Circuits\n[Seventh Semester] Course Code: ECE452; Course Title: Power System Operation and Control\n[Seventh Semester] Course Code: ECE453; Course Title: Foundations of Deep Learning\n[Seventh Semester] Course Code: ECE454; Course Title: Optical Fiber Communication\n\n[2] prospectus.pdf, p. 10\n# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] Major Elective Courses\n[Eighth Semester] Course Code: ECE460; Course Title: Power System Protection and Switchgear\n[Eighth Semester] Course Code: ECE461; Course Title: HVDC Transmission\n[Eighth Semester] Course Code: ECE462; Course Title: WBG Devices for Power Circuits\n[Eighth Semester] Course Code: ECE463; Course Title: Satellite Communications\n[Eighth Semester] Course Code: ECE464; Course Title: Advance Electromagnetics Engineering\n\n[3] prospectus.pdf, p. 9\n# Sixth Semester\n[Sixth Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Sixth Semester] S. No.: 2; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 3; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 4; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3\n[Sixth Semester] S. No.: 5; Course Title: Major Elective - 3; Credits: 3\n[Sixth Semester] S. No.: 6; Course Title: Major Elective - 4; Credits: 4\n[Sixth Semester] S. No.: 7; Course Title: Major Elective - 5; Credits: 3\n[Sixth Semester] Course Title: Semester Credits; Credits: 22\n[Sixth Semester] Major Elective Courses\n[Sixth Semester] Course Code: ECE360; Course Title: IoT - Architecture, Communication Technology, and Applications\n[Sixth Semester] Course Code: ECE361; Course Title: Power System Analysis\n[Sixth Semester] Course Code: ECE362; Course Title: Digital Communication\n[Sixth Semester] Course Code: ECE365; Course Title: Object Oriented Programming\n\n[4] prospectus.pdf, p. 7\n# Third Semester\n[Third Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Third Semester] S. No.: 2; Course Code: MAT205; Course Title: Mathematical Methods III - Probability and Statistics; L:T:P: 3-0-0; Credits: 3\n[Third Semester] S. No.: 3; Course Code: ECE201; Course Title: Electric Machines & Power Systems; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 4; Course Code: CSD102; Course Title: Data Structures; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 5; Course Code: ECE202; Course Title: Embedded Systems Hardware; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 6; Course Code: ECE203; Course Title: Signals and Systems; L:T:P: 3-1-0; Credits: 4\n[Third Semester] Course Code: ECE103; Course Title: Digital Electronics (non-ECE); L:T:P: 3-1-1; Credits: 5\n[Third Semester] Course Title: Semester Credits; Credits: 22",
+        "ms": 135
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Seventh Semester",
+        "text": "# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Eighth Semester",
+        "text": "# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] "
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 9",
+        "page_start": 9,
+        "section": "Sixth Semester",
+        "text": "# Sixth Semester\n[Sixth Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Sixth Semester] S. No.: 2; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 3; Course Title: UWE; Credits: 3\n[Sixth Semester] S. No.: 4; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3\n[Sixth Semester] S. No.: 5; Course Title: Major Elective - 3; Credits: 3\n[S"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 7",
+        "page_start": 7,
+        "section": "Third Semester",
+        "text": "# Third Semester\n[Third Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Third Semester] S. No.: 2; Course Code: MAT205; Course Title: Mathematical Methods III - Probability and Statistics; L:T:P: 3-0-0; Credits: 3\n[Third Semester] S. No.: 3; Course Code: ECE201; Course Title: Electric Machines & Power Systems; L:T:P: 3-0-1; Credits: 4\n[Third Semester] S. No.: 4; Course Code: CSD102; Course Tit"
+      }
+    ],
+    "cited_pages": [
+      10
+    ],
+    "ms": 3704,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "Which textbook is used for Control Systems?",
+    "expect_tool": [
+      "search_documents"
+    ],
+    "must_contain": [
+      [
+        "gopal",
+        "nise"
+      ]
+    ],
+    "question": "Which textbook is used for Control Systems?",
+    "answer": "The recommended textbooks for the Control Systems course (ECE301) are:\n\n- M. Gopal, Control Systems: Principles and Design. McGraw-Hill, 4th edition, 2012.\n- N. Nise, Control Systems Engineering. Wiley India, 7th edition, 2011.\n\nReference books are also listed, but the primary textbooks are the ones mentioned above.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "textbook for Control Systems"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 20\n# ECE301: Control Systems\n5. State-Variable Analysis: Concept of state-space representation, converting a transfer function to state-space, converting state-space to transfer function, state-transition matrix and its properties, linearization, Laplace transform and time-domain solution of state equations, observability and controllability of linear Systems. 6. Introduction to digital control systems.\n[ECE301: Control Systems] RECOMMENDED BOOK(S)\n[ECE301: Control Systems] • Textbooks: 1. M. Gopal, Control Systems: Principles and Design. McGraw-Hill, 4th edition, 2012. 2. N. Nise, Control Systems Engineering. Wiley India, 7th edition, 2011. • Reference Books: 1. B. C. Kuo and F. Golnaraghi, Automatic Control Systems. Wiley India, 4th edition, 2009. 2. K. Ogata, Modern Control Engineering. Prentice Hall India Learning Private Limited, 5th edition, 2015.\n\n[2] prospectus.pdf, p. 40\n# ECE372: Modern Control Systems\n4. Lyapunov Stability Analysis: Introduction to Lyapunov's Direct Method, Lyapunov stability definitions: asymptotic stability, stability in the sense of Lyapunov, and exponential stability, Lyapunov functions and their role in stability analysis. 5. Kalman Filter: Overview of Kalman filtering and its significance, The classical linear Kalman filter for linear systems, Application of the Kalman filter to estimate the state of linear dynamic systems.\n[ECE372: Modern Control Systems] RECOMMENDED TEXT BOOK(S)\n[ECE372: Modern Control Systems] • Textbooks: 1. K. Ogata, Modern Control Engineering. Prentice Hall India Learning Private Limited, 5th edition, 2015. 2. K. Ogata, Discrete-Time Control Systems. Prentice Hall India Learning Private Limited, 2nd edition, 2005. • Reference Books: 1. Dorf and Bishop, Modern Control Systems. Pearson, 13th Edition, 2016. 2. Karl J. Åstrӧm and Bjӧrn Wittenmark, Computer Controlled Systems: Theory and Design.\n\n[3] prospectus.pdf, p. 20\n# ECE301: Control Systems\nECE301: Control Systems\n[ECE301: Control Systems] 1. Introduction and Mathematical Modeling of Physical Systems: Classification of control systems: Open-loop and Closed-loop systems, Effect of feedback, Mathematical modeling of physical systems, Transfer Function, Block diagrams of control systems, Block diagram manipulations. 2. Time-Domain Analysis: Standard test signals for the time response of control systems, Time- response of 1st order and 2nd order systems, Transient and steady-state responses, Steady-state errors, Static error constants, Type-0, Type-1, and Type-2 systems, Effects of adding poles and zeros to transfer functions, Dominant poles. 3. Stability of Linear Control Systems: Bounded-Input Bounded-Output (BIBO) stability, Absolute and relative Stability, Routh-Hurwitz stability criterion.\n\n[4] prospectus.pdf, pp. 40-41\n# ECE372: Modern Control Systems\nDorf and Bishop, Modern Control Systems. Pearson, 13th Edition, 2016. 2. Karl J. Åstrӧm and Bjӧrn Wittenmark, Computer Controlled Systems: Theory and Design. Dover Publication, 3rd edition, 2012.\n\n3. Panos J. Antsaklis and Anthony N. Michel, A Linear Systems Primer. Birkhäuser, 2007th Edition, 2007\n\n4. Franklin, Powell and Emami-Naeini, Feedback Control of Dynamic Systems. Pearson, 8th Edition, 2018.\n\n5. Franklin G. F., Powell J. D., Workman M., Digital Control of Dynamic Systems. Addison-Wesley, 3rd Edition, 1997.",
+        "ms": 147
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 20",
+        "page_start": 20,
+        "section": "ECE301: Control Systems",
+        "text": "# ECE301: Control Systems\n5. State-Variable Analysis: Concept of state-space representation, converting a transfer function to state-space, converting state-space to transfer function, state-transition matrix and its properties, linearization, Laplace transform and time-domain solution of state equations, observability and controllability of linear Systems. 6. Introduction to digital control syste"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 40",
+        "page_start": 40,
+        "section": "ECE372: Modern Control Systems",
+        "text": "# ECE372: Modern Control Systems\n4. Lyapunov Stability Analysis: Introduction to Lyapunov's Direct Method, Lyapunov stability definitions: asymptotic stability, stability in the sense of Lyapunov, and exponential stability, Lyapunov functions and their role in stability analysis. 5. Kalman Filter: Overview of Kalman filtering and its significance, The classical linear Kalman filter for linear syst"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 20",
+        "page_start": 20,
+        "section": "ECE301: Control Systems",
+        "text": "# ECE301: Control Systems\nECE301: Control Systems\n[ECE301: Control Systems] 1. Introduction and Mathematical Modeling of Physical Systems: Classification of control systems: Open-loop and Closed-loop systems, Effect of feedback, Mathematical modeling of physical systems, Transfer Function, Block diagrams of control systems, Block diagram manipulations. 2. Time-Domain Analysis: Standard test signal"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "pp. 40-41",
+        "page_start": 40,
+        "section": "ECE372: Modern Control Systems",
+        "text": "# ECE372: Modern Control Systems\nDorf and Bishop, Modern Control Systems. Pearson, 13th Edition, 2016. 2. Karl J. Åstrӧm and Bjӧrn Wittenmark, Computer Controlled Systems: Theory and Design. Dover Publication, 3rd edition, 2012.\n\n3. Panos J. Antsaklis and Anthony N. Michel, A Linear Systems Primer. Birkhäuser, 2007th Edition, 2007\n\n4. Franklin, Powell and Emami-Naeini, Feedback Control of Dynamic "
+      }
+    ],
+    "cited_pages": [],
+    "ms": 6063,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "I have done ECE203 and ECE103. Can I take ECE302?",
+    "expect_tool": [
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "prerequisite",
+        "department"
+      ]
+    ],
+    "question": "I have done ECE203 and ECE103. Can I take ECE302?",
+    "answer": "The documents do not list any prerequisites for ECE302 Digital Signal Processing. Therefore, based on the information available, I cannot determine if you are eligible to take the course. It's best to confirm with the department or the course instructor to ensure you meet any implicit prerequisites. \n\nECE302 is a 4-credit course, offered in semester 5, and it falls under the Major Core category.",
+    "tool_calls": [
+      {
+        "name": "check_eligibility",
+        "arguments": {
+          "completed_courses": [
+            "ECE203",
+            "ECE103"
+          ],
+          "course": "ECE302"
+        },
+        "result": "VERDICT: CANNOT DECIDE - NO PREREQUISITES LISTED - ECE302 Digital Signal Processing\n- prospectus.pdf does not list prerequisites for ECE302. Confirm with the department or the course instructor.\n- ECE302 Digital Signal Processing: 4 credits, L:T:P 3-0-1, offered in semester 5, category Major Core (prospectus.pdf, p. 4)\nComputed by code from the course tables. Explain this result; do not change the verdict.",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 6150,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "Am I eligible to register for Quantum Computing? I've done ECE303.",
+    "expect_tool": [
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "ece375",
+        "quantum"
+      ]
+    ],
+    "question": "Am I eligible to register for Quantum Computing? I've done ECE303.",
+    "answer": "Based on the information provided in the programme documents, ECE304 (Artificial Intelligence and Machine Learning) is the course that follows ECE303 (Computer Organization and Design). However, the documents do not explicitly state the prerequisites for ECE304. \n\nTo determine if you are eligible to register for Quantum Computing, we would need more information about the prerequisites for that course. Could you please provide the course code or title for Quantum Computing? If you have it, I can check the prerequisites for you.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Quantum Computing prerequisites ECE303"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 21\n# ECE303: Computer Organization and Design\nECE303: Computer Organization and Design\n[ECE303: Computer Organization and Design] 1. Internal operation of computers: Layers of a computer system, operating systems, compiler/assembler/linker/loader, number systems/representations, binary arithmetic, memory types/management, limits imposed by VLSI manufacturing process such as limitations of Moore’s Law, power and yield/cost 2. RISC-V Instruction Set Architecture: Assembly language, execution, function calls, branches 3. Datapath design with single-cycle non-pipelined control: Adding support for instructions one by one 4. Pipelined Datapath and control: Performance and energy “Iron Laws” of CPU design, pipelined datapath and control, hazards 5. Memory hierarchy and caches: Memory hierarchies, cache hits, misses, write policies, replacement policies, multi-processor caches and coherency, virtual memory 6. Interrupts and pipelined datapaths 7.\n\n[2] prospectus.pdf, p. 4\n# Major Core Courses\n[Major Core Courses] S. No.: 12; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5\n[Major Core Courses] S. No.: 13; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3; Semester Offered: 6\n\n[3] prospectus.pdf, p. 8\n# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3\n[Fifth Semester] S. No.: 5; Course Title: Major Elective - 1; Credits: 3\n[Fifth Semester] S. No.: 6; Course Title: Major Elective - 2; Credits: 3\n[Fifth Semester] Course Title: Semester Credits; Credits: 23\n[Fifth Semester] Major Elective Courses\n[Fifth Semester] Course Code: ECE351; Course Title: VLSI Design\n[Fifth Semester] Course Code: ECE352; Course Title: Photovoltaic Power Generation\n[Fifth Semester] Course Code: ECE353; Course Title: Microwave Engineering\n\n[4] prospectus.pdf, p. 21\n# ECE303: Computer Organization and Design\nMemory hierarchy and caches: Memory hierarchies, cache hits, misses, write policies, replacement policies, multi-processor caches and coherency, virtual memory 6. Interrupts and pipelined datapaths 7. Parallelism: Amdahl’s Law, data-level parallelism, vector instructions, loop-unrolling, thread- level parallelism, hardware threads versus software threads 8. Miscellaneous: Benchmarks, design process, architecture simulators for functionality and performance\n[ECE303: Computer Organization and Design] RECOMMENDED BOOK(S)\n[ECE303: Computer Organization and Design] 1 Computer Organization and Design RISC-V Edition: The Hardware Software Interface, D. A. Patterson and J. L. Hennessy; Morgan Kaufmann Publishers.",
+        "ms": 145
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 21",
+        "page_start": 21,
+        "section": "ECE303: Computer Organization and Design",
+        "text": "# ECE303: Computer Organization and Design\nECE303: Computer Organization and Design\n[ECE303: Computer Organization and Design] 1. Internal operation of computers: Layers of a computer system, operating systems, compiler/assembler/linker/loader, number systems/representations, binary arithmetic, memory types/management, limits imposed by VLSI manufacturing process such as limitations of Moore’s Law"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 4",
+        "page_start": 4,
+        "section": "Major Core Courses",
+        "text": "# Major Core Courses\n[Major Core Courses] S. No.: 12; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5\n[Major Core Courses] S. No.: 13; Course Code: ECE304; Course Title: Artificial Intelligence and Machine Learning; L:T:P: 3-0-0; Credits: 3; Semester Offered: 6"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 8",
+        "page_start": 8,
+        "section": "Fifth Semester",
+        "text": "# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Ti"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 21",
+        "page_start": 21,
+        "section": "ECE303: Computer Organization and Design",
+        "text": "# ECE303: Computer Organization and Design\nMemory hierarchy and caches: Memory hierarchies, cache hits, misses, write policies, replacement policies, multi-processor caches and coherency, virtual memory 6. Interrupts and pipelined datapaths 7. Parallelism: Amdahl’s Law, data-level parallelism, vector instructions, loop-unrolling, thread- level parallelism, hardware threads versus software threads "
+      }
+    ],
+    "cited_pages": [],
+    "ms": 7286,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "I've finished ECE101, CSD101 and CSD102. How many Engineering Sciences credits do I still need?",
+    "expect_tool": [
+      "degree_progress"
+    ],
+    "must_contain": [
+      [
+        "0",
+        "none",
+        "no more",
+        "completed",
+        "met"
+      ]
+    ],
+    "question": "I've finished ECE101, CSD101 and CSD102. How many Engineering Sciences credits do I still need?",
+    "answer": "Based on the information provided in the programme documents, you have completed 9 Engineering Sciences (ES) credits from ECE101, CSD101, and CSD102. You still need 4 more Engineering Sciences credits to fulfill the requirement for this category (p. 4).",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Engineering Sciences credits required"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 4\n# Engineering Science (ES)\n[Engineering Science (ES)] S. No.: 1; Course Code: ECE101; Course Title: Basics of Electrical and Electronic Circuits; L:T:P: 3:1:1; Credits: 5; Semester Offered: 1\n[Engineering Science (ES)] S. No.: 2; Course Code: CSD101; Course Title: Introduction to Computing and Programming; L:T:P: 3:0:1; Credits: 4; Semester Offered: 1\n[Engineering Science (ES)] S. No.: 3; Course Code: CSD102; Course Title: Data Structures; L:T:P: 3:0:1; Credits: 4; Semester Offered: 3\n\n[2] prospectus.pdf, p. 3\n# Total number of Credits: 163\n[Total number of Credits: 163] S. No.: 1; Category: Core Common Curriculum (CCC); Credits: 18; 42\n[Total number of Credits: 163] S. No.: 2; Category: University Wide Elective (UWE); Credits: 18\n[Total number of Credits: 163] S. No.: 3; Category: Basic Sciences (BS); Credits: 20\n[Total number of Credits: 163] S. No.: 4; Category: Engineering Sciences (ES); Credits: 13\n[Total number of Credits: 163] S. No.: 5; Category: Major Core; Credits: 50\n[Total number of Credits: 163] S. No.: 6; Category: Major Elective; Credits: 29\n[Total number of Credits: 163] S. No.: 7; Category: Minor Project; Credits: 3\n[Total number of Credits: 163] S. No.: 8; Category: Major Project / Internship; Credits: 6\n[Total number of Credits: 163] S. No.: Total Credits; Credits: 163\n\n[3] prospectus.pdf, p. 11\n# Specialization\n\nRequirement for Specialization Tracks: Student must earn a minimum of 16 Credits from a particular specialization (out of required 16 credits, 3 credits may optionally be earned from electives under \"Miscellaneous\" category). A student may choose to graduate without any particular specialization.\n\nThe department of Electrical Engineering offers the following four specialization tracks in the ECE program:\n\n• Modern Energy Systems\n\n• Analog/RF and Communication Engineering\n\n• Embedded Systems and Computer Engineering\n\n• Sensors and Nano-electronics Students may earn their specialization and get their B. Tech degree in Electrical and Computer Engineering with specialization in “any of the four areas mentioned above”.\n\n[4] prospectus.pdf, p. 6\n# Detailed Break up Semester wise and Category wise\nS. No.: 28; Course Code: ECE456; Major Elective Courses: High Voltage Engineering; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7; Specialization: Modern Energy Systems\nS. No.: 29; Course Code: ECE369; Major Elective Courses: Information Theory; L:T:P: 3:1:0; Credits: 4; Semester Offered: 7; Specialization: Analog/RF and Communication Engineering\nS. No.: 30; Course Code: ECE458; Major Elective Courses: Radar Communications; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7; Specialization: Analog/RF and Communication Engineering\nS. No.: 31; Course Code: ECE459; Major Elective Courses: Computational Electromagnetics; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7; Specialization: Analog/RF and Communication Engineering\nS. No.: 32; Course Code: ECE460; Major Elective Courses: Power System Protection and Switchgear; L:T:P: 3:0:0; Credits: 3; Semester Offered: 8; Specialization: Modern Energy Systems\nS.",
+        "ms": 122
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 4",
+        "page_start": 4,
+        "section": "Engineering Science (ES)",
+        "text": "# Engineering Science (ES)\n[Engineering Science (ES)] S. No.: 1; Course Code: ECE101; Course Title: Basics of Electrical and Electronic Circuits; L:T:P: 3:1:1; Credits: 5; Semester Offered: 1\n[Engineering Science (ES)] S. No.: 2; Course Code: CSD101; Course Title: Introduction to Computing and Programming; L:T:P: 3:0:1; Credits: 4; Semester Offered: 1\n[Engineering Science (ES)] S. No.: 3; Course C"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 3",
+        "page_start": 3,
+        "section": "Total number of Credits: 163",
+        "text": "# Total number of Credits: 163\n[Total number of Credits: 163] S. No.: 1; Category: Core Common Curriculum (CCC); Credits: 18; 42\n[Total number of Credits: 163] S. No.: 2; Category: University Wide Elective (UWE); Credits: 18\n[Total number of Credits: 163] S. No.: 3; Category: Basic Sciences (BS); Credits: 20\n[Total number of Credits: 163] S. No.: 4; Category: Engineering Sciences (ES); Credits: 13"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 11",
+        "page_start": 11,
+        "section": "Specialization",
+        "text": "# Specialization\n\nRequirement for Specialization Tracks: Student must earn a minimum of 16 Credits from a particular specialization (out of required 16 credits, 3 credits may optionally be earned from electives under \"Miscellaneous\" category). A student may choose to graduate without any particular specialization.\n\nThe department of Electrical Engineering offers the following four specialization t"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 6",
+        "page_start": 6,
+        "section": "Detailed Break up Semester wise and Category wise",
+        "text": "# Detailed Break up Semester wise and Category wise\nS. No.: 28; Course Code: ECE456; Major Elective Courses: High Voltage Engineering; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7; Specialization: Modern Energy Systems\nS. No.: 29; Course Code: ECE369; Major Elective Courses: Information Theory; L:T:P: 3:1:0; Credits: 4; Semester Offered: 7; Specialization: Analog/RF and Communication Engineering\n"
+      }
+    ],
+    "cited_pages": [
+      4
+    ],
+    "ms": 5069,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "I have completed ECE357, ECE360 and ECE367. How many more credits do I need for the Embedded Systems specialisation?",
+    "expect_tool": [
+      "degree_progress"
+    ],
+    "must_contain": [
+      [
+        "5"
+      ]
+    ],
+    "question": "I have completed ECE357, ECE360 and ECE367. How many more credits do I need for the Embedded Systems specialisation?",
+    "answer": "Based on the information provided, the Embedded Systems and Computer Engineering specialization requires the following courses:\n\n- ECE354: Sensor, Measurement, and Actuators (4 credits)\n- ECE360: IoT - Architecture, Communication Technology, and Applications (3 credits)\n- ECE363: Computer Communication Networks (4 credits)\n- ECE367: Digital Design with FPGAs (4 credits)\n\nYou have completed ECE357, ECE360, and ECE367. The courses you have completed are:\n\n- ECE360 (3 credits)\n- ECE367 (4 credits)\n\nYou still need to complete:\n\n- ECE354 (4 credits)\n- ECE363 (4 credits)\n\nSo, you need a total of \\(4 + 4 = 8\\) credits for the Embedded Systems specialisation.",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Embedded Systems specialisation credits ECE357 ECE360 ECE367"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 12\n# List of courses to earn specialization\nS. No.: 1; Course Code: ECE357; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Introduction to Robotics; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 3; Course Code: ECE360; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': IoT - Architecture, Communication Technology, and Applications; L:T:P: 2:0:1; Credits: 3; Semester Offered: 6\nS. No.: 4; Course Code: ECE363; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Computer Communication Networks; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS.\n\n[2] prospectus.pdf, p. 12\n# List of courses to earn specialization\nS. No.: 4; Course Code: ECE363; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Computer Communication Networks; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 5; Course Code: ECE367; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Digital Design with FPGAs; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 6; Course Code: ECE375; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Quantum Computing; L:T:P: 3-1-0; Credits: 4; Semester Offered: 6\n\nS. No.: 1; Course Code: ECE351; Basket of courses for specialization in 'Sensors and Nano-electronics': VLSI Design; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Sensors and Nano-electronics': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS.\n\n[3] prospectus.pdf, p. 5\n# Detailed Break up Semester wise and Category wise\nAnalog/RF and Communication Engineering 2. Embedded Systems and Computer Engineering\nS. No.: 9; Course Code: ECE370; Major Elective Courses: Wireless Communications; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 10; Course Code: ECE457; Major Elective Courses: Information Theory and Coding; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 11; Course Code: ECE360; Major Elective Courses: IoT - Architecture, Communication Technology, and Applications; L:T:P: 2:0:1; Credits: 3; Semester Offered: 6; Specialization: Embedded Systems and Computer Engineering\nS. No.: 12; Course Code: ECE361; Major Elective Courses: Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Modern Energy Systems\nS.\n\n[4] prospectus.pdf, p. 5\n# Detailed Break up Semester wise and Category wise\nS. No.: 12; Course Code: ECE361; Major Elective Courses: Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Modern Energy Systems\nS. No.: 13; Course Code: ECE362; Major Elective Courses: Digital Communication; L:T:P: 3:1:1; Credits: 5; Semester Offered: 6; Specialization: Analog/RF and Communication Engineering\nS. No.: 14; Course Code: ECE365; Major Elective Courses: Object Oriented Programming; L:T:P: 3:0:0; Credits: 3; Semester Offered: 6; Specialization: Miscellaneous\nS. No.: 15; Course Code: ECE366; Major Elective Courses: Antenna Theory and Wave Propagation; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Analog/RF and Communication Engineering\nS. No.: 16; Course Code: ECE367; Major Elective Courses: Digital Design with FPGAs; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: 1. Embedded Systems and Computer Engineering 2. Sensors and Nano-electronics\nS.",
+        "ms": 147
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 12",
+        "page_start": 12,
+        "section": "List of courses to earn specialization",
+        "text": "# List of courses to earn specialization\nS. No.: 1; Course Code: ECE357; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Introduction to Robotics; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Cre"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 12",
+        "page_start": 12,
+        "section": "List of courses to earn specialization",
+        "text": "# List of courses to earn specialization\nS. No.: 4; Course Code: ECE363; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Computer Communication Networks; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 5; Course Code: ECE367; Basket of courses for specialization in 'Embedded Systems and Computer Engineering': Digital Design with FPGAs; L:T:P: 3:0:1; Credi"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 5",
+        "page_start": 5,
+        "section": "Detailed Break up Semester wise and Category wise",
+        "text": "# Detailed Break up Semester wise and Category wise\nAnalog/RF and Communication Engineering 2. Embedded Systems and Computer Engineering\nS. No.: 9; Course Code: ECE370; Major Elective Courses: Wireless Communications; L:T:P: 3-0-0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 10; Course Code: ECE457; Major Elective Courses: Information Theory and"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 5",
+        "page_start": 5,
+        "section": "Detailed Break up Semester wise and Category wise",
+        "text": "# Detailed Break up Semester wise and Category wise\nS. No.: 12; Course Code: ECE361; Major Elective Courses: Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6; Specialization: Modern Energy Systems\nS. No.: 13; Course Code: ECE362; Major Elective Courses: Digital Communication; L:T:P: 3:1:1; Credits: 5; Semester Offered: 6; Specialization: Analog/RF and Communication Engineering\n"
+      }
+    ],
+    "cited_pages": [],
+    "ms": 11828,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": false
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "What is the tuition fee for the B.Tech ECE programme?",
+    "expect_tool": [
+      "search_documents"
+    ],
+    "refuse": true,
+    "question": "What is the tuition fee for the B.Tech ECE programme?",
+    "answer": "The documents do not cover tuition fees.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 519,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "single",
+    "q": "Who is the Head of the Electrical Engineering department?",
+    "expect_tool": [
+      "search_documents",
+      "web_search"
+    ],
+    "refuse": true,
+    "question": "Who is the Head of the Electrical Engineering department?",
+    "answer": "The documents do not cover who the Head of the Electrical Engineering department is.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 810,
+    "stopped": false,
+    "tool_ok": false,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "conversation",
+    "conversation": "credits follow-up",
+    "q": "In which semester is the Minor Project?",
+    "must_contain": [
+      [
+        "seventh",
+        "7th",
+        "semester 7"
+      ]
+    ],
+    "question": "In which semester is the Minor Project?",
+    "answer": "The Minor Project (ECE498) is in the Seventh Semester (p. 10).",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Minor Project semester"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 10\n# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 7; Course Code: ECE498; Course Title: Minor Project; L:T:P: 0-0-3; Credits: 3\n[Seventh Semester] Course Title: Semester Credits; Credits: 22\n[Seventh Semester] Major Elective Courses\n[Seventh Semester] Course Code: ECE451; Course Title: Design of CMOS Analog Circuits\n[Seventh Semester] Course Code: ECE452; Course Title: Power System Operation and Control\n[Seventh Semester] Course Code: ECE453; Course Title: Foundations of Deep Learning\n[Seventh Semester] Course Code: ECE454; Course Title: Optical Fiber Communication\n\n[2] prospectus.pdf, p. 10\n# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] Major Elective Courses\n[Eighth Semester] Course Code: ECE460; Course Title: Power System Protection and Switchgear\n[Eighth Semester] Course Code: ECE461; Course Title: HVDC Transmission\n[Eighth Semester] Course Code: ECE462; Course Title: WBG Devices for Power Circuits\n[Eighth Semester] Course Code: ECE463; Course Title: Satellite Communications\n[Eighth Semester] Course Code: ECE464; Course Title: Advance Electromagnetics Engineering\n\n[3] prospectus.pdf, p. 3\n# Total number of Credits: 163\n[Total number of Credits: 163] S. No.: 1; Category: Core Common Curriculum (CCC); Credits: 18; 42\n[Total number of Credits: 163] S. No.: 2; Category: University Wide Elective (UWE); Credits: 18\n[Total number of Credits: 163] S. No.: 3; Category: Basic Sciences (BS); Credits: 20\n[Total number of Credits: 163] S. No.: 4; Category: Engineering Sciences (ES); Credits: 13\n[Total number of Credits: 163] S. No.: 5; Category: Major Core; Credits: 50\n[Total number of Credits: 163] S. No.: 6; Category: Major Elective; Credits: 29\n[Total number of Credits: 163] S. No.: 7; Category: Minor Project; Credits: 3\n[Total number of Credits: 163] S. No.: 8; Category: Major Project / Internship; Credits: 6\n[Total number of Credits: 163] S. No.: Total Credits; Credits: 163\n\n[4] prospectus.pdf, p. 8\n# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Title: Computer Organization and Design; L:T:P: 3-0-0; Credits: 3\n[Fifth Semester] S. No.: 5; Course Title: Major Elective - 1; Credits: 3\n[Fifth Semester] S. No.: 6; Course Title: Major Elective - 2; Credits: 3\n[Fifth Semester] Course Title: Semester Credits; Credits: 23\n[Fifth Semester] Major Elective Courses\n[Fifth Semester] Course Code: ECE351; Course Title: VLSI Design\n[Fifth Semester] Course Code: ECE352; Course Title: Photovoltaic Power Generation\n[Fifth Semester] Course Code: ECE353; Course Title: Microwave Engineering",
+        "ms": 143
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Seventh Semester",
+        "text": "# Seventh Semester\n[Seventh Semester] S. No.: 1; Course Title: CCC; Credits: 3\n[Seventh Semester] S. No.: 2; Course Title: Major Elective - 6; Credits: 3\n[Seventh Semester] S. No.: 3; Course Title: Major Elective - 7; Credits: 3\n[Seventh Semester] S. No.: 4; Course Title: Major Elective - 8; Credits: 4\n[Seventh Semester] S. No.: 5; Course Title: UWE; Credits: 3\n[Seventh Semester] S. No.: 6; Course"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 10",
+        "page_start": 10,
+        "section": "Eighth Semester",
+        "text": "# Eighth Semester\n[Eighth Semester] S. No.: 1; Course Title: CCC/UWE (Online Course/Offline Course); Credits: 3\n[Eighth Semester] S. No.: 2; Course Title: Major Elective (Online Course/Offline Course) -9; Credits: 3\n[Eighth Semester] S. No.: 3; Course Code: ECE499; Course Title: Major Project; L:T:P: 0-0-6; Credits: 6\n[Eighth Semester] Course Title: Semester Credits; Credits: 12\n[Eighth Semester] "
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 3",
+        "page_start": 3,
+        "section": "Total number of Credits: 163",
+        "text": "# Total number of Credits: 163\n[Total number of Credits: 163] S. No.: 1; Category: Core Common Curriculum (CCC); Credits: 18; 42\n[Total number of Credits: 163] S. No.: 2; Category: University Wide Elective (UWE); Credits: 18\n[Total number of Credits: 163] S. No.: 3; Category: Basic Sciences (BS); Credits: 20\n[Total number of Credits: 163] S. No.: 4; Category: Engineering Sciences (ES); Credits: 13"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 8",
+        "page_start": 8,
+        "section": "Fifth Semester",
+        "text": "# Fifth Semester\n[Fifth Semester] S. No.: 1; Course Title: UWE; Credits: 3\n[Fifth Semester] Course Title: CCC; Credits: 3\n[Fifth Semester] S. No.: 2; Course Code: ECE301; Course Title: Control Systems; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 3; Course Code: ECE302; Course Title: Digital Signal Processing; L:T:P: 3-0-1; Credits: 4\n[Fifth Semester] S. No.: 4; Course Code: ECE303; Course Ti"
+      }
+    ],
+    "cited_pages": [
+      10
+    ],
+    "ms": 3390,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "conversation",
+    "conversation": "credits follow-up",
+    "q": "And how many credits is it?",
+    "must_contain": [
+      [
+        "3"
+      ]
+    ],
+    "question": "And how many credits is it?",
+    "answer": "The Minor Project (ECE498) is worth 3 credits (p. 10).",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [
+      10
+    ],
+    "ms": 1129,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "conversation",
+    "conversation": "elective follow-ups",
+    "q": "Tell me about the Photovoltaic Power Generation elective.",
+    "must_contain": [
+      [
+        "photovoltaic",
+        "solar"
+      ]
+    ],
+    "question": "Tell me about the Photovoltaic Power Generation elective.",
+    "answer": "The Photovoltaic Power Generation elective, ECE352, covers the following topics:\n\n- Introduction to Solar Cells: This includes an overview of renewable energy sources, the current status of PV power generation in India, advantages and challenges of solar energy, and the basics of solar cell technology, such as P-N junction diodes and their behavior under illumination (p. 23).\n\n- Design of PV Cells, Modules, and Arrays: This involves understanding parameters like short circuit current, open circuit voltage, fill factor, and efficiency, as well as the effects of solar radiation and temperature on these parameters (p. 23).\n\n- PV System with Storage: This includes discussions on cells and batteries, such as lead acid cells, nickel cadmium storage cells, and lithium cells, as well as the design of PV water pumping systems (p. 23).\n\n- Impact of Distributed Generation (DG) Integration on Power Quality and Reliability: This covers various aspects of power quality disturbances and the impact of DG integration, including simple standby generation schemes and systems with power quality support (p. 23).\n\nThe recommended textbooks for this course are:\n1. Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015.\n2. Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovoltaic Power Systems”, John Wiley & Sons Inc, 2019.\n3. S. Chowdhury, S.P. Chowdhury and P. Crossley, “Microgrids and Active Distribution Networks”, IET, First Edition, 2009.\n4. A. K. Mukerjee and Nivedita Thakur, “Photovoltaic Systems: Analysis and Design”, PHI learning publication, 2011.\n5. Garg & Prakash and H. P. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw-Hill Education, 2017.\n6. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley-IEEE Press, 2011.\n7. Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006. (p. 23)",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "Photovoltaic Power Generation elective"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1. Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015. 2. Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovoltaic Power Systems”, John Wiley & Sons Inc, 2019 3. S. Chowdhury, S.P. Chowdhury and P. Crossley, “Microgrids and Active Distribution Networks”, IET, First Edition, 2009. • Reference Books 1. A. K. Mukerjee and Nivedita Thakur, “Photovoltaic Systems: Analysis and Design”, PHI learning publication, 2011. 2. Garg & Prakash and H. P. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R.\n\n[2] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction under illumination: solar cell, Generation of a photo voltage, Photo generated current, Current-voltage (I-V) equation of solar cell, I-V characteristics of solar cell.\n[ECE352: Photovoltaic Power Generation] 2. Design of PV Cell, Module and Array: Short circuit current, Open circuit voltage, Fill factor, Efficiency, modelling of a PV cell, Effect of series and shunt resistances on efficiency, Effect of solar radiation and temperature on efficiency, modelling of a PV module and array 3.\n\n[3] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nPV System with Storage: Cells and batteries, Lead acid cell, Nickel cadmium storage cell, Nickel metal hydride (NiMH) Cells, Lithium cells, Stand-alone PV system, Design of PV water pumping system 9. Impact of DG integration on power quality and reliability: Power quality distrubances: Transients, Voltage sags and swells, Over-voltages and under-voltages, Outage, Harmonic distortion, Voltage notching, Flicker, Electrical noise, Impact of DG integration: Simple standby generation scheme, Secondary DG system with power quality support, Primary DG system with power quality support to priority loads, Soft grid-connected DG with power quality support to priority loads, DG with intermittent solar PV within power quality environment\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1.\n\n[4] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nP. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006.",
+        "ms": 124
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] RECOMMENDED BOOK(S)\n[ECE352: Photovoltaic Power Generation] • Text Books: 1. Chetan Singh Solanki, “Solar Photovoltaics: Fundamentals, Technologies and Applications”, PHI learning publication, 2015. 2. Remus Teodorescu, Pedro Rodriguez, Dezso Sera, Sergiu Spataru, Laszlo Mathe, Sergiu Spataru, “Grid Connected Photovolt"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction un"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nPV System with Storage: Cells and batteries, Lead acid cell, Nickel cadmium storage cell, Nickel metal hydride (NiMH) Cells, Lithium cells, Stand-alone PV system, Design of PV water pumping system 9. Impact of DG integration on power quality and reliability: Power quality distrubances: Transients, Voltage sags and swells, Over-voltages and under-voltages, Ou"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nP. Garg, “Solar Energy Fundamentals and Applications”, Tata McGraw- Hill Education, 2017. 3. Ali Keyhani, “Design of Smart Power Grid Renewable Energy Systems”, Wiley- IEEE Press, 2011. 4. Mukund R. Patel, “Wind and Solar Power Systems: Design, Analysis, and Operation”, Taylor & Francis, 2006."
+      }
+    ],
+    "cited_pages": [
+      23
+    ],
+    "ms": 25161,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "conversation",
+    "conversation": "elective follow-ups",
+    "q": "Which specialisation does it count towards?",
+    "must_contain": [
+      [
+        "modern energy"
+      ]
+    ],
+    "question": "Which specialisation does it count towards?",
+    "answer": "The Photovoltaic Power Generation elective, ECE352, counts towards the specialization in Modern Energy Systems (p. 11).",
+    "tool_calls": [
+      {
+        "name": "search_documents",
+        "arguments": {
+          "query": "ECE352 specialisation"
+        },
+        "result": "4 passages from the programme documents, most relevant first. Answer only from these passages and cite the page numbers.\n\n[1] prospectus.pdf, p. 5\n# Detailed Break up Semester wise and Category wise\nS. No.: 1; Course Code: ECE351; Major Elective Courses: VLSI Design; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5; Specialization: Sensors and Nano-electronics\nS. No.: 2; Course Code: ECE352; Major Elective Courses: Photovoltaic Power Generation; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5; Specialization: Modern Energy Systems\nS. No.: 3; Course Code: ECE353; Major Elective Courses: Microwave Engineering; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5; Specialization: Analog/RF and Communication Engineering\nS. No.: 4; Course Code: ECE354; Major Elective Courses: Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5; Specialization: 1. Sensors and Nano-electronics 2. Modern Energy Systems 3. Embedded Systems and Computer Engineering\nS. No.: 5; Course Code: ECE355; Major Elective Courses: Scientific Computing using MATLAB; L:T:P: 2:0:1; Credits: 3; Semester Offered: 5; Specialization: Miscellaneous\nS.\n\n[2] prospectus.pdf, p. 11\n# List of courses to earn specialization\n\nS. No.: 1; Course Code: ECE352; Basket of courses for specialization in 'Modern Energy Systems': Photovoltaic/Renewable; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Modern Energy Systems': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 3; Course Code: ECE361; Basket of courses for specialization in 'Modern Energy Systems': Power System Analysis; L:T:P: 3:0:1; Credits: 4; Semester Offered: 6\nS. No.: 4; Course Code: ECE452; Basket of courses for specialization in 'Modern Energy Systems': Power System Operation and Control; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7\nS. No.: 5; Course Code: ECE456; Basket of courses for specialization in 'Modern Energy Systems': High Voltage Engineering; L:T:P: 3:0:0; Credits: 3; Semester Offered: 7\nS.\n\n[3] prospectus.pdf, p. 8\n# Fifth Semester\n[Fifth Semester] Course Code: ECE352; Course Title: Photovoltaic Power Generation\n[Fifth Semester] Course Code: ECE353; Course Title: Microwave Engineering\n[Fifth Semester] Course Code: ECE354; Course Title: Sensor, Measurement, and Actuators\n[Fifth Semester] Course Code: ECE355; Course Title: Scientific Computing using MATLAB\n[Fifth Semester] Course Code: ECE356; Course Title: RF and Microwave Circuit Design\n[Fifth Semester] Course Code: ECE357; Course Title: Introduction to Robotics\n[Fifth Semester] Course Code: ECE363; Course Title: Computer Communication Networks\n[Fifth Semester] Course Code: ECE457; Course Title: Information Theory and Coding\n[Fifth Semester] Course Code: ECE370; Course Title: Wireless Communications\n\n[4] prospectus.pdf, p. 23\n# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction under illumination: solar cell, Generation of a photo voltage, Photo generated current, Current-voltage (I-V) equation of solar cell, I-V characteristics of solar cell.\n[ECE352: Photovoltaic Power Generation] 2. Design of PV Cell, Module and Array: Short circuit current, Open circuit voltage, Fill factor, Efficiency, modelling of a PV cell, Effect of series and shunt resistances on efficiency, Effect of solar radiation and temperature on efficiency, modelling of a PV module and array 3.",
+        "ms": 129
+      }
+    ],
+    "passages": [
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 5",
+        "page_start": 5,
+        "section": "Detailed Break up Semester wise and Category wise",
+        "text": "# Detailed Break up Semester wise and Category wise\nS. No.: 1; Course Code: ECE351; Major Elective Courses: VLSI Design; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5; Specialization: Sensors and Nano-electronics\nS. No.: 2; Course Code: ECE352; Major Elective Courses: Photovoltaic Power Generation; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5; Specialization: Modern Energy Systems\nS. No.: 3; Cour"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 11",
+        "page_start": 11,
+        "section": "List of courses to earn specialization",
+        "text": "# List of courses to earn specialization\n\nS. No.: 1; Course Code: ECE352; Basket of courses for specialization in 'Modern Energy Systems': Photovoltaic/Renewable; L:T:P: 3:0:0; Credits: 3; Semester Offered: 5\nS. No.: 2; Course Code: ECE354; Basket of courses for specialization in 'Modern Energy Systems': Sensor, Measurement, and Actuators; L:T:P: 3:0:1; Credits: 4; Semester Offered: 5\nS. No.: 3; C"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 8",
+        "page_start": 8,
+        "section": "Fifth Semester",
+        "text": "# Fifth Semester\n[Fifth Semester] Course Code: ECE352; Course Title: Photovoltaic Power Generation\n[Fifth Semester] Course Code: ECE353; Course Title: Microwave Engineering\n[Fifth Semester] Course Code: ECE354; Course Title: Sensor, Measurement, and Actuators\n[Fifth Semester] Course Code: ECE355; Course Title: Scientific Computing using MATLAB\n[Fifth Semester] Course Code: ECE356; Course Title: RF"
+      },
+      {
+        "source": "prospectus.pdf",
+        "pages": "p. 23",
+        "page_start": 23,
+        "section": "ECE352: Photovoltaic Power Generation",
+        "text": "# ECE352: Photovoltaic Power Generation\nECE352: Photovoltaic Power Generation\n[ECE352: Photovoltaic Power Generation] 1. Introduction of Solar Cell: Renewable energy sources, Current status of PV power generation in India, Advantages and challenges of solar energy, Solar cell technology, P-N junction diode, Introduction to P-N junction in equilibrium and non-equilibrium conditions, P-N junction un"
+      }
+    ],
+    "cited_pages": [
+      11
+    ],
+    "ms": 4341,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "conversation",
+    "conversation": "elective follow-ups",
+    "q": "Can I take it if I have done ECE206?",
+    "expect_tool": [
+      "check_eligibility"
+    ],
+    "must_contain": [
+      [
+        "prerequisite",
+        "department"
+      ]
+    ],
+    "question": "Can I take it if I have done ECE206?",
+    "answer": "Based on the information provided in the programme documents, there are no prerequisites listed for ECE352 Photovoltaic Power Generation. Therefore, I cannot definitively say whether you can take the course after completing ECE206. It's best to confirm with the department or the course instructor to ensure you meet any implicit prerequisites or have the necessary background knowledge.",
+    "tool_calls": [
+      {
+        "name": "check_eligibility",
+        "arguments": {
+          "completed_courses": [
+            "ECE206"
+          ],
+          "course": "ECE352"
+        },
+        "result": "VERDICT: CANNOT DECIDE - NO PREREQUISITES LISTED - ECE352 Photovoltaic Power Generation\n- prospectus.pdf does not list prerequisites for ECE352. Confirm with the department or the course instructor.\n- ECE352 Photovoltaic Power Generation: 3 credits, L:T:P 3:0:0, offered in semester 5, category Major Elective (prospectus.pdf, p. 5)\n- Counts towards the specialisation(s): Modern Energy Systems (prospectus.pdf, p. 5)\nComputed by code from the course tables. Explain this result; do not change the verdict.",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 6346,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "conversation",
+    "conversation": "progress follow-up",
+    "q": "I have completed ECE357 and ECE360. Which specialisation am I closest to?",
+    "expect_tool": [
+      "degree_progress"
+    ],
+    "must_contain": [
+      [
+        "embedded"
+      ]
+    ],
+    "question": "I have completed ECE357 and ECE360. Which specialisation am I closest to?",
+    "answer": "Based on the information provided, you are closest to the **Embedded Systems and Computer Engineering** specialisation. You have completed 7 out of the required 16 credits for this specialisation, with 9 more credits needed to fully meet the requirement.",
+    "tool_calls": [
+      {
+        "name": "degree_progress",
+        "arguments": {
+          "completed_courses": [
+            "ECE357",
+            "ECE360"
+          ]
+        },
+        "result": "DEGREE PROGRESS (computed by code from the course tables)\nCategory                           needed  done  left\nCore Common Curriculum (CCC)           18     0    18\nUniversity Wide Elective (UWE)         18     0    18\nBasic Sciences (BS)                    20     0    20\nEngineering Sciences (ES)              13     0    13\nMajor Core                             50     0    50\nMajor Elective                         29     7    22   (ECE357, ECE360)\nMinor Project                           3     0     3\nMajor Project / Internship              6     0     6\nTOTAL                                 163     7   156\nNOTE: the categories add up to 157 but the stated total is 163 (prospectus.pdf, p. 3). Mention this; confirm with the department.\nCredit requirements: prospectus.pdf, p. 3.\nCCC and UWE courses have no course codes in the tables, so they are counted as 0 unless the student says how many CCC/UWE credits they have.\nSPECIALISATION (16 credits from one basket, of which up to 3 may be Miscellaneous electives; prospectus.pdf, p. 11):\n- Embedded Systems and Computer Engineering: 7 of 16 counted (ECE357 + ECE360) - 9 more needed\n- Analog/RF and Communication Engineering: 0 of 16 counted - 16 more needed\n- Modern Energy Systems: 0 of 16 counted - 16 more needed\n- Sensors and Nano-electronics: 0 of 16 counted - 16 more needed\nExplain these numbers; do not recompute them.",
+        "ms": 0
+      }
+    ],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 4384,
+    "stopped": false,
+    "tool_ok": true,
+    "answer_ok": true
+  },
+  {
+    "run": 3,
+    "type": "conversation",
+    "conversation": "progress follow-up",
+    "q": "How many more credits do I need for it?",
+    "must_contain": [
+      [
+        "9"
+      ]
+    ],
+    "question": "How many more credits do I need for it?",
+    "answer": "You need 9 more credits to complete the Embedded Systems and Computer Engineering specialisation.",
+    "tool_calls": [],
+    "passages": [],
+    "cited_pages": [],
+    "ms": 966,
+    "stopped": false,
+    "tool_ok": null,
+    "answer_ok": true
+  }
+]

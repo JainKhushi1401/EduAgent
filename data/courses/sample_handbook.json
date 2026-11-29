@@ -1,0 +1,587 @@
+{
+  "document": "sample_handbook.pdf",
+  "courses": {
+    "CS201": {
+      "code": "CS201",
+      "title": "Data Structures",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": [
+        "CS101"
+      ],
+      "prerequisite_text": "CS101 Programming Fundamentals",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "CS202": {
+      "code": "CS202",
+      "title": "Design and Analysis of Algorithms",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": null,
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": [
+        "CS201"
+      ],
+      "prerequisite_text": "CS201 Data Structures",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "CS203": {
+      "code": "CS203",
+      "title": "Digital Logic Design",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": [],
+      "prerequisite_text": "None",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "CS204": {
+      "code": "CS204",
+      "title": "Computer Organization and Architecture",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": [
+        "CS203"
+      ],
+      "prerequisite_text": "CS203 Digital Logic Design",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "CS205": {
+      "code": "CS205",
+      "title": "Discrete Mathematics",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": null,
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": [],
+      "prerequisite_text": "None",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "CS206": {
+      "code": "CS206",
+      "title": "Database Management Systems",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": [
+        "CS201"
+      ],
+      "prerequisite_text": "CS201 Data Structures",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "CS207": {
+      "code": "CS207",
+      "title": "Object-Oriented Programming",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": [
+        "CS101"
+      ],
+      "prerequisite_text": "CS101 Programming Fundamentals",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "CS208": {
+      "code": "CS208",
+      "title": "Theory of Computation",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": null,
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": [
+        "CS205"
+      ],
+      "prerequisite_text": "CS205 Discrete Mathematics",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "CS301": {
+      "code": "CS301",
+      "title": "Operating Systems",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 5,
+      "specialisations": [],
+      "prerequisites": [
+        "CS204"
+      ],
+      "prerequisite_text": "CS204 Computer Organization and Architecture",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "prerequisite_text": 6,
+        "prerequisites": 6
+      }
+    },
+    "CS302": {
+      "code": "CS302",
+      "title": "Software Engineering",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 6,
+      "specialisations": [],
+      "prerequisites": [
+        "CS207"
+      ],
+      "prerequisite_text": "CS207 Object-Oriented Programming",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "prerequisite_text": 6,
+        "prerequisites": 6
+      }
+    },
+    "CS303": {
+      "code": "CS303",
+      "title": "Computer Networks",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 5,
+      "specialisations": [],
+      "prerequisites": [
+        "CS201"
+      ],
+      "prerequisite_text": "CS201 Data Structures",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "prerequisite_text": 6,
+        "prerequisites": 6
+      }
+    },
+    "CS304": {
+      "code": "CS304",
+      "title": "Artificial Intelligence",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 6,
+      "specialisations": [],
+      "prerequisites": [
+        "CS202"
+      ],
+      "prerequisite_text": "CS202 Design and Analysis of Algorithms",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "prerequisite_text": 6,
+        "prerequisites": 6
+      }
+    },
+    "CS305": {
+      "code": "CS305",
+      "title": "Machine Learning",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 5,
+      "specialisations": [],
+      "prerequisites": [
+        "MA201"
+      ],
+      "prerequisite_text": "MA201 Probability and Statistics",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "prerequisite_text": 6,
+        "prerequisites": 6
+      }
+    },
+    "CS306": {
+      "code": "CS306",
+      "title": "Information Security",
+      "credits": 3,
+      "ltp": "3-0-0",
+      "category": null,
+      "semester": 6,
+      "specialisations": [],
+      "prerequisites": [
+        "CS303"
+      ],
+      "prerequisite_text": "CS303 Computer Networks",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "prerequisite_text": 6,
+        "prerequisites": 6
+      }
+    },
+    "CS307": {
+      "code": "CS307",
+      "title": "Compiler Design",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 5,
+      "specialisations": [],
+      "prerequisites": [
+        "CS208"
+      ],
+      "prerequisite_text": "CS208 Theory of Computation",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "prerequisite_text": 6,
+        "prerequisites": 6
+      }
+    },
+    "CS308": {
+      "code": "CS308",
+      "title": "Cloud Computing",
+      "credits": 4,
+      "ltp": "3-0-2",
+      "category": null,
+      "semester": 6,
+      "specialisations": [],
+      "prerequisites": [
+        "CS301"
+      ],
+      "prerequisite_text": "CS301 Operating Systems",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "prerequisite_text": 6,
+        "prerequisites": 6
+      }
+    },
+    "CS321": {
+      "code": "CS321",
+      "title": "Programme Elective I is chosen from Natural Language Processing",
+      "credits": null,
+      "ltp": null,
+      "category": null,
+      "semester": null,
+      "specialisations": [],
+      "prerequisites": [
+        "CS305"
+      ],
+      "prerequisite_text": "CS305",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "prerequisites": 6,
+        "prerequisite_text": 6
+      }
+    },
+    "CS323": {
+      "code": "CS323",
+      "title": "Computer Vision",
+      "credits": null,
+      "ltp": null,
+      "category": null,
+      "semester": null,
+      "specialisations": [],
+      "prerequisites": [
+        "CS305"
+      ],
+      "prerequisite_text": "CS305",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "prerequisites": 6,
+        "prerequisite_text": 6
+      }
+    },
+    "CS325": {
+      "code": "CS325",
+      "title": "Blockchain Technology",
+      "credits": null,
+      "ltp": null,
+      "category": null,
+      "semester": null,
+      "specialisations": [],
+      "prerequisites": [
+        "CS303"
+      ],
+      "prerequisite_text": "CS303",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "prerequisites": 6,
+        "prerequisite_text": 6
+      }
+    },
+    "CS391": {
+      "code": "CS391",
+      "title": "Minor Project",
+      "credits": 3,
+      "ltp": "0-0-6",
+      "category": "Minor Project",
+      "semester": 5,
+      "specialisations": [],
+      "prerequisites": [],
+      "prerequisite_text": "Completion of at least 70 credits",
+      "min_credits_before": 70,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "prerequisite_text": 6,
+        "min_credits_before": 6,
+        "prerequisites": 6
+      }
+    },
+    "CS392": {
+      "code": "CS392",
+      "title": "Seminar",
+      "credits": 1,
+      "ltp": "0-0-2",
+      "category": null,
+      "semester": 6,
+      "specialisations": [],
+      "prerequisites": [],
+      "prerequisite_text": "None",
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "prerequisite_text": 6,
+        "prerequisites": 6
+      }
+    },
+    "HS201": {
+      "code": "HS201",
+      "title": "Professional Communication",
+      "credits": 3,
+      "ltp": "2-0-2",
+      "category": null,
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": [],
+      "prerequisite_text": "None",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "HS202": {
+      "code": "HS202",
+      "title": "Economics for Engineers",
+      "credits": 3,
+      "ltp": "3-0-0",
+      "category": null,
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": [],
+      "prerequisite_text": "None",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "MA201": {
+      "code": "MA201",
+      "title": "Probability and Statistics",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": null,
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": [
+        "MA101"
+      ],
+      "prerequisite_text": "MA101 Calculus",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    },
+    "MA202": {
+      "code": "MA202",
+      "title": "Linear Algebra",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": null,
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": [
+        "MA101"
+      ],
+      "prerequisite_text": "MA101 Calculus",
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "prerequisite_text": 5,
+        "prerequisites": 5
+      }
+    }
+  },
+  "requirements": [
+    {
+      "name": "Basic Sciences (mathematics, physics, chemistry)",
+      "short": "Basic Sciences (mathematics, physics, chemistry)",
+      "credits": 24,
+      "page": 2
+    },
+    {
+      "name": "Engineering Sciences",
+      "short": "Engineering Sciences",
+      "credits": 20,
+      "page": 2
+    },
+    {
+      "name": "Humanities and Social Sciences",
+      "short": "Humanities and Social Sciences",
+      "credits": 12,
+      "page": 2
+    },
+    {
+      "name": "Programme Core courses",
+      "short": "Programme Core courses",
+      "credits": 62,
+      "page": 2
+    },
+    {
+      "name": "Programme Electives",
+      "short": "Programme Electives",
+      "credits": 18,
+      "page": 2
+    },
+    {
+      "name": "Open Electives",
+      "short": "Open Electives",
+      "credits": 9,
+      "page": 2
+    },
+    {
+      "name": "Projects and Internship",
+      "short": "Projects and Internship",
+      "credits": 15,
+      "page": 2
+    }
+  ],
+  "total_required": {
+    "credits": 160,
+    "page": 2
+  },
+  "baskets": {},
+  "specialisation_rule": null,
+  "warnings": []
+}

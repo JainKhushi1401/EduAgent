@@ -1,0 +1,375 @@
+{
+  "settings": {
+    "tests": "sample_handbook_eval.json",
+    "collection": "eduagent_docs",
+    "keyword_only": false,
+    "query_instruction": true,
+    "embed_model": "BAAI/bge-large-en-v1.5",
+    "chunks": 49,
+    "top_k_evaluated": 5
+  },
+  "summary": {
+    "keyword": {
+      "n": 28,
+      "hit@1": 18,
+      "hit@3": 23,
+      "hit@5": 24,
+      "mrr": 0.7351190476190476
+    },
+    "semantic": {
+      "n": 28,
+      "hit@1": 24,
+      "hit@3": 27,
+      "hit@5": 28,
+      "mrr": 0.9077380952380952
+    }
+  },
+  "by_category": {
+    "keyword": {
+      "direct": {
+        "n": 8,
+        "hit@1": 8,
+        "hit@3": 8,
+        "hit@5": 8,
+        "mrr": 1.0
+      },
+      "paraphrase": {
+        "n": 12,
+        "hit@1": 4,
+        "hit@3": 7,
+        "hit@5": 8,
+        "mrr": 0.4791666666666667
+      },
+      "table": {
+        "n": 8,
+        "hit@1": 6,
+        "hit@3": 8,
+        "hit@5": 8,
+        "mrr": 0.8541666666666666
+      }
+    },
+    "semantic": {
+      "direct": {
+        "n": 8,
+        "hit@1": 8,
+        "hit@3": 8,
+        "hit@5": 8,
+        "mrr": 1.0
+      },
+      "paraphrase": {
+        "n": 12,
+        "hit@1": 9,
+        "hit@3": 11,
+        "hit@5": 12,
+        "mrr": 0.8402777777777778
+      },
+      "table": {
+        "n": 8,
+        "hit@1": 7,
+        "hit@3": 8,
+        "hit@5": 8,
+        "mrr": 0.9166666666666666
+      }
+    }
+  },
+  "threshold": 0.542,
+  "rows": [
+    {
+      "id": "D01",
+      "category": "direct",
+      "question": "What is the minimum attendance required to appear in the end-semester examination?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.8505063889782563,
+      "top1_where": "p. 7 5.2 Minimum attendance"
+    },
+    {
+      "id": "D02",
+      "category": "direct",
+      "question": "How many credits must a student earn for the award of the B.Tech degree?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.879181700720841,
+      "top1_where": "p. 2 1.3 Credit requirements for the degree"
+    },
+    {
+      "id": "D03",
+      "category": "direct",
+      "question": "What is the maximum period allowed to complete the degree?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.7682923513614429,
+      "top1_where": "p. 2 1.2 Duration of the programme"
+    },
+    {
+      "id": "D04",
+      "category": "direct",
+      "question": "What are the minimum and maximum credits a student can register for in a semester?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.8314057944000357,
+      "top1_where": "p. 4 3.3 Minimum and maximum credit load"
+    },
+    {
+      "id": "D05",
+      "category": "direct",
+      "question": "How is the SGPA calculated?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.7088661155381524,
+      "top1_where": "p. 9 7.2 SGPA and CGPA"
+    },
+    {
+      "id": "D06",
+      "category": "direct",
+      "question": "How is the minor project evaluated?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.84267236815024,
+      "top1_where": "p. 10 8.2 Evaluation of the minor project"
+    },
+    {
+      "id": "D07",
+      "category": "direct",
+      "question": "What is the maximum similarity index allowed for a project report?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.7817405476356157,
+      "top1_where": "p. 10 8.4 Plagiarism check"
+    },
+    {
+      "id": "D08",
+      "category": "direct",
+      "question": "What is the late fee for course registration?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.7877919962938604,
+      "top1_where": "p. 4 3.2 Registration"
+    },
+    {
+      "id": "P01",
+      "category": "paraphrase",
+      "question": "How many classes can I skip before I'm barred from the final exam?",
+      "keyword_rank": 2,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6287593123860452,
+      "top1_where": "p. 7 5.2 Minimum attendance"
+    },
+    {
+      "id": "P02",
+      "category": "paraphrase",
+      "question": "I was ill for two weeks. Will the classes I missed still count against me?",
+      "keyword_rank": null,
+      "semantic_rank": 3,
+      "top1_similarity": 0.6684868042912171,
+      "top1_where": "p. 8 6.2 Missing an examination"
+    },
+    {
+      "id": "P03",
+      "category": "paraphrase",
+      "question": "By when do I have to hand in my doctor's note after an illness?",
+      "keyword_rank": null,
+      "semantic_rank": 2,
+      "top1_similarity": 0.5742158281522467,
+      "top1_where": "p. 8 6.2 Missing an examination"
+    },
+    {
+      "id": "P04",
+      "category": "paraphrase",
+      "question": "How much does the mid-sem count towards my final marks?",
+      "keyword_rank": 4,
+      "semantic_rank": 4,
+      "top1_similarity": 0.6144592828596632,
+      "top1_where": "p. 7 5.2 Minimum attendance"
+    },
+    {
+      "id": "P05",
+      "category": "paraphrase",
+      "question": "What's the best grade I can get if I pass a course in the supplementary exam?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.7898253980148097,
+      "top1_where": "p. 9 7.3 Passing a course and supplementary e"
+    },
+    {
+      "id": "P06",
+      "category": "paraphrase",
+      "question": "How long can I keep a book I borrowed from the library?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6545833177373815,
+      "top1_where": "p. 12 10.3 Central library"
+    },
+    {
+      "id": "P07",
+      "category": "paraphrase",
+      "question": "What happens if someone catches me cheating during an exam?",
+      "keyword_rank": 2,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6813595299667244,
+      "top1_where": "p. 12 10. Academic Integrity, Library and Stud"
+    },
+    {
+      "id": "P08",
+      "category": "paraphrase",
+      "question": "Can I copy code from GitHub for my assignment?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6973107285711652,
+      "top1_where": "p. 12 10.2 Plagiarism in assignments"
+    },
+    {
+      "id": "P09",
+      "category": "paraphrase",
+      "question": "Do I have to tell anyone if I used ChatGPT to write parts of my project report?",
+      "keyword_rank": 2,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6177705199945664,
+      "top1_where": "p. 10 8.5 Use of generative AI tools"
+    },
+    {
+      "id": "P10",
+      "category": "paraphrase",
+      "question": "Is it possible to take a course even if I haven't cleared the course it depends on?",
+      "keyword_rank": null,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6167689065807114,
+      "top1_where": "p. 4 3.5 Prerequisites"
+    },
+    {
+      "id": "P11",
+      "category": "paraphrase",
+      "question": "How many credits is one hour of lab work per week worth?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.7370932868944347,
+      "top1_where": "p. 4 3. Credit System and Course Registration"
+    },
+    {
+      "id": "P12",
+      "category": "paraphrase",
+      "question": "Who can I talk to if I'm feeling stressed?",
+      "keyword_rank": null,
+      "semantic_rank": 1,
+      "top1_similarity": 0.561664041218134,
+      "top1_where": "p. 12 10.4 Faculty advisors and counselling"
+    },
+    {
+      "id": "T01",
+      "category": "table",
+      "question": "Which course is taught on Wednesday from 11:00 to 11:55?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6194568009613018,
+      "top1_where": "p. 11 9. Class Timetable \u2013 Semester 5, Section"
+    },
+    {
+      "id": "T02",
+      "category": "table",
+      "question": "In which lab is the Machine Learning lab session held?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6189262941010892,
+      "top1_where": "p. 11 9. Class Timetable \u2013 Semester 5, Section"
+    },
+    {
+      "id": "T03",
+      "category": "table",
+      "question": "What is the prerequisite for Operating Systems?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6006812452779912,
+      "top1_where": "p. 6 4.3 Semester 5"
+    },
+    {
+      "id": "T04",
+      "category": "table",
+      "question": "How many grade points does a B+ carry?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6988503639222057,
+      "top1_where": "p. 9 7. Grading System > 7.1 Letter grades"
+    },
+    {
+      "id": "T05",
+      "category": "table",
+      "question": "When is the last date for adding or dropping a course?",
+      "keyword_rank": 1,
+      "semantic_rank": 3,
+      "top1_similarity": 0.7276777518083282,
+      "top1_where": "p. 4 3.4 Adding, dropping and withdrawing"
+    },
+    {
+      "id": "T06",
+      "category": "table",
+      "question": "When do the end-semester exams begin?",
+      "keyword_rank": 2,
+      "semantic_rank": 1,
+      "top1_similarity": 0.7374395160142176,
+      "top1_where": "p. 3 2. Academic Calendar 2026\u201327 (Odd Semest"
+    },
+    {
+      "id": "T07",
+      "category": "table",
+      "question": "Who teaches Computer Networks?",
+      "keyword_rank": 3,
+      "semantic_rank": 1,
+      "top1_similarity": 0.6384507281147895,
+      "top1_where": "p. 11 9.1 Course instructors"
+    },
+    {
+      "id": "T08",
+      "category": "table",
+      "question": "How many credits of Programme Core courses are required?",
+      "keyword_rank": 1,
+      "semantic_rank": 1,
+      "top1_similarity": 0.7025869326410092,
+      "top1_where": "p. 2 1.3 Credit requirements for the degree"
+    },
+    {
+      "id": "U01",
+      "category": "unanswerable",
+      "question": "What is the monthly fee for the hostel mess?",
+      "keyword_rank": null,
+      "semantic_rank": null,
+      "top1_similarity": 0.46745264958421445,
+      "top1_where": "p. 8 6.3 Re-evaluation"
+    },
+    {
+      "id": "U02",
+      "category": "unanswerable",
+      "question": "Who is the current Director of the Institute?",
+      "keyword_rank": null,
+      "semantic_rank": null,
+      "top1_similarity": 0.5051116334309114,
+      "top1_where": "p. 3 2.1 Holidays"
+    },
+    {
+      "id": "U03",
+      "category": "unanswerable",
+      "question": "Is there a bus from the railway station to the campus?",
+      "keyword_rank": null,
+      "semantic_rank": null,
+      "top1_similarity": 0.5224502991026033,
+      "top1_where": "p. 12 10.3 Central library"
+    },
+    {
+      "id": "U04",
+      "category": "unanswerable",
+      "question": "What was the average placement package for CSE students last year?",
+      "keyword_rank": null,
+      "semantic_rank": null,
+      "top1_similarity": 0.6143671726617871,
+      "top1_where": "p. 11 9.1 Course instructors"
+    },
+    {
+      "id": "U05",
+      "category": "unanswerable",
+      "question": "When is the annual cultural fest held?",
+      "keyword_rank": null,
+      "semantic_rank": null,
+      "top1_similarity": 0.506678083295077,
+      "top1_where": "p. 3 2. Academic Calendar 2026\u201327 (Odd Semest"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+id,category,question,keyword_rank
+D01,direct,What is the minimum attendance required to appear in the end-semester examination?,1
+D02,direct,How many credits must a student earn for the award of the B.Tech degree?,1
+D03,direct,What is the maximum period allowed to complete the degree?,1
+D04,direct,What are the minimum and maximum credits a student can register for in a semester?,1
+D05,direct,How is the SGPA calculated?,1
+D06,direct,How is the minor project evaluated?,1
+D07,direct,What is the maximum similarity index allowed for a project report?,1
+D08,direct,What is the late fee for course registration?,1
+P01,paraphrase,How many classes can I skip before I'm barred from the final exam?,2
+P02,paraphrase,I was ill for two weeks. Will the classes I missed still count against me?,
+P03,paraphrase,By when do I have to hand in my doctor's note after an illness?,
+P04,paraphrase,How much does the mid-sem count towards my final marks?,4
+P05,paraphrase,What's the best grade I can get if I pass a course in the supplementary exam?,1
+P06,paraphrase,How long can I keep a book I borrowed from the library?,1
+P07,paraphrase,What happens if someone catches me cheating during an exam?,2
+P08,paraphrase,Can I copy code from GitHub for my assignment?,1
+P09,paraphrase,Do I have to tell anyone if I used ChatGPT to write parts of my project report?,2
+P10,paraphrase,Is it possible to take a course even if I haven't cleared the course it depends on?,
+P11,paraphrase,How many credits is one hour of lab work per week worth?,1
+P12,paraphrase,Who can I talk to if I'm feeling stressed?,
+T01,table,Which course is taught on Wednesday from 11:00 to 11:55?,1
+T02,table,In which lab is the Machine Learning lab session held?,1
+T03,table,What is the prerequisite for Operating Systems?,1
+T04,table,How many grade points does a B+ carry?,1
+T05,table,When is the last date for adding or dropping a course?,1
+T06,table,When do the end-semester exams begin?,2
+T07,table,Who teaches Computer Networks?,3
+T08,table,How many credits of Programme Core courses are required?,1
+U01,unanswerable,What is the monthly fee for the hostel mess?,
+U02,unanswerable,Who is the current Director of the Institute?,
+U03,unanswerable,Is there a bus from the railway station to the campus?,
+U04,unanswerable,What was the average placement package for CSE students last year?,
+U05,unanswerable,When is the annual cultural fest held?,

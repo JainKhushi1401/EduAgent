@@ -1,0 +1,34 @@
+id,category,question,keyword_rank,semantic_rank,top1_similarity,top1_where
+D01,direct,What is the minimum attendance required to appear in the end-semester examination?,1,1,0.8505063889782563,p. 7 5.2 Minimum attendance
+D02,direct,How many credits must a student earn for the award of the B.Tech degree?,1,1,0.879181700720841,p. 2 1.3 Credit requirements for the degree
+D03,direct,What is the maximum period allowed to complete the degree?,1,1,0.7682923513614429,p. 2 1.2 Duration of the programme
+D04,direct,What are the minimum and maximum credits a student can register for in a semester?,1,1,0.8314057944000357,p. 4 3.3 Minimum and maximum credit load
+D05,direct,How is the SGPA calculated?,1,1,0.7088661155381524,p. 9 7.2 SGPA and CGPA
+D06,direct,How is the minor project evaluated?,1,1,0.84267236815024,p. 10 8.2 Evaluation of the minor project
+D07,direct,What is the maximum similarity index allowed for a project report?,1,1,0.7817405476356157,p. 10 8.4 Plagiarism check
+D08,direct,What is the late fee for course registration?,1,1,0.7877919962938604,p. 4 3.2 Registration
+P01,paraphrase,How many classes can I skip before I'm barred from the final exam?,2,1,0.6287593123860452,p. 7 5.2 Minimum attendance
+P02,paraphrase,I was ill for two weeks. Will the classes I missed still count against me?,,3,0.6684868042912171,p. 8 6.2 Missing an examination
+P03,paraphrase,By when do I have to hand in my doctor's note after an illness?,,2,0.5742158281522467,p. 8 6.2 Missing an examination
+P04,paraphrase,How much does the mid-sem count towards my final marks?,4,4,0.6144592828596632,p. 7 5.2 Minimum attendance
+P05,paraphrase,What's the best grade I can get if I pass a course in the supplementary exam?,1,1,0.7898253980148097,p. 9 7.3 Passing a course and supplementary e
+P06,paraphrase,How long can I keep a book I borrowed from the library?,1,1,0.6545833177373815,p. 12 10.3 Central library
+P07,paraphrase,What happens if someone catches me cheating during an exam?,2,1,0.6813595299667244,"p. 12 10. Academic Integrity, Library and Stud"
+P08,paraphrase,Can I copy code from GitHub for my assignment?,1,1,0.6973107285711652,p. 12 10.2 Plagiarism in assignments
+P09,paraphrase,Do I have to tell anyone if I used ChatGPT to write parts of my project report?,2,1,0.6177705199945664,p. 10 8.5 Use of generative AI tools
+P10,paraphrase,Is it possible to take a course even if I haven't cleared the course it depends on?,,1,0.6167689065807114,p. 4 3.5 Prerequisites
+P11,paraphrase,How many credits is one hour of lab work per week worth?,1,1,0.7370932868944347,p. 4 3. Credit System and Course Registration
+P12,paraphrase,Who can I talk to if I'm feeling stressed?,,1,0.561664041218134,p. 12 10.4 Faculty advisors and counselling
+T01,table,Which course is taught on Wednesday from 11:00 to 11:55?,1,1,0.6194568009613018,"p. 11 9. Class Timetable – Semester 5, Section"
+T02,table,In which lab is the Machine Learning lab session held?,1,1,0.6189262941010892,"p. 11 9. Class Timetable – Semester 5, Section"
+T03,table,What is the prerequisite for Operating Systems?,1,1,0.6006812452779912,p. 6 4.3 Semester 5
+T04,table,How many grade points does a B+ carry?,1,1,0.6988503639222057,p. 9 7. Grading System > 7.1 Letter grades
+T05,table,When is the last date for adding or dropping a course?,1,3,0.7276777518083282,"p. 4 3.4 Adding, dropping and withdrawing"
+T06,table,When do the end-semester exams begin?,2,1,0.7374395160142176,p. 3 2. Academic Calendar 2026–27 (Odd Semest
+T07,table,Who teaches Computer Networks?,3,1,0.6384507281147895,p. 11 9.1 Course instructors
+T08,table,How many credits of Programme Core courses are required?,1,1,0.7025869326410092,p. 2 1.3 Credit requirements for the degree
+U01,unanswerable,What is the monthly fee for the hostel mess?,,,0.46745264958421445,p. 8 6.3 Re-evaluation
+U02,unanswerable,Who is the current Director of the Institute?,,,0.5051116334309114,p. 3 2.1 Holidays
+U03,unanswerable,Is there a bus from the railway station to the campus?,,,0.5224502991026033,p. 12 10.3 Central library
+U04,unanswerable,What was the average placement package for CSE students last year?,,,0.6143671726617871,p. 11 9.1 Course instructors
+U05,unanswerable,When is the annual cultural fest held?,,,0.506678083295077,p. 3 2. Academic Calendar 2026–27 (Odd Semest

@@ -1,0 +1,35 @@
+id,category,question,keyword_rank,keyword_best,keyword_top1,semantic_rank,semantic_best,semantic_top1
+D01,direct,What is the requirement to earn a specialization in the ECE program?,1,1.0,p. 11 Specialization,1,0.8453,p. 11 Specialization
+D02,direct,Which four specialization tracks does the ECE program offer?,1,1.0,p. 11 Specialization,1,0.8313,p. 11 Specialization
+D03,direct,Which M.Tech programs does the EE department offer?,2,1.0,pp. 2-3 Department of Electrical Engineering > S,1,0.712,p. 3 Department of Electrical Engineering > S
+D04,direct,What is the recommended textbook for Semiconductor Devices (ECE102)?,1,1.0,p. 13 Syllabus of offered courses,1,0.8031,p. 13 Syllabus of offered courses
+D05,direct,Which microcontrollers are covered in Embedded Systems Hardware (ECE202)?,2,1.0,p. 16 Syllabus of offered courses,2,0.8123,p. 16 Syllabus of offered courses
+D06,direct,What are the textbooks for Control Systems (ECE301)?,1,1.0,p. 20 Syllabus of offered courses,3,0.8004,pp. 40-41 RECOMMENDED BOOK(S)
+D07,direct,Which hardware description language is taught in Digital Electronics (ECE103)?,1,1.0,p. 14 Syllabus of offered courses,1,0.7659,p. 14 Syllabus of offered courses
+D08,direct,How many lecture hours are given to Sequential Circuit Design in ECE103?,1,1.0,p. 14 Syllabus of offered courses,1,0.7682,p. 14 Syllabus of offered courses
+D09,direct,What is the recommended book for Artificial Intelligence and Machine Learning (ECE304)?,2,1.0,p. 21 Syllabus of offered courses,5,0.7924,p. 21 Syllabus of offered courses
+D10,direct,What is the vision of the Electrical Engineering department?,1,1.0,p. 2 Department of Electrical Engineering > S,2,0.7606,p. 2 Department of Electrical Engineering > S
+T01,table,What is the total number of credits in the B.Tech ECE curriculum?,1,1.0,p. 3 Credit Break-up of UG Curriculum in Elec,3,0.7585,p. 11 Specialization
+T02,table,How many credits of Major Electives are required?,,1.0,p. 9 Semester-wise course break-up,1,0.7018,p. 3 Credit Break-up of UG Curriculum in Elec
+T03,table,In which semester is the Minor Project (ECE498) and how many credits is it?,1,1.0,pp. 9-10 Semester-wise course break-up,2,0.7233,p. 10 Semester-wise course break-up
+T04,table,What is the L:T:P and credit count of Digital Electronics (ECE103)?,4,1.0,p. 14 Syllabus of offered courses,,0.7013,pp. 13-14 Syllabus of offered courses
+T05,table,Which specialization does VLSI Design (ECE351) count towards?,5,1.0,pp. 22-23 Syllabus of offered courses,4,0.7382,pp. 22-23 Syllabus of offered courses
+T06,table,How many credits are taken in the fifth semester?,1,1.0,p. 8 Semester-wise course break-up,1,0.7214,p. 8 Semester-wise course break-up
+T07,table,What is the course code of Quantum Computing?,4,1.0,p. 42 RECOMMENDED BOOK(S),,0.7681,p. 42 RECOMMENDED BOOK(S)
+T08,table,In which semester is Artificial Intelligence and Machine Learning offered?,3,1.0,p. 21 Syllabus of offered courses,1,0.6929,pp. 4-5 Detailed Break up Semester wise and Cate
+T09,table,How many credits are allotted to Basic Sciences courses?,3,1.0,p. 4 Detailed Break up Semester wise and Cate,2,0.7253,p. 4 Detailed Break up Semester wise and Cate
+P01,paraphrase,How many credits do I need to finish my degree?,,1.0,p. 11 Specialization,1,0.6687,p. 3 Credit Break-up of UG Curriculum in Elec
+P02,paraphrase,"Do I have to pick a specialisation, or is it optional?",,0.0,-,1,0.5862,p. 11 Specialization
+P03,paraphrase,Can a 'Miscellaneous' elective count towards my specialisation?,4,1.0,pp. 5-6 Detailed Break up Semester wise and Cate,1,0.6022,p. 11 Specialization
+P04,paraphrase,Which course teaches the Smith chart and impedance matching?,1,1.0,p. 27 Syllabus of offered courses,1,0.6627,p. 27 Syllabus of offered courses
+P05,paraphrase,Which elective is about solar panels and getting maximum power out of them?,,1.0,pp. 22-23 Syllabus of offered courses,,0.7098,p. 23 Syllabus of offered courses
+P06,paraphrase,Where will I learn about neural networks and backprop?,3,1.0,p. 34 Syllabus of offered courses,3,0.6475,pp. 34-35 Syllabus of offered courses
+P07,paraphrase,Which course teaches how a robot figures out where it is using Kalman filters?,2,1.0,p. 40 RECOMMENDED BOOK(S),2,0.7221,p. 28 Syllabus of offered courses
+P08,paraphrase,What book should I read for the deep learning elective?,1,1.0,pp. 34-35 Syllabus of offered courses,2,0.6987,p. 39 RECOMMENDED BOOK(S)
+P09,paraphrase,When do we do the big final-year project and what is it worth?,4,1.0,pp. 31-32 Syllabus of offered courses,1,0.5794,p. 10 Semester-wise course break-up
+P10,paraphrase,Which course covers relays and circuit breakers for protecting the power grid?,2,1.0,p. 38 ECE460: Power System Protection and Swit,3,0.7235,p. 38 RECOMMENDED BOOK(S)
+U01,unanswerable,What is the tuition fee for the B.Tech ECE program?,,1.0,p. 3 Department of Electrical Engineering > S,,0.6268,p. 11 Specialization
+U02,unanswerable,Who is the Head of the Electrical Engineering department?,,1.0,p. 2 Department of Electrical Engineering > S,,0.7067,p. 2 Department of Electrical Engineering > S
+U03,unanswerable,What is the minimum attendance required to sit for exams?,,1.0,p. 11 Specialization,,0.5193,p. 4 Detailed Break up Semester wise and Cate
+U04,unanswerable,What was the average placement package for ECE students?,,1.0,p. 11 Specialization,,0.6621,p. 11 Specialization
+U05,unanswerable,What minimum CGPA is needed to graduate?,,1.0,p. 11 Specialization,,0.5646,p. 4 Detailed Break up Semester wise and Cate

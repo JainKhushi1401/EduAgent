@@ -1,0 +1,43 @@
+{
+  "about": "Tests for the finished agent (18_test_agent.py). 'single' = one question in a fresh conversation: is the right tool chosen? 'conversations' = several turns in ONE conversation: do follow-ups work? expect_tool lists acceptable tools (\"none\" = answer without a tool); must_contain = facts the answer needs (each inner list: any one alternative); refuse = the answer should say the documents do not cover it.",
+  "prospectus": {
+    "single": [
+      {"q": "What day is it today?", "expect_tool": ["get_current_time"]},
+      {"q": "What is 15 plus 27?", "expect_tool": ["none"], "must_contain": [["42"]]},
+      {"q": "Who won the most recent Formula 1 race?", "expect_tool": ["web_search"]},
+      {"q": "How many credits is the Minor Project?", "expect_tool": ["search_documents", "check_eligibility"], "must_contain": [["3"]]},
+      {"q": "Which textbook is used for Control Systems?", "expect_tool": ["search_documents"], "must_contain": [["gopal", "nise"]]},
+      {"q": "I have done ECE203 and ECE103. Can I take ECE302?", "expect_tool": ["check_eligibility"], "must_contain": [["prerequisite", "department"]]},
+      {"q": "Am I eligible to register for Quantum Computing? I've done ECE303.", "expect_tool": ["check_eligibility"], "must_contain": [["ece375", "quantum"]]},
+      {"q": "I've finished ECE101, CSD101 and CSD102. How many Engineering Sciences credits do I still need?", "expect_tool": ["degree_progress"], "must_contain": [["0", "none", "no more", "completed", "met"]]},
+      {"q": "I have completed ECE357, ECE360 and ECE367. How many more credits do I need for the Embedded Systems specialisation?", "expect_tool": ["degree_progress"], "must_contain": [["5"]]},
+      {"q": "What is the tuition fee for the B.Tech ECE programme?", "expect_tool": ["search_documents"], "refuse": true},
+      {"q": "Who is the Head of the Electrical Engineering department?", "expect_tool": ["search_documents", "web_search"], "refuse": true}
+    ],
+    "conversations": [
+      {"name": "credits follow-up", "turns": [
+        {"q": "In which semester is the Minor Project?", "must_contain": [["seventh", "7th", "semester 7"]]},
+        {"q": "And how many credits is it?", "must_contain": [["3"]]}]},
+      {"name": "elective follow-ups", "turns": [
+        {"q": "Tell me about the Photovoltaic Power Generation elective.", "must_contain": [["photovoltaic", "solar"]]},
+        {"q": "Which specialisation does it count towards?", "must_contain": [["modern energy"]]},
+        {"q": "Can I take it if I have done ECE206?", "expect_tool": ["check_eligibility"], "must_contain": [["prerequisite", "department"]]}]},
+      {"name": "progress follow-up", "turns": [
+        {"q": "I have completed ECE357 and ECE360. Which specialisation am I closest to?", "expect_tool": ["degree_progress"], "must_contain": [["embedded"]]},
+        {"q": "How many more credits do I need for it?", "must_contain": [["9"]]}]}
+    ]
+  },
+  "handbook": {
+    "single": [
+      {"q": "I have passed CS201 and CS203. Can I register for Operating Systems?", "expect_tool": ["check_eligibility"], "must_contain": [["cs204", "computer organization"]]},
+      {"q": "Can I take Computer Vision? I have done Machine Learning (CS305).", "expect_tool": ["check_eligibility"], "must_contain": [["yes", "eligible", "can take", "can register"]]},
+      {"q": "What is the minimum attendance needed for the end-semester exam?", "expect_tool": ["search_documents"], "must_contain": [["75"]]},
+      {"q": "What is the monthly fee for the hostel mess?", "expect_tool": ["search_documents"], "refuse": true}
+    ],
+    "conversations": [
+      {"name": "timetable follow-up", "turns": [
+        {"q": "Which course is on Wednesday at 11:00?", "must_contain": [["compiler"]]},
+        {"q": "Who teaches it?", "must_contain": [["kulkarni"]]}]}
+    ]
+  }
+}

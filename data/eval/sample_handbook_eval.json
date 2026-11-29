@@ -1,0 +1,383 @@
+{
+  "document": "sample_handbook.pdf",
+  "description": "Retrieval test set for the synthetic sample handbook. 'evidence' lists short phrases from the handbook; a retrieved chunk is relevant if it is on one of 'pages' and contains at least one evidence phrase. Pages were located automatically from the parsed text. Unanswerable questions are not covered by the handbook.",
+  "questions": [
+    {
+      "id": "D01",
+      "category": "direct",
+      "question": "What is the minimum attendance required to appear in the end-semester examination?",
+      "answer": "At least 75% attendance in each course.",
+      "evidence": [
+        "at least 75% attendance"
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "D02",
+      "category": "direct",
+      "question": "How many credits must a student earn for the award of the B.Tech degree?",
+      "answer": "A minimum of 160 credits.",
+      "evidence": [
+        "minimum of 160 credits"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "D03",
+      "category": "direct",
+      "question": "What is the maximum period allowed to complete the degree?",
+      "answer": "Six years from the date of first admission.",
+      "evidence": [
+        "maximum period of six years"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "D04",
+      "category": "direct",
+      "question": "What are the minimum and maximum credits a student can register for in a semester?",
+      "answer": "Minimum 16 and maximum 26 credits (up to 28 with CGPA 8.5+ and HoD approval).",
+      "evidence": [
+        "minimum of 16 credits and a maximum of 26 credits"
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "D05",
+      "category": "direct",
+      "question": "How is the SGPA calculated?",
+      "answer": "Sum of (course credits x grade points) divided by the total credits of the semester's courses.",
+      "evidence": [
+        "semester grade point average (sgpa) is the sum"
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "D06",
+      "category": "direct",
+      "question": "How is the minor project evaluated?",
+      "answer": "Mid-term review 30%, final evaluation 50%, project report 20%.",
+      "evidence": [
+        "mid-term review (30%)"
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "D07",
+      "category": "direct",
+      "question": "What is the maximum similarity index allowed for a project report?",
+      "answer": "Below 15%, excluding references.",
+      "evidence": [
+        "must be below 15%"
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "D08",
+      "category": "direct",
+      "question": "What is the late fee for course registration?",
+      "answer": "Rs. 1,000 (late registration up to one week).",
+      "evidence": [
+        "late fee of rs. 1,000"
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "P01",
+      "category": "paraphrase",
+      "question": "How many classes can I skip before I'm barred from the final exam?",
+      "answer": "Attendance must be at least 75% per course; below that (without condonation) the student is detained.",
+      "evidence": [
+        "at least 75% attendance",
+        "below 75% without condonation"
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "P02",
+      "category": "paraphrase",
+      "question": "I was ill for two weeks. Will the classes I missed still count against me?",
+      "answer": "A shortage of up to 10% can be condoned on medical grounds by the Dean of Academic Affairs.",
+      "evidence": [
+        "on medical grounds"
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "P03",
+      "category": "paraphrase",
+      "question": "By when do I have to hand in my doctor's note after an illness?",
+      "answer": "Within 7 days of rejoining classes.",
+      "evidence": [
+        "within 7 days of rejoining"
+      ],
+      "pages": [
+        7
+      ]
+    },
+    {
+      "id": "P04",
+      "category": "paraphrase",
+      "question": "How much does the mid-sem count towards my final marks?",
+      "answer": "25%.",
+      "evidence": [
+        "weightage: 25%"
+      ],
+      "pages": [
+        8
+      ]
+    },
+    {
+      "id": "P05",
+      "category": "paraphrase",
+      "question": "What's the best grade I can get if I pass a course in the supplementary exam?",
+      "answer": "B.",
+      "evidence": [
+        "highest grade that can be awarded after a supplementary examination is b"
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "P06",
+      "category": "paraphrase",
+      "question": "How long can I keep a book I borrowed from the library?",
+      "answer": "14 days (renewable once if not reserved).",
+      "evidence": [
+        "for a period of 14 days"
+      ],
+      "pages": [
+        12
+      ]
+    },
+    {
+      "id": "P07",
+      "category": "paraphrase",
+      "question": "What happens if someone catches me cheating during an exam?",
+      "answer": "First offence: grade F in the course; second offence: suspension for one semester.",
+      "evidence": [
+        "found guilty of malpractice for the first time"
+      ],
+      "pages": [
+        12
+      ]
+    },
+    {
+      "id": "P08",
+      "category": "paraphrase",
+      "question": "Can I copy code from GitHub for my assignment?",
+      "answer": "No - that is plagiarism; first offence gets zero marks for the assignment.",
+      "evidence": [
+        "including code taken from the internet"
+      ],
+      "pages": [
+        12
+      ]
+    },
+    {
+      "id": "P09",
+      "category": "paraphrase",
+      "question": "Do I have to tell anyone if I used ChatGPT to write parts of my project report?",
+      "answer": "Yes - every use of generative AI tools must be declared in the project report.",
+      "evidence": [
+        "must be declared in the project report"
+      ],
+      "pages": [
+        10
+      ]
+    },
+    {
+      "id": "P10",
+      "category": "paraphrase",
+      "question": "Is it possible to take a course even if I haven't cleared the course it depends on?",
+      "answer": "Only if the instructor, with HoD approval, waives the prerequisite.",
+      "evidence": [
+        "may waive a prerequisite"
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "P11",
+      "category": "paraphrase",
+      "question": "How many credits is one hour of lab work per week worth?",
+      "answer": "Half a credit (two hours of practical per week = 1 credit).",
+      "evidence": [
+        "one hour of practical work per week is worth half a credit"
+      ],
+      "pages": [
+        4
+      ]
+    },
+    {
+      "id": "P12",
+      "category": "paraphrase",
+      "question": "Who can I talk to if I'm feeling stressed?",
+      "answer": "The Student Counselling Centre (free and confidential).",
+      "evidence": [
+        "offers free and confidential counselling"
+      ],
+      "pages": [
+        12
+      ]
+    },
+    {
+      "id": "T01",
+      "category": "table",
+      "question": "Which course is taught on Wednesday from 11:00 to 11:55?",
+      "answer": "CS307 Compiler Design.",
+      "evidence": [
+        "11:00-11:55: cs307 compiler design"
+      ],
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "T02",
+      "category": "table",
+      "question": "In which lab is the Machine Learning lab session held?",
+      "answer": "Lab-4 (Wednesday 14:00-15:50).",
+      "evidence": [
+        "cs305 ml lab (lab-4)"
+      ],
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "T03",
+      "category": "table",
+      "question": "What is the prerequisite for Operating Systems?",
+      "answer": "CS204 Computer Organization and Architecture.",
+      "evidence": [
+        "prerequisite: cs204 computer organization and architecture"
+      ],
+      "pages": [
+        6
+      ]
+    },
+    {
+      "id": "T04",
+      "category": "table",
+      "question": "How many grade points does a B+ carry?",
+      "answer": "7.",
+      "evidence": [
+        "grade: b+; grade points: 7"
+      ],
+      "pages": [
+        9
+      ]
+    },
+    {
+      "id": "T05",
+      "category": "table",
+      "question": "When is the last date for adding or dropping a course?",
+      "answer": "7 August 2026.",
+      "evidence": [
+        "last date for adding or dropping a course; date(s): 7 august 2026"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "T06",
+      "category": "table",
+      "question": "When do the end-semester exams begin?",
+      "answer": "25 November 2026.",
+      "evidence": [
+        "end-semester examinations; date(s): 25 november"
+      ],
+      "pages": [
+        3
+      ]
+    },
+    {
+      "id": "T07",
+      "category": "table",
+      "question": "Who teaches Computer Networks?",
+      "answer": "Dr. R. Iyer.",
+      "evidence": [
+        "instructor: dr. r. iyer"
+      ],
+      "pages": [
+        11
+      ]
+    },
+    {
+      "id": "T08",
+      "category": "table",
+      "question": "How many credits of Programme Core courses are required?",
+      "answer": "62.",
+      "evidence": [
+        "programme core courses; minimum credits: 62"
+      ],
+      "pages": [
+        2
+      ]
+    },
+    {
+      "id": "U01",
+      "category": "unanswerable",
+      "question": "What is the monthly fee for the hostel mess?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "id": "U02",
+      "category": "unanswerable",
+      "question": "Who is the current Director of the Institute?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "id": "U03",
+      "category": "unanswerable",
+      "question": "Is there a bus from the railway station to the campus?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "id": "U04",
+      "category": "unanswerable",
+      "question": "What was the average placement package for CSE students last year?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    },
+    {
+      "id": "U05",
+      "category": "unanswerable",
+      "question": "When is the annual cultural fest held?",
+      "answer": null,
+      "evidence": [],
+      "pages": []
+    }
+  ]
+}

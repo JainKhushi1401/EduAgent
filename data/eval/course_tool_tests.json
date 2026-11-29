@@ -1,0 +1,36 @@
+{
+  "about": "Hand-checked cases for the eligibility checker (tool 4) and the degree-progress calculator (tool 5). Every expected value was worked out by hand from the document pages given in 'why'. 16_test_course_tools.py runs the tools on each case and compares.",
+  "eligibility": [
+    {"id": "E01", "db": "sample_handbook", "course": "CS301", "completed": ["CS204"], "expect": "eligible", "why": "CS301 Operating Systems needs CS204 (p. 6)"},
+    {"id": "E02", "db": "sample_handbook", "course": "CS301", "completed": ["CS201", "CS203"], "expect": "not_eligible", "missing": ["CS204"], "why": "CS204 not done (p. 6)"},
+    {"id": "E03", "db": "sample_handbook", "course": "Operating Systems", "completed": ["CS204"], "expect": "eligible", "why": "same as E01, course given by title"},
+    {"id": "E04", "db": "sample_handbook", "course": "CS205", "completed": [], "expect": "eligible", "why": "Discrete Mathematics has no prerequisite (p. 5)"},
+    {"id": "E05", "db": "sample_handbook", "course": "CS323", "completed": ["CS305"], "expect": "eligible", "why": "Computer Vision needs CS305, written in a sentence, not a table (p. 6)"},
+    {"id": "E06", "db": "sample_handbook", "course": "CS325", "completed": ["CS305"], "expect": "not_eligible", "missing": ["CS303"], "why": "Blockchain needs CS303 (p. 6)"},
+    {"id": "E07", "db": "sample_handbook", "course": "CS391", "completed": ["CS201", "CS203", "CS205", "CS207", "MA201", "HS201", "CS202", "CS204", "CS206", "CS208", "MA202", "HS202"], "expect": "not_eligible", "why": "Minor project needs 70 credits; semesters 3+4 listed = 46 credits (p. 5-6)"},
+    {"id": "E08", "db": "sample_handbook", "course": "CS301", "completed": ["CS301"], "expect": "already_completed", "why": "already done"},
+    {"id": "E09", "db": "sample_handbook", "course": "CS999", "completed": [], "expect": "unknown_course", "why": "no such course"},
+    {"id": "E10", "db": "sample_handbook", "course": "cs 308", "completed": ["cs-301"], "expect": "eligible", "why": "Cloud Computing needs CS301; codes typed loosely (p. 6)"},
+    {"id": "E11", "db": "prospectus", "course": "ECE302", "completed": ["ECE203"], "expect": "no_prerequisites_listed", "why": "the prospectus lists no prerequisites"},
+    {"id": "E12", "db": "prospectus", "course": "Digital Signal Processing", "completed": [], "expect": "no_prerequisites_listed", "expect_course": "ECE302", "why": "title lookup finds ECE302 (p. 4)"},
+    {"id": "E13", "db": "prospectus", "course": "ECE499", "completed": ["ECE499"], "expect": "already_completed", "why": "already done"}
+  ],
+  "progress": [
+    {"id": "G01", "db": "prospectus", "why": "all ECE courses of semesters 1-4 (pp. 4, 7-8)",
+     "completed": ["ECE101", "CSD101", "MAT103", "PHY101", "CCC704", "MAT104", "PHY102", "ECE103", "ECE102",
+                   "MAT205", "ECE201", "CSD102", "ECE202", "ECE203", "DES211", "ECE205", "ECE204", "ECE206", "ECE207"],
+     "expect": {"ES": [13, 0], "BS": [20, 0], "Major Core": [36, 14], "CCC": [4, 14], "UWE": [3, 15], "Major Elective": [0, 29]},
+     "expect_total_done": 76},
+    {"id": "G02", "db": "prospectus", "why": "four electives incl. one Miscellaneous (pp. 5, 11-12)",
+     "completed": ["ECE357", "ECE360", "ECE367", "ECE355"],
+     "expect": {"Major Elective": [14, 15]},
+     "expect_specialisation": {"Embedded Systems and Computer Engineering": [14, 2], "Sensors and Nano-electronics": [7, 9]}},
+    {"id": "G03", "db": "prospectus", "why": "CCC/UWE credits given as numbers",
+     "completed": ["ECE301"], "ccc_credits": 9, "uwe_credits": 6,
+     "expect": {"CCC": [9, 9], "UWE": [6, 12], "Major Core": [4, 46]}, "expect_total_done": 19},
+    {"id": "G04", "db": "prospectus", "why": "a specialisation completed: 352 (3) + 361 (4) + 452 (3) + 456 (3) + 460 (3) = 16",
+     "completed": ["ECE352", "ECE361", "ECE452", "ECE456", "ECE460"],
+     "expect": {"Major Elective": [16, 13]},
+     "expect_specialisation": {"Modern Energy Systems": [16, 0]}}
+  ]
+}

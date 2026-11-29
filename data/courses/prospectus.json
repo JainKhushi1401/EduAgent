@@ -1,0 +1,1441 @@
+{
+  "document": "prospectus.pdf",
+  "courses": {
+    "CCC704": {
+      "code": "CCC704",
+      "title": "Environmental Studies",
+      "credits": 4,
+      "ltp": null,
+      "category": "CCC",
+      "semester": 1,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 7,
+        "credits": 7,
+        "semester": 7,
+        "category": 7
+      }
+    },
+    "CSD101": {
+      "code": "CSD101",
+      "title": "Introduction to Computing and Programming",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "ES",
+      "semester": 1,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4
+      }
+    },
+    "CSD102": {
+      "code": "CSD102",
+      "title": "Data Structures",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "ES",
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4
+      }
+    },
+    "DES211": {
+      "code": "DES211",
+      "title": "Creativity & Concept in Design",
+      "credits": 3,
+      "ltp": null,
+      "category": "UWE",
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 8,
+        "credits": 8,
+        "semester": 8,
+        "category": 8
+      }
+    },
+    "ECE101": {
+      "code": "ECE101",
+      "title": "Basics of Electrical and Electronic Circuits",
+      "credits": 5,
+      "ltp": "3:1:1",
+      "category": "ES",
+      "semester": 1,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 12
+      }
+    },
+    "ECE102": {
+      "code": "ECE102",
+      "title": "Semiconductor Devices",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Core",
+      "semester": 2,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 13
+      }
+    },
+    "ECE103": {
+      "code": "ECE103",
+      "title": "Digital Electronics",
+      "credits": 5,
+      "ltp": "3:1:1",
+      "category": "Major Core",
+      "semester": 2,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 14
+      }
+    },
+    "ECE201": {
+      "code": "ECE201",
+      "title": "Electric Machines & Power Systems",
+      "credits": 4,
+      "ltp": "3-0-1",
+      "category": "Major Core",
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 14
+      }
+    },
+    "ECE202": {
+      "code": "ECE202",
+      "title": "Embedded Systems Hardware",
+      "credits": 4,
+      "ltp": "3-0-1",
+      "category": "Major Core",
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 15
+      }
+    },
+    "ECE203": {
+      "code": "ECE203",
+      "title": "Signals and Systems",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": "Major Core",
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 16
+      }
+    },
+    "ECE204": {
+      "code": "ECE204",
+      "title": "Analog Circuits",
+      "credits": 4,
+      "ltp": "3-0-1",
+      "category": "Major Core",
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 17
+      }
+    },
+    "ECE205": {
+      "code": "ECE205",
+      "title": "Electromagnetic Engineering",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": "Major Core",
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 17
+      }
+    },
+    "ECE206": {
+      "code": "ECE206",
+      "title": "Power Electronics and Machine Drives",
+      "credits": 4,
+      "ltp": "3-0-1",
+      "category": "Major Core",
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 18
+      }
+    },
+    "ECE207": {
+      "code": "ECE207",
+      "title": "Principles of Communication Engineering",
+      "credits": 4,
+      "ltp": "3-0-1",
+      "category": "Major Core",
+      "semester": 4,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 19
+      }
+    },
+    "ECE301": {
+      "code": "ECE301",
+      "title": "Control Systems",
+      "credits": 4,
+      "ltp": "3-0-1",
+      "category": "Major Core",
+      "semester": 5,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 20
+      }
+    },
+    "ECE302": {
+      "code": "ECE302",
+      "title": "Digital Signal Processing",
+      "credits": 4,
+      "ltp": "3-0-1",
+      "category": "Major Core",
+      "semester": 5,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 20
+      }
+    },
+    "ECE303": {
+      "code": "ECE303",
+      "title": "Computer Organization and Design",
+      "credits": 3,
+      "ltp": "3-0-0",
+      "category": "Major Core",
+      "semester": 5,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 21
+      }
+    },
+    "ECE304": {
+      "code": "ECE304",
+      "title": "Artificial Intelligence and Machine Learning",
+      "credits": 3,
+      "ltp": "3-0-0",
+      "category": "Major Core",
+      "semester": 6,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4,
+        "syllabus": 21
+      }
+    },
+    "ECE351": {
+      "code": "ECE351",
+      "title": "VLSI Design",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "Major Elective",
+      "semester": 5,
+      "specialisations": [
+        "Sensors and Nano-electronics"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 22
+      }
+    },
+    "ECE352": {
+      "code": "ECE352",
+      "title": "Photovoltaic Power Generation",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 5,
+      "specialisations": [
+        "Modern Energy Systems"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 23
+      }
+    },
+    "ECE353": {
+      "code": "ECE353",
+      "title": "Microwave Engineering",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 5,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 24
+      }
+    },
+    "ECE354": {
+      "code": "ECE354",
+      "title": "Sensor, Measurement, and Actuators",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "Major Elective",
+      "semester": 5,
+      "specialisations": [
+        "Sensors and Nano-electronics",
+        "Modern Energy Systems",
+        "Embedded Systems and Computer Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 24
+      }
+    },
+    "ECE355": {
+      "code": "ECE355",
+      "title": "Scientific Computing using MATLAB",
+      "credits": 3,
+      "ltp": "2:0:1",
+      "category": "Major Elective",
+      "semester": 5,
+      "specialisations": [
+        "Miscellaneous"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 26
+      }
+    },
+    "ECE356": {
+      "code": "ECE356",
+      "title": "RF and Microwave Circuit Design",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "Major Elective",
+      "semester": 5,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 27
+      }
+    },
+    "ECE357": {
+      "code": "ECE357",
+      "title": "Introduction to Robotics",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "Major Elective",
+      "semester": 5,
+      "specialisations": [
+        "Embedded Systems and Computer Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 28
+      }
+    },
+    "ECE360": {
+      "code": "ECE360",
+      "title": "IoT - Architecture, Communication Technology, and Applications",
+      "credits": 3,
+      "ltp": "2:0:1",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Embedded Systems and Computer Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 28
+      }
+    },
+    "ECE361": {
+      "code": "ECE361",
+      "title": "Power System Analysis",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Modern Energy Systems"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 29
+      }
+    },
+    "ECE362": {
+      "code": "ECE362",
+      "title": "Digital Communication",
+      "credits": 5,
+      "ltp": "3:1:1",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 30
+      }
+    },
+    "ECE363": {
+      "code": "ECE363",
+      "title": "Computer Communication Networks",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "Major Elective",
+      "semester": 5,
+      "specialisations": [
+        "Analog/RF and Communication Engineering",
+        "Embedded Systems and Computer Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 31
+      }
+    },
+    "ECE365": {
+      "code": "ECE365",
+      "title": "Object Oriented Programming",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Miscellaneous"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 31
+      }
+    },
+    "ECE366": {
+      "code": "ECE366",
+      "title": "Antenna Theory and Wave Propagation",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 32
+      }
+    },
+    "ECE367": {
+      "code": "ECE367",
+      "title": "Digital Design with FPGAs",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Embedded Systems and Computer Engineering",
+        "Sensors and Nano-electronics"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 32
+      }
+    },
+    "ECE368": {
+      "code": "ECE368",
+      "title": "Special Topics in Microwave Engineering",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 33
+      }
+    },
+    "ECE369": {
+      "code": "ECE369",
+      "title": "Information Theory",
+      "credits": 4,
+      "ltp": "3:1:0",
+      "category": "Major Elective",
+      "semester": 7,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6,
+        "syllabus": 39
+      }
+    },
+    "ECE370": {
+      "code": "ECE370",
+      "title": "Wireless Communications",
+      "credits": 3,
+      "ltp": "3-0-0",
+      "category": "Major Elective",
+      "semester": 5,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 39
+      }
+    },
+    "ECE371": {
+      "code": "ECE371",
+      "title": "Detection and Estimation",
+      "credits": 3,
+      "ltp": "3-0-0",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 40
+      }
+    },
+    "ECE372": {
+      "code": "ECE372",
+      "title": "Modern Control Systems",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Analog/RF and Communication Engineering",
+        "Modern Energy Systems"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 40
+      }
+    },
+    "ECE373": {
+      "code": "ECE373",
+      "title": "Wireless Network Security",
+      "credits": 3,
+      "ltp": "3-0-0",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 41
+      }
+    },
+    "ECE374": {
+      "code": "ECE374",
+      "title": "Reconfigurable Computing",
+      "credits": 3,
+      "ltp": "3-0-0",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Sensors and Nano-electronics"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 41
+      }
+    },
+    "ECE375": {
+      "code": "ECE375",
+      "title": "Quantum Computing",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": "Major Elective",
+      "semester": 6,
+      "specialisations": [
+        "Embedded Systems and Computer Engineering",
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 42
+      }
+    },
+    "ECE451": {
+      "code": "ECE451",
+      "title": "Design of CMOS Analog Circuits",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 7,
+      "specialisations": [
+        "Sensors and Nano-electronics"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 33
+      }
+    },
+    "ECE452": {
+      "code": "ECE452",
+      "title": "Power System Operation and Control",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 7,
+      "specialisations": [
+        "Modern Energy Systems"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 34
+      }
+    },
+    "ECE453": {
+      "code": "ECE453",
+      "title": "Foundations of Deep Learning",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 7,
+      "specialisations": [
+        "Miscellaneous",
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6,
+        "syllabus": 34
+      }
+    },
+    "ECE454": {
+      "code": "ECE454",
+      "title": "Optical Fiber Communication",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "Major Elective",
+      "semester": 7,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6,
+        "syllabus": 35
+      }
+    },
+    "ECE455": {
+      "code": "ECE455",
+      "title": "Graph Signal Processing",
+      "credits": 4,
+      "ltp": "3:0:1",
+      "category": "Major Elective",
+      "semester": 7,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6
+      }
+    },
+    "ECE456": {
+      "code": "ECE456",
+      "title": "High Voltage Engineering",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 7,
+      "specialisations": [
+        "Modern Energy Systems"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6,
+        "syllabus": 35
+      }
+    },
+    "ECE457": {
+      "code": "ECE457",
+      "title": "Information Theory and Coding",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 5,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 5,
+        "credits": 5,
+        "ltp": 5,
+        "semester": 5,
+        "category": 5,
+        "specialisations": 5,
+        "syllabus": 36
+      }
+    },
+    "ECE458": {
+      "code": "ECE458",
+      "title": "Radar Communications",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 7,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6,
+        "syllabus": 36
+      }
+    },
+    "ECE459": {
+      "code": "ECE459",
+      "title": "Computational Electromagnetics",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 7,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6,
+        "syllabus": 37
+      }
+    },
+    "ECE460": {
+      "code": "ECE460",
+      "title": "Power System Protection and Switchgear",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 8,
+      "specialisations": [
+        "Modern Energy Systems"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6
+      }
+    },
+    "ECE461": {
+      "code": "ECE461",
+      "title": "HVDC Transmission",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 8,
+      "specialisations": [
+        "Modern Energy Systems"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6,
+        "syllabus": 38
+      }
+    },
+    "ECE462": {
+      "code": "ECE462",
+      "title": "WBG Devices for Power Circuits",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 8,
+      "specialisations": [
+        "Sensors and Nano-electronics",
+        "Modern Energy Systems"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6
+      }
+    },
+    "ECE463": {
+      "code": "ECE463",
+      "title": "Satellite Communications",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 8,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6
+      }
+    },
+    "ECE464": {
+      "code": "ECE464",
+      "title": "Advance Electromagnetics Engineering",
+      "credits": 3,
+      "ltp": "3:0:0",
+      "category": "Major Elective",
+      "semester": 8,
+      "specialisations": [
+        "Analog/RF and Communication Engineering"
+      ],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 6,
+        "credits": 6,
+        "ltp": 6,
+        "semester": 6,
+        "category": 6,
+        "specialisations": 6
+      }
+    },
+    "ECE498": {
+      "code": "ECE498",
+      "title": "Minor Project",
+      "credits": 3,
+      "ltp": "0-0-3",
+      "category": "Minor Project",
+      "semester": 7,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 10,
+        "credits": 10,
+        "ltp": 10,
+        "semester": 10,
+        "category": 10
+      }
+    },
+    "ECE499": {
+      "code": "ECE499",
+      "title": "Major Project",
+      "credits": 6,
+      "ltp": "0-0-6",
+      "category": "Major Project / Internship",
+      "semester": 8,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 10,
+        "credits": 10,
+        "ltp": 10,
+        "semester": 10,
+        "category": 10
+      }
+    },
+    "MAT103": {
+      "code": "MAT103",
+      "title": "Mathematical Methods I",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": "BS",
+      "semester": 1,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4
+      }
+    },
+    "MAT104": {
+      "code": "MAT104",
+      "title": "Mathematical Methods II",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": "BS",
+      "semester": 2,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4
+      }
+    },
+    "MAT205": {
+      "code": "MAT205",
+      "title": "Mathematical Methods III - Probability and Statistics",
+      "credits": 3,
+      "ltp": "3-0-0",
+      "category": "BS",
+      "semester": 3,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4
+      }
+    },
+    "PHY101": {
+      "code": "PHY101",
+      "title": "Introduction to Physics I",
+      "credits": 4,
+      "ltp": "3-1-0",
+      "category": "BS",
+      "semester": 1,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4
+      }
+    },
+    "PHY102": {
+      "code": "PHY102",
+      "title": "Introduction to Physics II",
+      "credits": 5,
+      "ltp": "3-1-1",
+      "category": "BS",
+      "semester": 2,
+      "specialisations": [],
+      "prerequisites": null,
+      "prerequisite_text": null,
+      "min_credits_before": null,
+      "pages": {
+        "title": 4,
+        "credits": 4,
+        "ltp": 4,
+        "semester": 4,
+        "category": 4
+      }
+    }
+  },
+  "requirements": [
+    {
+      "name": "Core Common Curriculum (CCC)",
+      "short": "CCC",
+      "credits": 18,
+      "page": 3
+    },
+    {
+      "name": "University Wide Elective (UWE)",
+      "short": "UWE",
+      "credits": 18,
+      "page": 3
+    },
+    {
+      "name": "Basic Sciences (BS)",
+      "short": "BS",
+      "credits": 20,
+      "page": 3
+    },
+    {
+      "name": "Engineering Sciences (ES)",
+      "short": "ES",
+      "credits": 13,
+      "page": 3
+    },
+    {
+      "name": "Major Core",
+      "short": "Major Core",
+      "credits": 50,
+      "page": 3
+    },
+    {
+      "name": "Major Elective",
+      "short": "Major Elective",
+      "credits": 29,
+      "page": 3
+    },
+    {
+      "name": "Minor Project",
+      "short": "Minor Project",
+      "credits": 3,
+      "page": 3
+    },
+    {
+      "name": "Major Project / Internship",
+      "short": "Major Project / Internship",
+      "credits": 6,
+      "page": 3
+    }
+  ],
+  "total_required": {
+    "credits": 163,
+    "page": 3
+  },
+  "baskets": {
+    "Modern Energy Systems": [
+      "ECE352",
+      "ECE354",
+      "ECE361",
+      "ECE372",
+      "ECE452",
+      "ECE456",
+      "ECE460",
+      "ECE461",
+      "ECE462"
+    ],
+    "Analog/RF and Communication Engineering": [
+      "ECE356",
+      "ECE362",
+      "ECE363",
+      "ECE366",
+      "ECE368",
+      "ECE369",
+      "ECE370",
+      "ECE371",
+      "ECE372",
+      "ECE373",
+      "ECE375",
+      "ECE453",
+      "ECE454",
+      "ECE455",
+      "ECE457",
+      "ECE458",
+      "ECE459",
+      "ECE463",
+      "ECE464"
+    ],
+    "Embedded Systems and Computer Engineering": [
+      "ECE354",
+      "ECE357",
+      "ECE360",
+      "ECE363",
+      "ECE367",
+      "ECE375"
+    ],
+    "Sensors and Nano-electronics": [
+      "ECE351",
+      "ECE354",
+      "ECE367",
+      "ECE374",
+      "ECE451",
+      "ECE462"
+    ]
+  },
+  "specialisation_rule": {
+    "min_credits": 16,
+    "max_misc_credits": 3,
+    "misc_name": "Miscellaneous",
+    "page": 11,
+    "optional": true
+  },
+  "warnings": [
+    "ECE363: different semester in different tables: 5 (p. 5, 8, 11); 6 (p. 12)",
+    "ECE453: different title in different tables: foundations of deep learning (p. 6, 10); microwave engineering (p. 11)",
+    "ECE453: different semester in different tables: 7 (p. 6, 10); 5 (p. 11)",
+    "The category credits add up to 157, but the stated total is 163 (p. 3).",
+    "ECE353: the electives table and the specialisation baskets disagree (only in the table: Analog/RF and Communication Engineering; only in the baskets: -)."
+  ]
+}

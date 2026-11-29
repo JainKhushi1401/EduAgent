@@ -1,0 +1,246 @@
+{
+  "settings": {
+    "tests": "sample_handbook_eval.json",
+    "collection": "eduagent_docs",
+    "keyword_only": true,
+    "query_instruction": true,
+    "embed_model": null,
+    "chunks": 49,
+    "top_k_evaluated": 5
+  },
+  "summary": {
+    "keyword": {
+      "n": 28,
+      "hit@1": 18,
+      "hit@3": 23,
+      "hit@5": 24,
+      "mrr": 0.7351190476190476
+    }
+  },
+  "by_category": {
+    "keyword": {
+      "direct": {
+        "n": 8,
+        "hit@1": 8,
+        "hit@3": 8,
+        "hit@5": 8,
+        "mrr": 1.0
+      },
+      "paraphrase": {
+        "n": 12,
+        "hit@1": 4,
+        "hit@3": 7,
+        "hit@5": 8,
+        "mrr": 0.4791666666666667
+      },
+      "table": {
+        "n": 8,
+        "hit@1": 6,
+        "hit@3": 8,
+        "hit@5": 8,
+        "mrr": 0.8541666666666666
+      }
+    }
+  },
+  "threshold": null,
+  "rows": [
+    {
+      "id": "D01",
+      "category": "direct",
+      "question": "What is the minimum attendance required to appear in the end-semester examination?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "D02",
+      "category": "direct",
+      "question": "How many credits must a student earn for the award of the B.Tech degree?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "D03",
+      "category": "direct",
+      "question": "What is the maximum period allowed to complete the degree?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "D04",
+      "category": "direct",
+      "question": "What are the minimum and maximum credits a student can register for in a semester?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "D05",
+      "category": "direct",
+      "question": "How is the SGPA calculated?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "D06",
+      "category": "direct",
+      "question": "How is the minor project evaluated?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "D07",
+      "category": "direct",
+      "question": "What is the maximum similarity index allowed for a project report?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "D08",
+      "category": "direct",
+      "question": "What is the late fee for course registration?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "P01",
+      "category": "paraphrase",
+      "question": "How many classes can I skip before I'm barred from the final exam?",
+      "keyword_rank": 2
+    },
+    {
+      "id": "P02",
+      "category": "paraphrase",
+      "question": "I was ill for two weeks. Will the classes I missed still count against me?",
+      "keyword_rank": null
+    },
+    {
+      "id": "P03",
+      "category": "paraphrase",
+      "question": "By when do I have to hand in my doctor's note after an illness?",
+      "keyword_rank": null
+    },
+    {
+      "id": "P04",
+      "category": "paraphrase",
+      "question": "How much does the mid-sem count towards my final marks?",
+      "keyword_rank": 4
+    },
+    {
+      "id": "P05",
+      "category": "paraphrase",
+      "question": "What's the best grade I can get if I pass a course in the supplementary exam?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "P06",
+      "category": "paraphrase",
+      "question": "How long can I keep a book I borrowed from the library?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "P07",
+      "category": "paraphrase",
+      "question": "What happens if someone catches me cheating during an exam?",
+      "keyword_rank": 2
+    },
+    {
+      "id": "P08",
+      "category": "paraphrase",
+      "question": "Can I copy code from GitHub for my assignment?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "P09",
+      "category": "paraphrase",
+      "question": "Do I have to tell anyone if I used ChatGPT to write parts of my project report?",
+      "keyword_rank": 2
+    },
+    {
+      "id": "P10",
+      "category": "paraphrase",
+      "question": "Is it possible to take a course even if I haven't cleared the course it depends on?",
+      "keyword_rank": null
+    },
+    {
+      "id": "P11",
+      "category": "paraphrase",
+      "question": "How many credits is one hour of lab work per week worth?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "P12",
+      "category": "paraphrase",
+      "question": "Who can I talk to if I'm feeling stressed?",
+      "keyword_rank": null
+    },
+    {
+      "id": "T01",
+      "category": "table",
+      "question": "Which course is taught on Wednesday from 11:00 to 11:55?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "T02",
+      "category": "table",
+      "question": "In which lab is the Machine Learning lab session held?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "T03",
+      "category": "table",
+      "question": "What is the prerequisite for Operating Systems?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "T04",
+      "category": "table",
+      "question": "How many grade points does a B+ carry?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "T05",
+      "category": "table",
+      "question": "When is the last date for adding or dropping a course?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "T06",
+      "category": "table",
+      "question": "When do the end-semester exams begin?",
+      "keyword_rank": 2
+    },
+    {
+      "id": "T07",
+      "category": "table",
+      "question": "Who teaches Computer Networks?",
+      "keyword_rank": 3
+    },
+    {
+      "id": "T08",
+      "category": "table",
+      "question": "How many credits of Programme Core courses are required?",
+      "keyword_rank": 1
+    },
+    {
+      "id": "U01",
+      "category": "unanswerable",
+      "question": "What is the monthly fee for the hostel mess?",
+      "keyword_rank": null
+    },
+    {
+      "id": "U02",
+      "category": "unanswerable",
+      "question": "Who is the current Director of the Institute?",
+      "keyword_rank": null
+    },
+    {
+      "id": "U03",
+      "category": "unanswerable",
+      "question": "Is there a bus from the railway station to the campus?",
+      "keyword_rank": null
+    },
+    {
+      "id": "U04",
+      "category": "unanswerable",
+      "question": "What was the average placement package for CSE students last year?",
+      "keyword_rank": null
+    },
+    {
+      "id": "U05",
+      "category": "unanswerable",
+      "question": "When is the annual cultural fest held?",
+      "keyword_rank": null
+    }
+  ]
+}
