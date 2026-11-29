@@ -29,7 +29,6 @@ An academic assistant that runs entirely on the laptop: **Qwen2.5-7B** (via Olla
 | 20 | `20_web_app.py` | the web app (Gradio): chat, page links, tool panel, ratings | ✔ | ✔ |
 | 21 | `21_analyse_feedback.py` | classmates' ratings → numbers + blind test set | | |
 
-The full step-by-step instructions are in **EduAgent_Part3_Implementation_Guide.pdf**.
 
 ## Folders
 
@@ -41,7 +40,7 @@ data/pdfs/       the PDFs (sample_handbook.pdf, prospectus.pdf)
 data/eval/       test sets: retrieval (…_eval.json), answer keys, tool cases, agent tests
 data/courses/    written by 14_ (and the prerequisites sheet you fill in)
 data/feedback/   written by the web app (ratings.jsonl)
-docs/            setup guide (week 1), week 2 and prospectus guides, classmate study protocol
+docs/            classmate study protocol (CLASSMATE_STUDY.md)
 results/         every evaluation run is saved here
 chroma_db/       the vector database (built by 09_)
 ```

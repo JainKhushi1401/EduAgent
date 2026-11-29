@@ -12,5 +12,3 @@ data/feedback/
 *.bin
 *.safetensors
 .DS_Store
-EduAgent_Final_Code/
-EduAgent_Week2_Code/data/pdfs/*prospectus*
